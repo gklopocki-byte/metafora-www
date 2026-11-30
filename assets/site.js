@@ -7,7 +7,7 @@ const $=s=>document.querySelector(s);
 const P=(window.PROJEKTY||[]).filter(p=>!p.x);   // x:1 = projekt ukryty (czeka na opracowanie)
 const pad=n=>String(n).padStart(2,"0");
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const nb=s=>esc(s).replace(/(^|[\s(„])([aiouwzAIOUWZ])\s+(?=\S)/g,"$1$2\u00a0").replace(/(^|[\s(„])([aiouwzAIOUWZ])\s+(?=\S)/g,"$1$2\u00a0").replace(/(^|\s)(ul\.|ok\.|nr|art\.|ust\.|lit\.|np\.|tzw\.)\s+/g,"$1$2\u00a0").replace(/\s+–/g,"\u00a0–");
+const nb=s=>esc(s).replace(/(?<=^|[\s(„"])([aiouwzAIOUWZ])\s+(?=\S)/g,"$1 ").replace(/(?<=^|[\s(„"])([aiouwzAIOUWZ])\s+(?=\S)/g,"$1 ").replace(/(\d)\s+(m²|m³|m2|mm|cm|km\/h|km|dni|tygodni|tygodnie|proc\.|zł)(?![\wąćęłńóśźż])/g,"$1 $2").replace(/(\d)\s+(m)(?=\s|[.,;:)!?]|$)/g,"$1 $2").replace(/\s+×\s+/g," × ").replace(/(^|\s)(ul\.|ok\.|nr|art\.|ust\.|lit\.|np\.|tzw\.)\s+/g,"$1$2 ").replace(/\s+–/g," –");
 const plN=(n,a,b,c)=>n===1?a:(n%10>=2&&n%10<=4&&(n%100<12||n%100>14))?b:c;   // twarde spacje po spójnikach
 const ver=p=>p.v?"?v="+p.v:"";
 const yr=p=>{const m=String(p.y||"").match(/\d{4}/g);return m?+m[m.length-1]:0};
@@ -18,7 +18,7 @@ const yr=p=>{const m=String(p.y||"").match(/\d{4}/g);return m?+m[m.length-1]:0};
 const DZ=[["architektura","Architektura"],["wnetrza","Wnętrza"],["design","Design"],["grafika","Grafika"],["sztuka","Sztuka"]];
 const TY=[["domy","architektura","Domy"],["mieszkaniowe","architektura","Mieszkaniowe"],["przemysl","architektura","Przemysł i usługi"],
   ["mieszkalne","wnetrza","Mieszkalne"],["hotelowe","wnetrza","Hotelowe"],["biura","wnetrza","Biura i komercja"],
-  ["meble","design","Meble"],["oswietlenie","design","Oświetlenie"],["produkt","design","Produkt"],
+  ["meble","design","Meble"],["oswietlenie","design","Oświetlenie"],["produkt","design","Produkt"],["branding","design","Branding"],
   ["identyfikacja","grafika","Identyfikacja wizualna"],["plakat","grafika","Plakat"],["druk","grafika","Druk reklamowy"],
   ["malarstwo","sztuka","Malarstwo"],["fotografia","sztuka","Fotografia"],["scenografia","sztuka","Scenografia"]];
 const Z_KAT={domy:"domy",mieszkaniowe:"mieszkaniowe",hotele:"hotelowe",komercyjne:"przemysl",wnetrza:"mieszkalne",scena:"scenografia"};
@@ -29,7 +29,7 @@ P.forEach(p=>{
 });
 const DN=Object.fromEntries(DZ),TN=Object.fromEntries(TY.map(x=>[x[0],x[2]]));
 /* nazwa typu przy pojedynczej pracy (kafel, Indeks); filtry zostają w liczbie mnogiej */
-const TS={domy:"Dom",mieszkaniowe:"Zabudowa mieszkaniowa",przemysl:"Obiekt usługowy",mieszkalne:"Wnętrze mieszkalne",hotelowe:"Wnętrze hotelowe",biura:"Biuro",meble:"Mebel",oswietlenie:"Oświetlenie",produkt:"Produkt",plakat:"Plakat"},TNs=t=>TS[t]||TN[t];
+const TS={domy:"Dom",mieszkaniowe:"Zabudowa mieszkaniowa",przemysl:"Obiekt usługowy",mieszkalne:"Wnętrze mieszkalne",hotelowe:"Wnętrze hotelowe",biura:"Biuro",meble:"Mebel",oswietlenie:"Oświetlenie",produkt:"Produkt",plakat:"Plakat",branding:"Branding"},TNs=t=>TS[t]||TN[t];
 const ofD=d=>P.filter(p=>p.D===d),ofT=t=>P.filter(p=>p.T===t);
 const DZA=DZ.filter(([d])=>ofD(d).length);                                         // dziedziny z pracami
 const TYA=d=>TY.filter(x=>x[1]===d&&ofT(x[0]).length);                              // typy z pracami w dziedzinie
@@ -62,14 +62,22 @@ $("#footG").innerHTML=`<a class="logo" href="#start" aria-label="Metafora Archit
 const ST={proj:"Projekt",real:"Realizacja"};
 /* linia pod tytułem: pierwszy człon (typ) prowadzi do kategorii, reszta to zwykły tekst */
 const catHref=p=>"#prace/"+p.D+(TYA(p.D).length>1?"/"+p.T:"");
-const metaOf=p=>[TN[p.T]?`<a class="cat" href="${catHref(p)}">${esc(TNs(p.T))}</a>`:esc(p.typ||""),...[p.w||p.kl,p.y,ST[p.st]].map(x=>x?esc(x):"")].filter(Boolean).join("<i>|</i>");
+const metaOf=p=>[TN[p.T]?`<a class="cat" href="${catHref(p)}">${esc(TNs(p.T))}</a>`:esc(p.typ||""),...[p.w||p.kl,p.y,ST[p.st]].map(x=>x?nb(x):"")].filter(Boolean).join("<i>|</i>");
 /* rodzaj obrazu (podpis w prawym dolnym rogu ekranu przy najechaniu na zdjęcie):
    pole im = domyślny rodzaj dla projektu, imx = wyjątki {numer pliku: rodzaj} */
 const IMT={w:"wizualizacja",wa:"wizualizacja · retusz AI",f:"fotografia",fa:"fotografia · retusz AI"};
-/* srcset: mniejsze wersje WebP (tools/warianty.py); w podglądzie wyłączone, na serwerze włączone przez build */
+/* srcset z faktycznych wymiarów zdjęć: assets/warianty.js (generuje tools/obrazy.mjs, po każdym dodaniu/podmianie zdjęć uruchom: node tools/obrazy.mjs).
+   Warianty WebP 480/840/1200/1600/2400 (tylko do szerokości zdjęcia) + pełna szerokość, gdy jest wyraźnie większa; brak wpisu w WARIANTY = sam JPG. W podglądzie SRCSET=false. */
 const SRCSET=true;
-const SSW={g:[800,1200],h:[800,1200,1800],t:[600,1000]},SSJ={g:1800,h:2560,t:1400};
-function ss(base,k,v,sz){if(!SRCSET)return "";return ` srcset="${SSW[k].map(w=>`${base}-${w}.webp${v} ${w}w`).join(", ")}, ${base}.jpg${v} ${SSJ[k]}w" sizes="${sz}"`}
+const WM=window.WARIANTY||{},STDW=[480,840,1200,1600,2400];
+const dimOf=base=>{const m=/^p\/([^/]+)\/(\d+|t)$/.exec(base);return m&&WM[m[1]]&&WM[m[1]][m[2]]||null};
+function wlist(W){const s=STDW.filter(w=>w<=W),t=s.length?s[s.length-1]:0;if(W>480&&W>t*1.05&&W<=2520)s.push(W);return s}   /* te same reguły co plan() w tools/obrazy.mjs */
+const srcsetOf=(base,v,cap)=>{const d=dimOf(base);return d?wlist(d[0]).filter(w=>!cap||w<=cap).map(w=>`${base}-${w}.webp${v} ${w}w`).join(", "):""};
+function ss(base,k,v,sz){if(!SRCSET)return "";const x=srcsetOf(base,v,k==="h"?1800:0);return x?` srcset="${x}" sizes="${sz}"`:""}
+const wh=(base,fb)=>{const d=dimOf(base);return d?` width="${d[0]}" height="${d[1]}"`:(fb||"")};
+/* sizes dla zdjęcia w rzędzie galerii: udział szerokości z proporcji (flex:r), ok. 94% szerokości okna (boczny pasek i odstępy).
+   Telefon (≤640 px): deklarujemy 80% faktycznej szerokości – ekran 3× dostaje wersję 1200 zamiast 1600 (różnica niewidoczna, ok. 40% mniej bajtów) */
+function rowSizes(row,x){const sum=row.reduce((a,y)=>a+y.r,0),sh=x.r/sum,portr=row.length>1&&row.every(y=>y.r<.95);return `(max-width:640px) ${row.sm?"40vw":portr?Math.round(sh*80)+"vw":"80vw"}, ${Math.max(10,Math.round(sh*94))}vw`}
 const altKind=(p,n)=>({w:"wizualizacja",wa:"wizualizacja",f:"zdjęcie realizacji",fa:"zdjęcie realizacji"})[(p.imx&&p.imx[n])||p.im]||"ryc.";
 function imgKind(src){
   const m=/p\/([^/]+)\/(\d+|t)(?:-\d+)?\.(?:jpg|webp)/.exec(src||"");if(!m)return "";
@@ -78,15 +86,16 @@ function imgKind(src){
   if((p.pl||[]).some(x=>x[0]===n))return "";
   const k=(p.imx&&p.imx[n])||p.im;return IMT[k]||"";
 }
-const tile=(p,w)=>`<div class="tile${w?" w":""}"><a class="tile-a" href="#p-${p.s}"><span class="tile-ph"><img loading="lazy" decoding="async" src="p/${p.s}/t.jpg${ver(p)}"${ss("p/"+p.s+"/t","t",ver(p),w?"(max-width:700px) 100vw, 66vw":"(max-width:700px) 100vw, (max-width:1000px) 50vw, 34vw")} alt="" width="1400" height="1050"></span><span class="ttl">${esc(p.t)}</span>${p.d?`<span class="d">${nb(p.d)}</span>`:""}</a><span class="meta">${metaOf(p)}</span></div>`;
+const tile=(p,w)=>`<div class="tile${w?" w":""}"><a class="tile-a" href="#p-${p.s}"><span class="tile-ph"><img loading="lazy" decoding="async" src="p/${p.s}/t.jpg${ver(p)}"${ss("p/"+p.s+"/t","t",ver(p),w?"(max-width:700px) 70vw, 66vw":"(max-width:700px) 70vw, (max-width:1000px) 50vw, (min-width:1560px) 480px, 31vw")} alt=""${wh("p/"+p.s+"/t",' width="1400" height="1050"')}></span><span class="ttl">${nb(p.t)}</span>${p.d?`<span class="d">${nb(p.d)}</span>`:""}</a><span class="meta">${metaOf(p)}</span></div>`;
 /* rzędy jak u Norm: 3 projekty (szeroki + 2 wąskie, kolejność się zmienia) albo 2 szerokie */
 /* każda galeria: do prawej krawędzi ekranu, z lewej wąski pasek z hasłem */
 const TAG=`<b>In</b> love <b>with</b> life <b>in</b> architecture`;
 const blg=(g,c)=>`<div class="bl-r"><aside class="bl-s" aria-hidden="true"><span class="vtag">${TAG}</span></aside><div class="bl-c${c?" "+c:""}">${g}</div></div>`;
-function mix(list,start){
+function mix(list,start,twoFirst){
   const n=list.length,rows=[];let r3=Math.floor(n/3),rest=n%3,r2=0;
   if(rest===1){if(r3>0){r3--;r2=2}else r2=0}else if(rest===2)r2=1;
   let i=0,k=start||0;
+  if(twoFirst)for(let a=0;a<r2;a++){rows.push(tile(list[i++],1)+tile(list[i++],1));r2--;a--}
   for(let a=0;a<r3;a++){const pat=[[1,0,0],[0,0,1],[0,1,0]][k++%3],grp=list.slice(i,i+3);i+=3;
     // pionowa okładka nie trafia do szerokiego kadru – zamiana w obrębie rzędu
     const wi=pat.indexOf(1),pr=x=>(x.img[0]||[0,1.5])[1];
@@ -113,9 +122,9 @@ V.start=()=>{
   if(!f)f=byYear.find(p=>p.img&&p.img[0]&&p.img[0][1]>=1.3)||byYear[0];
   const shown=new Set([f.s]);
   const newest=byYear.filter(p=>p.s!==f.s).slice(0,3);newest.forEach(p=>shown.add(p.s));
-  let h=`<section class="hero" aria-label="Najnowszy projekt"><a href="#p-${f.s}" tabindex="-1" aria-hidden="true"><img src="p/${f.s}/${pad(f.img[0][0])}.jpg${ver(f)}"${ss("p/"+f.s+"/"+pad(f.img[0][0]),"h",ver(f),"100vw")} alt="" fetchpriority="high"></a>
-  <div class="hero-s"><p class="k">Wdzięczni Bogu, kochając życie</p><h1>Projektujemy architekturę<br>w&nbsp;której się po prostu <span class="nw">„dobrze żyje”</span></h1><p class="l">Dbając o&nbsp;relacje między ludźmi w&nbsp;przestrzeni, projektujemy domy, wnętrza, hotele, budynki mieszkalne i&nbsp;usługowe, scenografie i&nbsp;produkt. Dotykamy krajobrazu, bryły i&nbsp;detalu, optyki i&nbsp;haptyki doświadczenia.</p></div>
-  <div class="hero-t"><span class="lbl">Wybrany projekt</span><h2 class="ttl"><a href="#p-${f.s}">${esc(f.t)}</a></h2><p class="meta">${metaOf(f)}</p><a class="more" href="#p-${f.s}">Zobacz projekt</a></div></section>`;
+  let h=`<section class="hero" aria-label="Najnowszy projekt"><a href="#p-${f.s}" tabindex="-1" aria-hidden="true"><img src="p/${f.s}/${pad(f.img[0][0])}.jpg${ver(f)}"${ss("p/"+f.s+"/"+pad(f.img[0][0]),"h",ver(f),`(max-width:700px) and (orientation:portrait) calc(100vh * ${f.img[0][1]}), 100vw`)}${wh("p/"+f.s+"/"+pad(f.img[0][0]))} alt="" fetchpriority="high"></a>
+  <div class="hero-s"><p class="k">Wdzięczni Bogu, kochając życie</p><h1>Projektujemy architekturę,<br>w&nbsp;której się po prostu <span class="nw">„dobrze żyje”</span></h1><p class="l">Dbając o&nbsp;relacje między ludźmi w&nbsp;przestrzeni, projektujemy domy, wnętrza, hotele, budynki mieszkalne i&nbsp;usługowe, scenografie i&nbsp;produkt. Dotykamy krajobrazu, bryły i&nbsp;detalu, optyki i&nbsp;haptyki doświadczenia.</p></div>
+  <div class="hero-t"><span class="lbl">Wybrany projekt</span><h2 class="ttl"><a href="#p-${f.s}">${nb(f.t)}</a></h2><p class="meta">${metaOf(f)}</p><a class="more" href="#p-${f.s}">Zobacz projekt</a></div></section>`;
   h+=bl("Najnowsze",mix(newest,0),`<a class="more" href="#prace">Wszystkie prace</a>`);
   /* sekcja „Witamy” – treść przeniesiona na pierwszy ekran (18.11.2026) */
   h+=`<section class="dz-strip" aria-label="Dziedziny"><span class="lbl">Co projektujemy</span><ul>${DZA.map(([d,n])=>`<li><a href="#prace/${d}"><span class="ttl">${n}</span><span class="n">${ofD(d).length}</span></a></li>`).join("")}</ul><a class="more" href="#indeks">Indeks wszystkich prac (${P.length})</a></section>`;
@@ -136,20 +145,18 @@ function chips(base,d,t){
 function prace(d,t){
   if(d&&!DN[d])d="";if(t&&!(TN[t]&&TY.find(x=>x[0]===t)[1]===d))t="";
   const list=t?ofT(t):d?ofD(d):DZA.flatMap(([k])=>ofD(k));
-  return head(d?DN[d]:"Prace")+chips("prace",d,t)+(list.length?mix(list,0):`<p class="empty">Wkrótce.</p>`);
+  return head(d?DN[d]:"Prace")+chips("prace",d,t)+(list.length?mix(list,0,d==="design"):`<p class="empty">Wkrótce.</p>`);
 }
 function indeks(d,t){
   if(d&&!DN[d])d="";if(t&&!(d&&TN[t]&&TY.find(x=>x[0]===t)[1]===d))t="";
   const grp=(d?DZA.filter(x=>x[0]===d):DZA).map(([k,n])=>{
     const l=(t?ofT(t):ofD(k)).sort((a,b)=>TY.findIndex(x=>x[0]===a.T)-TY.findIndex(x=>x[0]===b.T)||yr(b)-yr(a));
-    return `<section class="ix-g"><h2 class="ix-h"><span class="ttl">${n}</span><span class="n">${l.length}</span></h2><ol class="ix">${l.map(p=>`<li><a href="#p-${p.s}" data-th="p/${p.s}/${SRCSET?"t-600.webp":"t.jpg"}${ver(p)}"><span class="ix-t">${esc(p.t)}</span><span class="ix-k">${esc(TNs(p.T))}</span><span class="ix-w">${esc(p.w||"")}</span><span class="ix-y">${esc(p.y||"")}</span></a></li>`).join("")}</ol></section>`}).join("");
+    return `<section class="ix-g"><h2 class="ix-h"><span class="ttl">${n}</span><span class="n">${l.length}</span></h2><ol class="ix">${l.map(p=>`<li><a href="#p-${p.s}" data-th="p/${p.s}/${SRCSET&&dimOf("p/"+p.s+"/t")&&dimOf("p/"+p.s+"/t")[0]>=480?"t-480.webp":"t.jpg"}${ver(p)}"><span class="ix-t">${nb(p.t)}</span><span class="ix-k">${esc(TNs(p.T))}</span><span class="ix-w">${esc(p.w||"")}</span><span class="ix-y">${esc(p.y||"")}</span></a></li>`).join("")}</ol></section>`}).join("");
   return head("Indeks",`Wszystkie prace w&nbsp;jednym miejscu – ${P.length}&nbsp;${plN(P.length,"pozycja","pozycje","pozycji")}.`)+chips("indeks",d,t)+`<div class="ix-w8">${grp}</div><img class="ix-pv" id="ixPv" alt="" hidden>`;
 }
 V.prace=()=>prace("","");V.indeks=()=>indeks("");
 /* stare adresy (#projekty, #domy, #hotele…) prowadzą do nowych */
 const OLD={projekty:"prace",design:"prace/design",scena:"prace/sztuka/scenografia"};
-/* PRA-16: stare adresy projektów z oznaczeniami klientów */
-Object.assign(OLD,{"p-dom-anik-pod-sleza":"p-dom-sleza","p-dom-clt-probono-czerna":"p-dom-czerna","p-dom-ostrow-p":"p-dom-ostrow","p-dom-wilczyce-r":"p-dom-wilczyce","p-dom-mati-z-pergola":"p-dom-z-pergola"});
 Object.entries(Z_KAT).forEach(([k,t])=>{const y=TY.find(x=>x[0]===t);OLD[k]="prace/"+y[1]+"/"+t});
 OLD.wnetrza="prace/wnetrza";
 /* pusty typ albo dziedzina → poziom wyżej */
@@ -159,19 +166,29 @@ V["o-nas"]=()=>head("Pracownia")+`<p class="statement">Architektura to przede ws
 <div class="about">
   <figure class="f1"><img loading="lazy" src="img/o-nas/relacje.jpg" width="1050" height="1400" alt="Grzegorz i Hanna Kłopoccy z zespołu Metafory"><figcaption>Od spotkania zaczyna się każdy projekt</figcaption></figure>
   <div class="t1">
-    <p>Każdy z&nbsp;nas ma za sobą lata samodzielnej praktyki architektonicznej – najdłuższa sięga 1997 roku. W&nbsp;2026 roku założyliśmy pracownię METAFORA ARCHITEKCI, w&nbsp;której pracujemy razem, w&nbsp;dojrzale dobranym zespole. Projektujemy dla Ciebie po prostu dobrą architekturę.</p>
-    <p>Mówi się, że architekturę kupujemy oczami. Tak naprawdę kupujemy jednak dobre samopoczucie – nasze wyobrażenie, jak będziemy się czuć w&nbsp;tej przestrzeni. Bez człowieka, który dobrze się w&nbsp;niej czuje, nawet najpiękniejsza forma traci sens. A&nbsp;człowiek potrzebuje drugiego człowieka.</p>
-    <p>Dlatego projektujemy przede wszystkim domy i&nbsp;wnętrza mieszkalne – tam potrzeby ludzi widać najwyraźniej. To, czego się o&nbsp;nich uczymy, przenosimy na hotele i&nbsp;obiekty usługowe.</p>
-    <p>W&nbsp;każdym projekcie dbamy o&nbsp;zdrowie użytkowników i&nbsp;o&nbsp;ich środowisko. Kochamy drewno i&nbsp;wierzymy, że to jeden z&nbsp;najlepszych materiałów budowlanych. Świadomie specjalizujemy się w&nbsp;budynkach z&nbsp;drewna klejonego krzyżowo (CLT).</p>
-    <p>Wokół siebie mamy dobrych ludzi: przyjaciół, kolegów, sprawdzonych specjalistów. Dzięki temu architekturę możemy Ci nie tylko zaprojektować, ale też pomóc ją zrealizować – sami nie budujemy, ale prowadzimy nadzór autorski i&nbsp;polecamy zaufanych wykonawców. W&nbsp;dobrych relacjach.</p>
+    <p>Od 1997 roku projektuję domy, wnętrza i&nbsp;miejsca, w&nbsp;których ludzie się spotykają. Z&nbsp;czasem zrozumiałem, że najważniejsze w&nbsp;architekturze dzieje się między ludźmi – między tymi, którzy z&nbsp;niej korzystają. Proporcja, kolor i&nbsp;bryła są ważne. Ważne są ergonomia, funkcjonalność i&nbsp;wygoda. Ale design i&nbsp;funkcja mają przede wszystkim służyć temu, żeby ludziom łatwiej się ze sobą żyło i&nbsp;żeby mogli budować relacje.</p>
+    <p>Pracownia jest kwintesencją naszych wcześniejszych doświadczeń. Zebraliśmy w&nbsp;niej to, czego przez lata nauczyła każdego z&nbsp;nas praca z&nbsp;ludźmi: ich opowieści o&nbsp;życiu, potrzebach i&nbsp;priorytetach.</p>
+    <p>Założyliśmy ją w&nbsp;2026 roku po to, by projektować przestrzeń, w&nbsp;której łatwiej być razem i&nbsp;łatwiej znaleźć miejsce wyciszenia. Gdzie można być samemu i&nbsp;gdzie można być w&nbsp;relacji.</p>
+    <p class="sig"><em>Grzegorz Kłopocki</em></p>
+    <details class="more-d" name="pracownia-roz"><summary>Trzy relacje</summary>
+      <p>Naszą definicją architektury jest relacja w&nbsp;przestrzeni. Widzimy ją w&nbsp;trzech kategoriach ważności.</p>
+      <p>Pierwsza to relacja przedmiotu z&nbsp;przedmiotem: proporcja, kolor, bryła, kształt. To „design”. Działa najmocniej na oko, więc łatwo uznać go za najważniejszy – często to on decyduje o&nbsp;naszych wyborach. Ta relacja jest najmniej ważna, choć ważna. Ma służyć następnej.</p>
+      <p>Druga to relacja człowieka z&nbsp;przedmiotem. Krzesło z&nbsp;siedziskiem na wysokości 1,40&nbsp;m, choć piękne, nie będzie służyć. Korytarz o&nbsp;wysokości 1,40&nbsp;m będzie nie do przejścia. Tę kategorię nazywamy „ergonomią i&nbsp;funkcjonalnością”. Ona również służy kolejnej.</p>
+      <p>Trzecia to relacja między ludźmi. To ona rozstrzyga, czy architektura jest dobra. To „życie w&nbsp;przestrzeni”. Edward T. Hall opisał w&nbsp;„The Hidden Dimension” (1966) strefy odległości: intymną (do ok.&nbsp;45&nbsp;cm), osobistą (do ok.&nbsp;1,20&nbsp;m) i&nbsp;społeczną (do ok.&nbsp;3,5&nbsp;m). W&nbsp;każdej z&nbsp;nich, w&nbsp;małej skali i&nbsp;w&nbsp;dużej, przestrzeń może dawać ludziom okazję do spotkania, do budowania relacji, do przeżywania życia.</p>
+    </details>
+    <details class="more-d" name="pracownia-roz"><summary>Różne skale</summary>
+      <p>Moja droga projektowa prowadziła przez różne skale: grafikę, tapetę, lampę, mebel, dom, osiedle, miasto. To doświadczenia podobne, a&nbsp;jednak inne. Grafika, tapeta czy przedmiot użytkowy działają designem, ale też fakturą – a&nbsp;to, czego dotykamy z&nbsp;bliska, wpływa na to, jak zapamiętujemy całą przestrzeń, w&nbsp;której to się wydarzyło.</p>
+      <p>Projektowanie w&nbsp;różnej skali pozwala lepiej zrozumieć zależności między nimi. W&nbsp;każdej jest człowiek – w&nbsp;relacji z&nbsp;przedmiotem albo z&nbsp;przestrzenią. I&nbsp;w&nbsp;każdej chodzi o&nbsp;to samo: żeby żyło mu się lepiej. Żeby doświadczenie intymne w&nbsp;małej skali, osobiste i&nbsp;społeczne w&nbsp;większej, aż po doświadczenie miejskie, a&nbsp;czasem nawet makrospołeczne, było doświadczeniem dobrym.</p>
+      <p>Dlatego Design i&nbsp;Grafika stoją na tej stronie obok Architektury. To jedna droga, tylko w&nbsp;różnej skali.</p>
+    </details>
   </div>
   <div class="facts lines">
     <div><span class="n">1997</span><p>pierwsze projekty naszych architektów</p></div>
-    <div><span class="n">2026</span><p>powstaje pracownia METAFORA ARCHITEKCI sp. z&nbsp;o.o.</p></div>
+    <div><span class="n">2026</span><p>zostaje założona spółka Metafora Architekci Sp. z&nbsp;o.o.</p></div>
     <div><span class="n">ponad&nbsp;160</span><p>domów jednorodzinnych w&nbsp;dorobku naszych architektów</p></div>
     <a class="wgl" href="#woodgood"><img loading="lazy" src="img/logo-woodgood.png" width="900" height="625" alt="WoodGood"><p>Nasza marka produktowa: domy modułowe z&nbsp;drewna klejonego krzyżowo (CLT).</p></a>
   </div>
-  <figure class="f2"><img loading="lazy" src="img/o-nas/portret.jpg" width="995" height="1400" alt="Hanna Kłopocka, artystka i scenografka z zespołu Metafory, w fotelu"></figure>
+  <figure class="f2"><img loading="lazy" src="img/o-nas/portret.jpg" width="995" height="1400" alt="Hanna Kłopocka, artystka i scenografka z zespołu Metafory, w fotelu"><figcaption>Dobry design dobrze się użytkuje</figcaption></figure>
 </div>`;
 
 const FAZY=[
@@ -184,22 +201,23 @@ const FAZY=[
 ["Haptyka","Projektowanie wnętrz, krajobrazu i zieleni","10–20 tygodni",["Projektujemy wnętrza: wspólnie dobieramy materiały, kolory, struktury i faktury, wygodne meble stałe i ruchome, oświetlenie i wyposażenie. Zestawiamy i zamawiamy materiały, a potem nadzorujemy ich montaż.","Projektujemy też otoczenie budynku – plany widokowe, sceny, perspektywy, może sad albo zielnik. Inwestycja to cała posesja, więc dom, wnętrze i ogród układamy spójnie, z pomocą specjalistów od zieleni i prac ogrodowych."],["Koncepcja wnętrz","Rysunki realizacyjne wnętrz","Projekt krajobrazu i zieleni","Nadzór autorski"],"Dużego zaangażowania: wyboru wykończeń i wczucia się w to, jak będziesz żyć w przestrzeni – w domu i wokół niego. My podpowiadamy scenariusze, decyzje są Twoje."],
 ["Praktyka","Wprowadzenie się, wyposażenie, organizacja","3–6 tygodni",["Wspólnie planujemy miejsce każdego elementu wyposażenia – od tkanin po naczynia i drobiazgi codziennego użytku. Dobrze ułożona przestrzeń od początku to łatwy porządek na lata.","Pomagamy dobrać nowe wyposażenie kolorystycznie, stylowo i ilościowo, a na koniec złożyć zawiadomienie o zakończeniu budowy. Potem po prostu przyjeżdżasz i zaczynasz mieszkać, pracować, tworzyć. Gratulacje!"],["Dyspozycja i adresacja wyposażenia","Indywidualny charakter wnętrza przez dobór detali","Katalog wyposażenia","Zawiadomienie o zakończeniu budowy"],"Bardzo dużego zaangażowania – to Ty będziesz używać każdego zakamarka. Każdą decyzję podejmujemy razem, świadomie i celowo."]];
 V.proces=()=>head("Proces")+`<p class="lead-c">Wypracowaliśmy nasz standard współpracy. Możemy Cię wesprzeć od rozmowy o&nbsp;marzeniach po otwarcie drzwi w&nbsp;pierwszy dzień zamieszkania. Każda faza procesu kończy się konkretnym opracowaniem i&nbsp;Twoją akceptacją, a&nbsp;fazę&nbsp;1 traktujemy jako fundament każdej współpracy.</p><ol class="phases">`+
-  FAZY.map((f,i)=>`<li class="ph"><button class="ph-b" type="button" aria-expanded="false" aria-controls="ph-${i+1}"><span class="no">Faza ${i+1}</span><span class="nm">${esc(f[0])}</span><span class="ds">${nb(f[1])}</span><span class="tm">${esc(f[2])}</span><span class="pl" aria-hidden="true">+</span></button><div class="ph-p" id="ph-${i+1}" hidden><div class="c1">${f[3].map(t=>`<p>${nb(t)}</p>`).join("")}</div><div class="c2"><span class="lbl">Wyniki</span><ul>${f[4].map(t=>`<li>${nb(t)}</li>`).join("")}</ul><span class="lbl">Potrzebujemy od Ciebie</span><p>${nb(f[5])}</p></div></div></li>`).join("")+`</ol>`;
+  FAZY.map((f,i)=>`<li class="ph"><button class="ph-b" type="button" aria-expanded="false" aria-controls="ph-${i+1}"><span class="no">Faza ${i+1}</span><span class="nm">${esc(f[0])}</span><span class="ds">${nb(f[1])}</span><span class="tm">${nb(f[2])}</span><span class="pl" aria-hidden="true">+</span></button><div class="ph-p" id="ph-${i+1}" hidden><div class="c1">${f[3].map(t=>`<p>${nb(t)}</p>`).join("")}</div><div class="c2"><span class="lbl">Wyniki</span><ul>${f[4].map(t=>`<li>${nb(t)}</li>`).join("")}</ul><span class="lbl">Potrzebujemy od Ciebie</span><p>${nb(f[5])}</p></div></div></li>`).join("")+`</ol>`;
 
 V.woodgood=()=>`<div class="pg-h"><h1>WoodGood</h1></div><div class="wg-h"><img src="img/logo-woodgood.png" width="900" height="625" alt="WoodGood"><p>Nasza marka produktowa i&nbsp;kierunek rozwoju do&nbsp;2030: domy modułowe z&nbsp;drewna klejonego krzyżowo (CLT). Prefabrykacja, szybka budowa i&nbsp;zdrowy mikroklimat.</p></div>${mix(P.filter(p=>p.b==="wg"),0)}`;
 
 const Z1=[["team-grzegorz","arch. Grzegorz Kłopocki","założyciel, prezes zarządu, architekt prowadzący","","gklopocki@metaforaarchitekci.pl",["upr. bez ograniczeń 156/01/DUW","członek <abbr title=\"Dolnośląska Okręgowa Izba Architektów RP\">DOIA RP</abbr>, nr DS‑0315","członek <abbr title=\"Gminna Komisja Urbanistyczno-Architektoniczna\">GKUiA</abbr> w&nbsp;Miękini"]],["team-klementyna","arch. Klementyna Kopczyńska‑Kłopocka","architekt prowadzący","","kklopocka@metaforaarchitekci.pl",["upr. bez ograniczeń 157/01/DUW","członkini <abbr title=\"Dolnośląska Okręgowa Izba Architektów RP\">DOIA RP</abbr>, nr DS‑0334"]],["team-patryk","arch. Patryk Flis","architekt","","biuro@flispatryk.pl"],["team-marianna","Marianna Łata","arch. praktykantka"],["team-hania","Hanna Kłopocka","artysta, scenografka","","haniaklopocka@gmail.com"]];
 const Z2=[["branza-najbar","inż. Grzegorz Najbar","konstrukcje","","grzegorz.nr@gmail.com"],["branza-puzanowski","inż. Tomasz Puzanowski","instalacje sanitarne","PROINSTAL","proinstal.tp@wp.pl"],["branza-nejman","inż. Marcin Nejman","instalacje elektryczne i teletechniczne","SELVPRO","biuro@selvpro.pl"],["branza-majda","inż. Mirosław Majda","kierownik budów, nadzory","","mirek.majda61@gmail.com"],["branza-steczkiewicz","Krzysztof Steczkiewicz","oświetlenie architektury","2KS","k.steczkiewicz2ks@gmail.com"]];
 const Z3=[["branza-delineszew","Nikolaj Delineszew †","nauczyciel, mentor, konstruktor artysta – in memoriam"]];
-const personT=([f,n,r,fi,ml])=>`<div class="person pt"><span class="pn">${esc(n)}</span><span class="pr">${esc(r)}</span>${fi?`<span class="pf">${esc(fi)}</span>`:""}${ml?`<a class="pm" href="mailto:${esc(ml)}">${esc(ml)}</a>`:""}</div>`;
-const person=([f,n,r,fi,ml,up])=>`<figure class="person"><div class="pic"><img loading="lazy" decoding="async" src="img/zespol/${f}.jpg" width="900" height="1200" alt="${esc(n.replace(/^(arch\.|inż\.)\s/,"").replace(" †",""))}"></div><figcaption><span class="pn">${esc(n)}</span><span class="pr">${esc(r)}</span>${up?`<span class="pqs">${up.map(u=>`<span class="pq">${u}</span>`).join("")}</span>`:""}${fi?`<span class="pf">${esc(fi)}</span>`:""}${ml?`<a class="pm" href="mailto:${esc(ml)}">${esc(ml)}</a>`:""}</figcaption></figure>`;
+const personT=([f,n,r,fi,ml])=>`<div class="person pt"><span class="pn">${esc(n)}</span><span class="pr">${nb(r)}</span>${fi?`<span class="pf">${esc(fi)}</span>`:""}${ml?`<a class="pm" href="mailto:${esc(ml)}">${esc(ml)}</a>`:""}</div>`;
+const person=([f,n,r,fi,ml,up])=>`<figure class="person"><div class="pic"><img loading="lazy" decoding="async" src="img/zespol/${f}.jpg" width="900" height="1200" alt="${esc(n.replace(/^(arch\.|inż\.)\s/,"").replace(" †",""))}"></div><figcaption><span class="pn">${esc(n)}</span><span class="pr">${nb(r)}</span>${up?`<span class="pqs">${up.map(u=>`<span class="pq">${u}</span>`).join("")}</span>`:""}${fi?`<span class="pf">${esc(fi)}</span>`:""}${ml?`<a class="pm" href="mailto:${esc(ml)}">${esc(ml)}</a>`:""}</figcaption></figure>`;
 V.zespol=()=>head("Zespół","Dzięki fantastycznym ludziom nasze projekty stają się architekturą.")+`<div class="team">${Z1.map(person).join("")}</div><div class="sub-h"><h2 class="lbl">Specjaliści, z&nbsp;którymi współpracujemy</h2></div><div class="team sm w7">${Z2.map(personT).join("")}${Z3.map(person).join("").replace('class="person"','class="person memo"')}</div>`;
 
 V.media=()=>head("Media","Publikacje, wyróżnienia i&nbsp;filmy o&nbsp;naszych projektach.")+`<div class="mlist">
 <div class="mrow"><span class="n">2018</span><span class="t">Murator</span><p>Wyróżnienie w&nbsp;konkursie Remont Roku 2018 miesięcznika „Murator” dla koncepcji mieszkania w&nbsp;poznańskiej kamienicy.</p><a class="more" href="#p-wnetrze-poznan-jezyce">Zobacz projekt</a></div>
+<div class="mrow"><span class="n">2020</span><span class="t">Videocast RTCK</span><p>„Osiedla RTCK – Życie w&nbsp;architekturze”: rozmowa z&nbsp;Grzegorzem Kłopockim o&nbsp;osiedlu Sączne Wzgórze w&nbsp;Nowym Sączu, o&nbsp;relacjach między sąsiadami i&nbsp;przestrzeni, która je wzmacnia.</p><a class="more" href="https://www.youtube.com/watch?v=aUitmhKR0PA" target="_blank" rel="noopener">Obejrzyj na YouTube ↗</a> <a class="more" href="#p-mieszk-osiedle-saczne-wzgorze">Zobacz projekt</a></div>
 <div class="mrow"><span class="n">2026</span><span class="t">Film o&nbsp;pracowni</span><p>Krótki film o&nbsp;tym, jak projektujemy.</p><a class="more" href="#filmy">Obejrzyj</a></div>
 </div>`;
-V.filmy=()=>head("Filmy")+`<div class="film"><video controls playsinline preload="none" poster="video/hero-poster.jpg"><source src="video/hero.mp4" type="video/mp4" media="(min-width: 901px)"><source src="video/hero-720.mp4" type="video/mp4"></video><p class="meta">Metafora Architekci<i>|</i>film o&nbsp;pracowni</p></div>`;
+V.filmy=()=>head("Filmy")+`<div class="film"><video controls playsinline preload="none" poster="video/hero-poster.jpg"><source src="video/hero.mp4" type="video/mp4" media="(min-width: 901px)"><source src="video/hero-720.mp4" type="video/mp4"></video><p class="meta">Metafora Architekci<i>|</i>film o&nbsp;pracowni</p></div><div class="film-l"><p class="meta">Osiedle RTCK – Sączne Wzgórze<i>|</i>Nowy Sącz<i>|</i>2020</p><p><a class="more" href="https://player.vimeo.com/video/484028090" target="_blank" rel="noopener">Wizualizacja osiedla – film (Vimeo) ↗</a></p><p><a class="more" href="https://www.youtube.com/watch?v=aUitmhKR0PA" target="_blank" rel="noopener">Rozmowa o&nbsp;osiedlu – videocast RTCK (YouTube) ↗</a></p></div>`;
 
 /* mapa w kontakcie: najpierw obie lokalizacje, „Mapa” pod adresem przybliża dane biuro */
 const KMAP0=`<svg viewBox="0 0 1400 600" role="img" aria-label="Mapa: Wrocław, biuro główne"><image href="map/przeglad.jpg" width="1400" height="600"/>
@@ -232,7 +250,7 @@ V.kontakt=()=>head("Kontakt")+`<div class="contact"><div class="cl">
     <div class="kf2"><label><span class="lbl">E-mail</span><input name="email" type="email" required autocomplete="email"></label>
     <label><span class="lbl">Telefon (opcjonalnie)</span><input name="tel" type="tel" autocomplete="tel"></label></div>
     <label><span class="lbl">Wiadomość</span><textarea name="msg" rows="4" required minlength="3" placeholder="Opowiedz krótko o swoim miejscu i planach"></textarea></label>
-    <p class="rodo">Administratorem Twoich danych jest METAFORA ARCHITEKCI sp. z&nbsp;o.o., ul. Legnicka 55/10, 54-203 Wrocław. Dane z&nbsp;formularza przetwarzamy, aby odpowiedzieć na wiadomość i&nbsp;ewentualnie przygotować ofertę (art. 6 ust. 1 lit. b i&nbsp;f RODO). Więcej, w&nbsp;tym o&nbsp;Twoich prawach: <a href="polityka-prywatnosci.html">Polityka prywatności</a>.</p>
+    <p class="rodo">Administratorem Twoich danych jest Metafora Architekci Sp. z&nbsp;o.o., ul. Legnicka 55/10, 54-203 Wrocław. Dane z&nbsp;formularza przetwarzamy, aby odpowiedzieć na wiadomość i&nbsp;ewentualnie przygotować ofertę (art. 6 ust. 1 lit. b i&nbsp;f RODO). Więcej, w&nbsp;tym o&nbsp;Twoich prawach: <a href="polityka-prywatnosci.html">Polityka prywatności</a>.</p>
     <div class="kf-f"><button class="more" type="submit">Wyślij wiadomość</button><span class="kf-st" id="kfSt" role="status"></span></div>
   </form>
 </div><figure><img loading="lazy" src="p/dom-czerna/06.jpg"${ss("p/dom-czerna/06","g","","(max-width:900px) 100vw, 50vw")} alt="Wnętrze domu z CLT w Czernej" style="aspect-ratio:${ratio("dom-czerna",6)}"></figure></div>`;
@@ -256,15 +274,16 @@ document.addEventListener("submit",async e=>{
 /* podstrona projektu */
 let LB=[];
 /* galeria projektu: pod dużym zdjęciem najpierw rząd 2 zdjęć, potem rzędy po 3 (nagłówek grupy zaczyna nowy rząd) */
-function rows(items){
+function rows(items,small){
   const out=[];let i=0;
   while(i<items.length){
     // jedna grupa zdjęć (do następnego nagłówka)
     let j=i+1;while(j<items.length&&!items[j].g)j++;
-    const seg=[];let a=i;
-    while(a<j){const k=out.length||seg.length?3:2,c=Math.min(k,j-a);seg.push(items.slice(a,a+c));a+=c}
+    const seg=[];let a=i;const sm=!!(small&&small.includes(items[i].q));
+    while(a<j){const k=sm?4:out.length||seg.length?3:2,c=Math.min(k,j-a);seg.push(items.slice(a,a+c));a+=c}
     const n=seg.length;
-    if(n>1&&seg[n-1].length===1){if(seg[n-2].length===3)seg[n-1].unshift(seg[n-2].pop());else seg[n-2].push(seg.pop()[0])}   // samotne zdjęcie: 3+1 → 2+2, 2+1 → 3
+    if(n>1&&seg[n-1].length===1){if(seg[n-2].length>=3)seg[n-1].unshift(seg[n-2].pop());else seg[n-2].push(seg.pop()[0])}   // samotne zdjęcie: 3+1 → 2+2, 2+1 → 3
+    if(sm)seg.forEach(r=>r.sm=1);
     out.push(...seg);i=j;
   }
   return out;
@@ -273,27 +292,27 @@ const groupOf=(p,q)=>{if(!p.g)return "";let g="";Object.keys(p.g).map(Number).so
 function project(p){
   const v=ver(p),c=p.img[0];
   const items=p.img.map(([n,r],q)=>({n,r,q,g:p.g&&p.g[q]}));
-  LB=items.map(it=>({src:`p/${p.s}/${pad(it.n)}.jpg${v}`,cap:p.t+(groupOf(p,it.q)?" – "+groupOf(p,it.q):""),r:it.r}));
+  LB=items.map(it=>({src:`p/${p.s}/${pad(it.n)}.jpg${v}`,b:`p/${p.s}/${pad(it.n)}`,v,cap:p.t+(groupOf(p,it.q)?" – "+groupOf(p,it.q):""),r:it.r}));
   const DEF=["Dom jednorodzinny","Zabudowa mieszkaniowa","Hotel","Obiekt komercyjny","Wnętrze","Design","Scenografia"];
-  const dl=[["Miejsce",p.w],["Klient",p.kl],["Zakres",p.zk],["Rok",p.y],["Dziedzina",DN[p.D]+" · "+TN[p.T]],["Typ",DEF.includes(p.typ)?"":p.typ]].filter(x=>x[1]);
-  let h=`<figure class="p-img${c[1]>=1.3?" hero":""}" data-i="0"><img src="p/${p.s}/${pad(c[0])}.jpg${v}"${ss("p/"+p.s+"/"+pad(c[0]),c[0]===1?"h":"g",v,c[1]>=1.3?"100vw":"(max-width:900px) 100vw, 60vw")} alt="${esc(p.t)}" style="--r:${c[1]}" fetchpriority="high"></figure>
-  <div class="p-t"><h1>${esc(p.t)}</h1><p class="meta">${metaOf(p)}</p></div>
-  ${p.d?`<div class="p-info"><dl class="p-dl">${dl.map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl><div class="p-d"><p>${nb(p.d)}</p>${p.b==="wg"?`<a class="wg" href="#woodgood"><img src="img/logo-woodgood.png" width="900" height="625" alt="WoodGood">Projekt marki WoodGood</a>`:""}</div></div>`:`<div class="p-sp"></div>`}<div class="bl-r"><aside class="bl-s" aria-hidden="true"><span class="vtag">${TAG}</span></aside><div class="bl-c gal">`;
+  const dl=[["Miejsce",p.w],["Klient",p.kl],["Zakres",p.zk],["Rok",p.y2?p.y+"\n"+p.y2:p.y],["Autorzy",p.au||(p.k==="scena"?"Hanna Kłopocka":"architekt Grzegorz Kłopocki\narchitekt Klementyna Kopczyńska‑Kłopocka")],["Zdjęcia",p.fo],["Dziedzina",DN[p.D]+" · "+TN[p.T]],["Typ",DEF.includes(p.typ)?"":p.typ]].filter(x=>x[1]);
+  let h=`<figure class="p-img${c[1]>=1.3?" hero":""}" data-i="0"><img src="p/${p.s}/${pad(c[0])}.jpg${v}"${ss("p/"+p.s+"/"+pad(c[0]),c[0]===1?"h":"g",v,c[1]>=1.3?"100vw":"(max-width:900px) 100vw, 60vw")}${wh("p/"+p.s+"/"+pad(c[0]))} alt="${esc(p.t)}" style="--r:${c[1]}" fetchpriority="high"></figure>
+  <div class="p-t"><h1>${nb(p.t)}</h1><p class="meta">${metaOf(p)}</p></div>
+  <div class="p-info${p.d?"":" nod"}"><dl class="p-dl">${dl.map(([a,b])=>`<div><dt>${a}</dt><dd>${nb(b).replace(/\n/g,"<br>")}</dd></div>`).join("")}</dl>${p.d?`<div class="p-d">${p.d.split(/\n\n+/).map(x=>`<p>${nb(x)}</p>`).join("")}${p.fl?`<div class="p-fl">${p.fl.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join("")}</div>`:""}${p.b==="wg"?`<a class="wg" href="#woodgood"><img src="img/logo-woodgood.png" width="900" height="625" alt="WoodGood">Projekt marki WoodGood</a>`:""}</div>`:""}</div><div class="bl-r"><aside class="bl-s" aria-hidden="true"><span class="vtag">${TAG}</span></aside><div class="bl-c gal">`;
   if(p.g&&p.g[0])h+=`<div class="ghead lbl">${esc(p.g[0])}</div>`;
-  rows(items.slice(1)).forEach(row=>{
+  rows(items.slice(1),p.gs).forEach(row=>{
     if(row[0].g)h+=`<div class="ghead lbl">${esc(row[0].g)}</div>`;
     const portr=row.length>1&&row.every(x=>x.r<.95);
-    h+=`<div class="grow${portr?" portr":""}">`+row.map(x=>`<figure style="flex:${x.r} 1 0" data-i="${x.q}"><img loading="lazy" decoding="async" src="p/${p.s}/${pad(x.n)}.jpg${v}"${ss("p/"+p.s+"/"+pad(x.n),"g",v,"(max-width:700px) 100vw, 50vw")} alt="${esc(p.t)} – ${esc(altKind(p,x.n))} ${x.q+1}" style="--r:${x.r}"></figure>`).join("")+`</div>`;
+    h+=`<div class="grow${portr?" portr":""}${row.sm?" sm":""}">`+row.map(x=>`<figure style="flex:${x.r} 1 0" data-i="${x.q}"><img loading="lazy" decoding="async" src="p/${p.s}/${pad(x.n)}.jpg${v}"${ss("p/"+p.s+"/"+pad(x.n),"g",v,rowSizes(row,x))}${wh("p/"+p.s+"/"+pad(x.n))} alt="${esc(p.t)} – ${esc(altKind(p,x.n))} ${x.q+1}" style="--r:${x.r}"></figure>`).join("")+`</div>`;
   });
   h+=`</div></div>`;
   if(p.pl&&p.pl.length){
     const base=LB.length;
-    p.pl.forEach(([n,r])=>LB.push({src:`p/${p.s}/${pad(n)}.jpg${v}`,cap:p.t+" – "+(p.ph||"Rzut"),r}));
-    const lines=(p.pr||[]).map(([a,b])=>`<div><span>${esc(a)}</span><span>${esc(b)}</span></div>`).join("")+(p.pu?`<div class="sum"><span>Powierzchnia użytkowa</span><span>${esc(p.pu)}</span></div>`:"");
-    h+=`<section class="plan" aria-label="Rzut"><div class="pi"><h2>${esc(p.ph||"Rzut")}</h2>${lines?`<div class="lines">${lines}</div><p class="note">Powierzchnie orientacyjne.</p>`:""}</div><div class="pd">${p.pl.map(([n,r],k)=>`<figure data-i="${base+k}"><img loading="lazy" decoding="async" src="p/${p.s}/${pad(n)}.jpg${v}"${ss("p/"+p.s+"/"+pad(n),"g",v,"(max-width:700px) 100vw, 40vw")} alt="${esc(p.t)} – ${esc(p.ph||"rzut")}" style="--r:${r}"></figure>`).join("")}</div></section>`;
+    p.pl.forEach(([n,r])=>LB.push({src:`p/${p.s}/${pad(n)}.jpg${v}`,b:`p/${p.s}/${pad(n)}`,v,cap:p.t+" – "+(p.ph||"Rzut"),r}));
+    const lines=(p.pr||[]).map(([a,b])=>`<div><span>${nb(a)}</span><span>${nb(b)}</span></div>`).join("")+(p.pu?`<div class="sum"><span>Powierzchnia użytkowa</span><span>${nb(p.pu)}</span></div>`:"");
+    h+=`<section class="plan" aria-label="Rzut"><div class="pi"><h2>${nb(p.ph||"Rzut")}</h2>${lines?`<div class="lines">${lines}</div><p class="note">Powierzchnie orientacyjne.</p>`:""}</div><div class="pd">${p.pl.map(([n,r],k)=>`<figure data-i="${base+k}"><img loading="lazy" decoding="async" src="p/${p.s}/${pad(n)}.jpg${v}"${ss("p/"+p.s+"/"+pad(n),"g",v,"(max-width:700px) 100vw, 40vw")}${wh("p/"+p.s+"/"+pad(n))} alt="${esc(p.t)} – ${esc(p.ph||"rzut")}" style="--r:${r}"></figure>`).join("")}</div></section>`;
   }
   const same=ofT(p.T).length>1?ofT(p.T):ofD(p.D),nx=same[(same.indexOf(p)+1)%same.length];
-  h+=`<nav class="next" aria-label="Nawigacja projektów"><a href="#prace/${p.D}${TYA(p.D).length>1?"/"+p.T:""}"><span class="lbl">Wróć</span><span class="ttl">${esc(DN[p.D]+(TYA(p.D).length>1?" · "+TN[p.T]:""))}</span></a>${nx!==p?`<a class="r nx" href="#p-${nx.s}"><span class="nx-t"><span class="lbl">Następny projekt</span><span class="ttl">${esc(nx.t)}</span><span class="meta">${metaOf(nx)}</span></span><span class="nx-ph"><img loading="lazy" decoding="async" src="p/${nx.s}/t.jpg${ver(nx)}"${ss("p/"+nx.s+"/t","t",ver(nx),"(max-width:700px) 100vw, 50vw")} alt="" width="1400" height="933"></span></a>`:""}</nav>`;
+  h+=`<nav class="next" aria-label="Nawigacja projektów"><a href="#prace/${p.D}${TYA(p.D).length>1?"/"+p.T:""}"><span class="lbl">Wróć</span><span class="ttl">${esc(DN[p.D]+(TYA(p.D).length>1?" · "+TN[p.T]:""))}</span></a>${nx!==p?`<a class="r nx" href="#p-${nx.s}"><span class="nx-t"><span class="lbl">Następny projekt</span><span class="ttl">${nb(nx.t)}</span><span class="meta">${metaOf(nx).replace(/<a [^>]*>|<\/a>/g,"")}</span></span><span class="nx-ph"><img loading="lazy" decoding="async" src="p/${nx.s}/t.jpg${ver(nx)}"${ss("p/"+nx.s+"/t","t",ver(nx),"(max-width:700px) 70vw, 50vw")} alt=""${wh("p/"+nx.s+"/t",' width="1400" height="933"')}></span></a>`:""}</nav>`;
   return h;
 }
 
@@ -302,7 +321,7 @@ const view=$("#view");
 /* tytuł karty i opis dla wyszukiwarek / podglądów linków */
 const DEF_T="Metafora Architekci – pracownia architektoniczna, Wrocław";
 const DEF_D="Metafora Architekci – pracownia architektoniczna we Wrocławiu. Projektujemy domy jednorodzinne, wnętrza, zabudowę mieszkaniową, budynki usługowe i produkt; specjalizujemy się w budynkach z drewna CLT.";
-const pDesc=p=>{const a=[p.t,TN[p.T],p.w,p.y].filter(Boolean).join(" · ");const d=(p.d||"").replace(/\s+/g," ");return (a+(d?" – "+d:" – projekt pracowni Metafora Architekci, Wrocław.")).slice(0,300)};
+const pDesc=p=>{const a=[p.t,TN[p.T],p.w,p.y].filter(Boolean).join(" · ");const d=(p.d||"").replace(/\s+/g," ");return (a+(d?" – "+d:" – z dorobku architektów zespołu Metafora Architekci, Wrocław.")).slice(0,300)};
 function setDesc(s){for(const sel of ['meta[name="description"]','meta[property="og:description"]']){const m=document.querySelector(sel);if(m)m.setAttribute("content",s)}const o=document.querySelector('meta[property="og:title"]');if(o)o.setAttribute("content",document.title)}
 let lastH=null;
 const PLN={start:"Strona główna","o-nas":"Pracownia",proces:"Proces",woodgood:"WoodGood",zespol:"Zespół",media:"Media",filmy:"Filmy",kontakt:"Kontakt"};
@@ -326,7 +345,7 @@ function route(){
   scrollTo(0,0);subOpen();heroText();hdrState();stkCache();
   document.querySelectorAll("#mnav a").forEach(a=>{const x=(a.getAttribute("href")||"").slice(1);a.setAttribute("aria-current",x&&(x===h||x===group)?"true":"false")});
   view.querySelectorAll("figure[data-i]").forEach(f=>{f.tabIndex=0;f.setAttribute("role","button");f.setAttribute("aria-label","Powiększ zdjęcie")});
-  view.querySelectorAll(".tile img").forEach((im,i)=>{if(i<3){im.loading="eager";im.setAttribute("fetchpriority","high")}});
+  if(!hasHero)view.querySelectorAll(".tile img").forEach((im,i)=>{if(i<(innerWidth>1000?3:2)){im.loading="eager";im.setAttribute("fetchpriority","high")}});
   /* UX-28: „Wróć” prowadzi tam, skąd się przyszło (strona główna, Indeks, kategoria…) */
   if(h.startsWith("p-")&&lastH&&!lastH.startsWith("p-")){const nm=placeName(lastH),a=view.querySelector(".next a");
     if(nm&&a){a.setAttribute("href","#"+lastH);a.querySelector(".ttl").textContent=nm;a.addEventListener("click",e=>{if(history.length>1){e.preventDefault();history.back()}})}}
@@ -479,9 +498,25 @@ function fitLb(){const w=Math.min(innerWidth,innerHeight*lbR);lbI.style.width=Ma
 addEventListener("resize",()=>{if(!lb.hidden)fitLb()});
 const RM=matchMedia("(prefers-reduced-motion: reduce)");
 function flip(from,toRect){const sx=from.width/toRect.width,sy=from.height/toRect.height;return `translate(${from.left-toRect.left}px,${from.top-toRect.top}px) scale(${sx},${sy})`}
+/* lightbox: najpierw to, co już załadowano w galerii (brak migotania), potem podmiana na wersję dopasowaną do ekranu (srcset z pełną rozdzielczością) + wczytanie sąsiednich zdjęć */
+const lbSs=it=>{const x=SRCSET&&it.b?srcsetOf(it.b,it.v):"";return x?[x,Math.round(Math.min(innerWidth,innerHeight*(it.r||1.5)))+"px"]:null};
+function lbPut(it,S){if(S){lbI.sizes=S[1];lbI.srcset=S[0]}else{lbI.removeAttribute("srcset");lbI.removeAttribute("sizes")}lbI.src=it.src}
+const lbPre=[];
+function preLb(j){
+  if(navigator.connection&&navigator.connection.saveData)return;
+  const it=LB[(j+LB.length)%LB.length],S=it&&lbSs(it);if(!it||!S)return;
+  const q=new Image();q.sizes=S[1];q.srcset=S[0];q.src=it.src;lbPre.push(q);if(lbPre.length>6)lbPre.shift();
+}
+function upgradeLb(i,it,S){
+  const q=new Image();q.sizes=S[1];q.srcset=S[0];q.src=it.src;
+  const done=()=>{if(lbCur===i&&!lb.hidden&&q.currentSrc&&lbI.currentSrc!==q.currentSrc){lbI.removeAttribute("srcset");lbI.removeAttribute("sizes");lbI.src=q.currentSrc}preLb(i+1);preLb(i-1)};
+  if(q.decode)q.decode().then(done,()=>{});else q.onload=done;
+}
 function openLb(i,fig){
-  const it=LB[i];if(!it||busy)return;lastF=document.activeElement;srcF=fig||null;
-  lbI.src=it.src;lbI.alt=it.cap;lbR=it.r||1.5;fitLb();showImk(imgKind(it.src));lb.hidden=false;document.body.style.overflow="hidden";
+  const it=LB[i];if(!it||busy)return;lbCur=i;lastF=document.activeElement;srcF=fig||null;
+  const gi=fig&&fig.querySelector("img"),S=lbSs(it),cur=S&&gi&&gi.complete&&gi.naturalWidth&&gi.currentSrc;
+  if(cur){lbI.removeAttribute("srcset");lbI.removeAttribute("sizes");lbI.src=cur}else lbPut(it,S);
+  lbI.alt=it.cap;lbR=it.r||1.5;fitLb();showImk(imgKind(it.src));lb.hidden=false;document.body.style.overflow="hidden";
   const im=fig&&fig.querySelector("img");
   const go=()=>{
     if(RM.matches||!im){lb.classList.add("on");return}
@@ -492,6 +527,7 @@ function openLb(i,fig){
     lbI.style.transition="";lbI.style.transform="";lb.classList.add("on");
   };
   if(lbI.complete&&lbI.naturalWidth)go();else{lbI.onload=()=>{lbI.onload=null;go()};lbI.onerror=()=>{lbI.onerror=null;lb.classList.add("on")}}
+  if(S)upgradeLb(i,it,S);
   $("#lbX").focus({preventScroll:true});
 }
 function closeLb(){
@@ -504,11 +540,31 @@ function closeLb(){
   busy=true;lbI.style.transformOrigin="0 0";lbI.style.transform=flip(from,to);
   setTimeout(fin,430);
 }
-lb.addEventListener("click",closeLb);
-lb.addEventListener("wheel",e=>{if(Math.abs(e.deltaY)>4)closeLb()},{passive:true});
-let ty0=null;lb.addEventListener("touchstart",e=>{ty0=e.touches.length>1?null:e.touches[0].clientY},{passive:true});
-lb.addEventListener("touchmove",e=>{if(e.touches.length>1){ty0=null;return}if(ty0!==null&&Math.abs(ty0-e.touches[0].clientY)>24){ty0=null;closeLb()}},{passive:true});
-document.addEventListener("keydown",e=>{if(!lb.hidden&&["ArrowDown","ArrowUp","PageDown","PageUp"," "].includes(e.key)){e.preventDefault();closeLb()}});
+/* galeria w powiększeniu działa jak slider: przesunięcie w bok (palec, gładzik, mysz, strzałki) = kolejne zdjęcie; w pionie albo kliknięcie = zamknięcie */
+let lbCur=0,lbLock=0,noClick=false;
+function lbStep(d){
+  if(lb.hidden||busy||lbLock||LB.length<2)return;lbLock=1;
+  lbCur=(lbCur+d+LB.length)%LB.length;const it=LB[lbCur],S=lbSs(it),pre=new Image();if(S){pre.sizes=S[1];pre.srcset=S[0]}pre.src=it.src;
+  const ease="transform .32s cubic-bezier(.4,0,.2,1),opacity .32s";
+  lbI.style.transition=ease;lbI.style.transform="translateX("+(-d*60)+"vw)";lbI.style.opacity="0";
+  setTimeout(()=>{
+    const swap=()=>{
+      lbI.style.transition="none";lbPut(it,S);lbI.alt=it.cap;lbR=it.r||1.5;fitLb();showImk(imgKind(it.src));srcF=document.querySelector('figure[data-i="'+lbCur+'"]')||srcF;
+      lbI.style.transform="translateX("+(d*60)+"vw)";void lbI.offsetWidth;
+      lbI.style.transition=ease;lbI.style.transform="translateX(0)";lbI.style.opacity="1";
+      setTimeout(()=>{lbI.style.transition="";lbI.style.transform="";lbLock=0;preLb(lbCur+d)},340);
+    };
+    if(pre.complete)swap();else{pre.onload=pre.onerror=swap;setTimeout(()=>{if(lbLock===1&&lbI.style.opacity==="0")swap()},900)}
+  },320);
+}
+lb.addEventListener("click",e=>{if(noClick){noClick=false;return}closeLb()});
+/* jeden gest gładzika = jedno zdjęcie: po przesunięciu czekamy, aż gest (z bezwładnością) całkiem wygaśnie */
+let wx=0,wGest=false,wTimer=0;lb.addEventListener("wheel",e=>{const horiz=Math.abs(e.deltaX)>Math.abs(e.deltaY);if(horiz||wGest)e.preventDefault();clearTimeout(wTimer);wTimer=setTimeout(()=>{wGest=false;wx=0},220);if(wGest)return;if(horiz){wx+=e.deltaX;if(Math.abs(wx)>50){wGest=true;lbStep(wx>0?1:-1);wx=0}return}if(Math.abs(e.deltaY)>4)closeLb()},{passive:false});
+let tx0=null,ty0=null;lb.addEventListener("touchstart",e=>{if(e.touches.length>1){tx0=ty0=null;return}tx0=e.touches[0].clientX;ty0=e.touches[0].clientY},{passive:true});
+lb.addEventListener("touchmove",e=>{if(e.touches.length>1||tx0===null){tx0=ty0=null;return}const dx=e.touches[0].clientX-tx0,dy=e.touches[0].clientY-ty0;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){tx0=ty0=null;noClick=true;setTimeout(()=>{noClick=false},500);lbStep(dx<0?1:-1)}else if(Math.abs(dy)>24&&Math.abs(dy)>Math.abs(dx)){tx0=ty0=null;closeLb()}},{passive:true});
+let mx0=null;lb.addEventListener("mousedown",e=>{mx0=e.clientX});lb.addEventListener("mouseup",e=>{if(mx0===null)return;const dx=e.clientX-mx0;mx0=null;if(Math.abs(dx)>40){noClick=true;lbStep(dx<0?1:-1)}});
+lb.addEventListener("dragstart",e=>e.preventDefault());
+document.addEventListener("keydown",e=>{if(lb.hidden)return;if(e.key==="ArrowRight"){e.preventDefault();lbStep(1)}else if(e.key==="ArrowLeft"){e.preventDefault();lbStep(-1)}else if(["ArrowDown","ArrowUp","PageDown","PageUp"," "].includes(e.key)){e.preventDefault();closeLb()}});
 /* UX-03: zmiana adresu (np. „wstecz”) zamyka powiększenie od razu */
 window.__lbReset=()=>{if(lb.hidden)return;lb.hidden=true;lb.classList.remove("on");lbI.style.transform="";lbI.style.transition="";document.body.style.overflow="";busy=false;showImk("")};
 /* PRA-22: w powiększeniu Tab nie wychodzi poza okno */
@@ -517,3 +573,5 @@ document.addEventListener("keydown",e=>{if(e.key==="Tab"&&!lb.hidden){e.preventD
 document.addEventListener("keydown",e=>{const f=e.target.closest&&e.target.closest("figure[data-i]");if(f&&lb.hidden&&(e.key==="Enter"||e.key===" ")){e.preventDefault();openLb(+f.dataset.i,f)}});
 document.addEventListener("keydown",e=>{if(e.key!=="Escape")return;if(!lb.hidden)closeLb();else if(!mnav.hidden){setMenu(false);mb.focus()}});
 })();
+/* Pracownia: rozwinięcia jak akordeon – otwarcie jednego zamyka drugie */
+document.addEventListener("toggle",e=>{const d=e.target;if(!(d&&d.classList&&d.classList.contains("more-d")&&d.open))return;document.querySelectorAll(".more-d[open]").forEach(x=>{if(x!==d)x.open=false});requestAnimationFrame(()=>{const h=(document.getElementById("hdr")||{}).offsetHeight||0,top=d.getBoundingClientRect().top;if(top<h+8)window.scrollBy({top:top-h-16,behavior:"smooth"})})},true);

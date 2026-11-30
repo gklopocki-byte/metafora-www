@@ -172,6 +172,7 @@ figcaption{margin-top:10px;font-size:11px;letter-spacing:.14em;text-transform:up
 .team.sm.w7{align-items:start}.person.pt{padding-top:14px;border-top:1px solid var(--line,#ddd)}
 .person .pf{display:block;font-size:13px;color:var(--ink);margin-top:6px;line-height:1.45}
 .person .pm{display:block;font-size:12.5px;color:var(--ink-2);margin-top:2px;text-decoration:none;border-bottom:1px solid transparent;width:max-content;max-width:100%;overflow-wrap:anywhere}.person .pm:hover{border-bottom-color:currentColor}
+.foot-a{margin-top:10px;font-size:11.5px;color:var(--ink-2);line-height:1.5}
 .person .pqs{display:block;margin:8px 0 6px}
 .person .pq{display:block;font-size:12px;color:var(--ink-2);line-height:1.45}
 .person .pq abbr{text-decoration:none;cursor:help}
@@ -233,7 +234,7 @@ figcaption{margin-top:10px;font-size:11px;letter-spacing:.14em;text-transform:up
 .grow figure{min-width:0;background:var(--tint);cursor:zoom-in}
 .grow img{width:100%;height:auto;aspect-ratio:var(--r)}
 .ghead{text-align:center;padding:clamp(36px,4vw,60px) 0 clamp(8px,1.5vw,16px)}
-@media (max-width:640px){.grow{flex-wrap:wrap}.grow:not(.portr) figure{flex-basis:100% !important}}
+@media (max-width:640px){.grow{flex-wrap:wrap}.grow:not(.portr):not(.sm) figure{flex-basis:100% !important}.grow.sm figure{flex-basis:calc(50% - var(--gap)/2) !important}}
 .plan{margin-top:clamp(80px,9vw,140px);border-top:1px solid var(--line);padding-top:clamp(36px,4vw,56px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px var(--gap)}
 .plan .pi{grid-column:1/4;display:grid;gap:16px;align-content:start}
 .plan .pi h2{font-size:12px;letter-spacing:var(--caps);text-transform:uppercase;font-weight:500}
@@ -289,11 +290,11 @@ body.hero-on main#main{padding-top:0}
 .hdr .logo img{transition:opacity .7s ease}
 .hdr .logo .lw{position:absolute;inset:0;opacity:0}
 .hdr .nav a,.hdr .menu-b{transition:color .7s ease}
-.hdr::before{content:"";position:absolute;inset:0 0 -120px;background:linear-gradient(rgba(0,0,0,.46),rgba(0,0,0,.16) 60%,rgba(0,0,0,0));pointer-events:none;z-index:-1;opacity:0;transition:opacity .7s ease}
+.hdr::before{content:"";position:absolute;inset:0 0 -150px;background:linear-gradient(rgba(0,0,0,.56),rgba(0,0,0,.34) 38%,rgba(0,0,0,.12) 72%,rgba(0,0,0,0));pointer-events:none;z-index:-1;opacity:0;transition:opacity .7s ease}
 .hdr .sub{transition:background-color .7s ease}
 body.hero-on:not(.solid) .hdr{background:rgba(255,255,255,0);color:#fff}
 body.hero-on:not(.solid) .hdr::before{opacity:1}
-body.hero-on:not(.solid) .hdr .nav a,body.hero-on:not(.solid) .hdr .menu-b{text-shadow:0 0 12px rgba(0,0,0,.35)}
+body.hero-on:not(.solid) .hdr .nav a,body.hero-on:not(.solid) .hdr .menu-b{text-shadow:0 0 10px rgba(0,0,0,.45),0 0 2px rgba(0,0,0,.3)}
 body.hero-on:not(.solid) .hdr .logo .lg{opacity:0}
 body.hero-on:not(.solid) .hdr .logo .lw{opacity:1}
 body.hero-on:not(.solid) .hdr .nav a,body.hero-on:not(.solid) .hdr .menu-b{color:#fff}
@@ -431,6 +432,13 @@ figure[data-i]:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 }
 
 .imk.dk{color:#fff;text-shadow:0 0 6px rgba(0,0,0,.6)}
+/* podmenu (Prace → Architektura, Wnętrza, Design; Studio → …) rozwija się poziomo w jednym wierszu pod menu – nic się nie przesłania */
+@media (min-width:901px){
+  .nav>ul{position:relative}
+  .nav>ul>li{position:static}
+  .nav .sub{left:50%;right:auto;transform:translateX(-50%);top:100%;width:max-content;min-width:calc(100% + 80px);padding:4px 40px 14px;flex-direction:row;justify-content:center;gap:clamp(18px,2vw,30px)}
+}
+
 
 /* kontakt: telefon i e-mail jako linki */
 .contact a.v{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
@@ -503,3 +511,22 @@ figure[data-i]:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .hero-s h1{font-size:clamp(22px,2.7vw,40px);font-weight:300;letter-spacing:.14em;margin:0 -.14em 0 0;text-transform:uppercase;line-height:1.35;text-wrap:balance}
 .hero-s .l{font-size:clamp(14px,1.05vw,16px);line-height:1.7;max-width:62ch;margin:6px 0 0;color:rgba(255,255,255,.92)}
 @media (max-width:700px){.hero-s{top:40%}.hero-s .l{display:none}}
+
+/* pracownia: podpis i rozwijane rozwinięcia */
+.about .sig{margin-top:.2em}
+.about .more-d{border-top:1px solid var(--line);padding:12px 0;display:block}
+.about .more-d:last-of-type{border-bottom:1px solid var(--line)}
+.about .more-d summary{cursor:pointer;font-size:11px;font-weight:500;letter-spacing:var(--caps);text-transform:uppercase;list-style:none}
+.about .more-d summary::-webkit-details-marker{display:none}
+.about .more-d summary::after{content:" +"}
+.about .more-d[open] summary::after{content:" –"}
+.about .more-d p{margin-top:1em}
+.about .f1,.about .t1{align-self:start}
+
+/* linki do filmów pod opisem projektu */
+.p-fl{margin-top:26px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.p-fl a{font-size:11.5px;letter-spacing:var(--caps);text-transform:uppercase;color:inherit;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:3px}
+.p-fl a:hover{border-bottom-color:currentColor}
+.p-d p+p{margin-top:1em}
+
+.film-l{margin-top:48px;display:grid;gap:10px}
