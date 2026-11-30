@@ -33,3 +33,6 @@ AddType font/woff2 .woff2
 <IfModule mod_headers.c>
   Header set X-Robots-Tag "noindex, nofollow" env=NOINDEX_HOST
 </IfModule>
+
+# Strona 404 z menu (generowana przez tools/prerender.mjs). Dodane 30.11.2026 (Z-261130-05).
+ErrorDocument 404 /404.html

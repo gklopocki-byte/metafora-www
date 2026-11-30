@@ -6,10 +6,76 @@ Kontakt: biuro@metaforaarchitekci.pl, +48 606 355 220, ul. Legnicka 55/10, 54-20
 Uwaga o autorstwie: prace sprzed 2026 r. są dorobkiem architektów zespołu (autorzy wymienieni przy projektach), nie spółki. Wizualizacje i zdjęcia poprawiane AI są oznaczone.
 
 ## Strony
-- [Projekty](https://metaforaarchitekci.pl/#prace): domy, zabudowa mieszkaniowa, obiekty usługowe, hotele, wnętrza, design
+- [Strona główna](https://metaforaarchitekci.pl/): wybrane prace, dziedziny, kontakt
+- [Prace](https://metaforaarchitekci.pl/#prace): wszystkie kategorie (domy, zabudowa mieszkaniowa, obiekty usługowe, hotele, wnętrza, design)
 - [Indeks wszystkich prac](https://metaforaarchitekci.pl/#indeks)
-- [Pracownia](https://metaforaarchitekci.pl/#o-nas): idea „architektura to relacje”
-- [Proces](https://metaforaarchitekci.pl/#proces): fazy współpracy od rozmowy o marzeniach po nadzór i wprowadzenie się
-- [WoodGood](https://metaforaarchitekci.pl/#woodgood): domy modułowe z CLT
-- [Zespół](https://metaforaarchitekci.pl/#zespol)
-- [Kontakt](https://metaforaarchitekci.pl/#kontakt)
+- [Pracownia](https://metaforaarchitekci.pl/pracownia/): idea „architektura to relacje”
+- [Proces](https://metaforaarchitekci.pl/proces/): fazy współpracy od rozmowy o marzeniach po nadzór i wprowadzenie się
+- [WoodGood](https://metaforaarchitekci.pl/woodgood/): domy modułowe z CLT
+- [Zespół](https://metaforaarchitekci.pl/zespol/)
+- [Media](https://metaforaarchitekci.pl/media/): nagrody i wyróżnienia 2000–2018 (m.in. VASCO Integracja 2008, konkurs „Dom ceramiczny z poddaszem użytkowym” 2004, nominacja Murator 2018), publikacja bizneshotel 2015, filmy i videocast RTCK
+- [Kontakt](https://metaforaarchitekci.pl/kontakt/)
+
+## Projekty
+### Architektura
+- [Dom pod Ślężą](https://metaforaarchitekci.pl/projekt/dom-sleza/): Dom jednorodzinny, gmina Kobierzyce, 2025
+- [Dom w Nowym Sączu](https://metaforaarchitekci.pl/projekt/dom-nowy-sacz/): Dom jednorodzinny, Nowy Sącz, osiedle Sączne Wzgórze, 2020
+- [Dom parterowy w Nowym Sączu](https://metaforaarchitekci.pl/projekt/dom-parterowy-nowy-sacz/): Dom jednorodzinny, Nowy Sącz, osiedle Sączne Wzgórze, 2021
+- [WoodGood MD1 – dom modułowy](https://metaforaarchitekci.pl/projekt/dom-woodgood-d1/): Dom modułowy rekreacyjny, 2025
+- [WoodGood Trzcińsko – zespół domów](https://metaforaarchitekci.pl/projekt/dom-woodgood-trzcinsko/): Zespół domów z CLT, Rudawy Janowickie, 2026
+- [WoodGood H 2026 – dom parterowy](https://metaforaarchitekci.pl/projekt/dom-woodgood-h2026/): Dom parterowy z CLT, 2026
+- [WoodGood H 0913 – dom w Wierzbicach](https://metaforaarchitekci.pl/projekt/dom-k2-wierzbice/): Dom z CLT z poddaszem, Wierzbice, 2024
+- [WoodGood H 2122 – dom zagrodowy](https://metaforaarchitekci.pl/projekt/dom-woodgood-h2122/): Dom zagrodowy z CLT, Wierzbice, 2024
+- [Dom w Chwałowicach](https://metaforaarchitekci.pl/projekt/dom-chwalowice/): Dom jednorodzinny, 2020
+- [Dom na Biskupinie](https://metaforaarchitekci.pl/projekt/dom-wroclaw-biskupin/): Dom jednorodzinny, Wrocław, Biskupin, 2011
+- [Dom w Wilczycach](https://metaforaarchitekci.pl/projekt/dom-wilczyce/): Dom jednorodzinny, Wilczyce, 2012
+- [Dom w Trzcińsku](https://metaforaarchitekci.pl/projekt/dom-w-trzcinsku/): Dom jednorodzinny, Rudawy Janowickie, 2024
+- [Dom w Mrozowie](https://metaforaarchitekci.pl/projekt/dom-h010-mrozow/): Dom jednorodzinny, gmina Miękinia, ok. 2019
+- [Dom K7](https://metaforaarchitekci.pl/projekt/dom-k7/): Dom jednorodzinny, 2010
+- [Dom K8](https://metaforaarchitekci.pl/projekt/dom-k8/): Dom jednorodzinny, 2006
+- [Dom w Kudowie-Zdroju](https://metaforaarchitekci.pl/projekt/dom-kudowa-zdroj/): Dom jednorodzinny, Kudowa-Zdrój, 2014
+- [Dom w Białym Kościele](https://metaforaarchitekci.pl/projekt/dom-bialy-kosciol/): Dom jednorodzinny, 2022
+- [Dom z CLT w Czernej](https://metaforaarchitekci.pl/projekt/dom-czerna/): Dom jednorodzinny, 2026
+- [Dom w Ostrowie](https://metaforaarchitekci.pl/projekt/dom-ostrow/): Dom jednorodzinny, 2019
+- [WoodGood Pireneje – domy weekendowo-całoroczne](https://metaforaarchitekci.pl/projekt/dom-pireneje/): Domy weekendowo-całoroczne z CLT, Saillagouse, Francja, 2011
+- [Osiedle UNILIVING Leśnica](https://metaforaarchitekci.pl/projekt/mieszk-osiedle-wroclaw-lesnica/): Zabudowa mieszkaniowa, Wrocław-Leśnica, 2023–2024
+- [Osiedle RTCK – Sączne Wzgórze](https://metaforaarchitekci.pl/projekt/mieszk-osiedle-saczne-wzgorze/): Zabudowa mieszkaniowa, Nowy Sącz, 2020
+- [Apartamenty w Szczytnej](https://metaforaarchitekci.pl/projekt/mieszk-apartamenty-szczytna/): Zabudowa mieszkaniowa, Szczytna, 2012
+- [Domy szeregowe w Ostródzie](https://metaforaarchitekci.pl/projekt/mieszk-ostroda-szeregowce/): Zabudowa mieszkaniowa, Ostróda, 2020
+- [Zespół domów w Ostródzie](https://metaforaarchitekci.pl/projekt/mieszk-ostroda-zespol/): Zabudowa mieszkaniowa, Ostróda, 2014
+- [Domy w Ostródzie](https://metaforaarchitekci.pl/projekt/mieszk-ostroda-domy/): Zabudowa mieszkaniowa, Ostróda, 2014
+- [Budynek konferencyjno-biurowy](https://metaforaarchitekci.pl/projekt/kom-biurowiec-wroclaw/): Budynek konferencyjno-biurowy, Wrocław, 2000
+- [Budynek biurowy w Oławie](https://metaforaarchitekci.pl/projekt/kom-olawa/): Budynek biurowy, Oława, 2008
+- [Stacja kontroli pojazdów w Brzezince Średzkiej](https://metaforaarchitekci.pl/projekt/oskp-brzezinka-sredzka/): Stacja kontroli pojazdów, Brzezinka Średzka, 2026
+- [Hala serwisowa w Błoniach](https://metaforaarchitekci.pl/projekt/kom-hala-blonie/): Hala serwisowa z częścią biurową, Błonia, gmina Miękinia, 2024
+- [Fort](https://metaforaarchitekci.pl/projekt/kom-fort-warszawa/): Obiekt komercyjny, Warszawa, 2023
+
+### Wnętrza
+- [Hotel w Brzegu](https://metaforaarchitekci.pl/projekt/hotel-brzeg/): Hotel, Brzeg, 2015
+- [Hotel Scandic](https://metaforaarchitekci.pl/projekt/hotel-scandic/): Hotel, 2014
+- [Akademia Końska](https://metaforaarchitekci.pl/projekt/kom-akademia-konska/): Hotel, Kuraszków, 2015
+- [Hotel Holiday Inn Express](https://metaforaarchitekci.pl/projekt/hotel-holiday-inn-express/): Hotel, Wrocław, 2020
+- [Hotel Radisson](https://metaforaarchitekci.pl/projekt/hotel-radisson-warszawa/): Hotel, Warszawa, 2015
+- [Mieszkanie na Jeżycach](https://metaforaarchitekci.pl/projekt/wnetrze-poznan-jezyce/): Wnętrze, Poznań, Jeżyce, 2018–2019
+- [Apartament Angel River](https://metaforaarchitekci.pl/projekt/wnetrze-angel-river/): Wnętrze, Wrocław, 2024
+- [Mieszkanie Rondo](https://metaforaarchitekci.pl/projekt/wnetrze-mieszkanie-rondo/): Wnętrze, Wrocław, 2025
+- [Dom Magnoliowa](https://metaforaarchitekci.pl/projekt/wnetrze-dom-magnoliowa/): Wnętrze, Wrocław, 2026
+- [Wnętrza domu w Warszawie](https://metaforaarchitekci.pl/projekt/wnetrze-dom-warszawa/): Wnętrze, Warszawa, 2026
+- [Wnętrze na Borku](https://metaforaarchitekci.pl/projekt/wnetrze-wroclaw-borek/): Wnętrze, Wrocław, Borek
+- [Mieszkanie na Nadodrzu](https://metaforaarchitekci.pl/projekt/wnetrze-wroclaw-nadodrze/): Wnętrze, Wrocław, Nadodrze, 2015
+- [Hol budynku Nowa Manufaktura](https://metaforaarchitekci.pl/projekt/wnetrze-hol-nowa-manufaktura/): Wnętrze, Wrocław, 2024
+
+### Design
+- [Fotel ogrodowy WOODSTUFF](https://metaforaarchitekci.pl/projekt/design-fotel-woodstuff/): Design, 2003–2026
+- [Dystrybutor paliw 4-TU](https://metaforaarchitekci.pl/projekt/design-dystrybutor-4tu/): Design, 2003
+- [Lampa UNIC](https://metaforaarchitekci.pl/projekt/design-lampa-unic/): Design, 2020
+- [Kabina prysznicowa T-port](https://metaforaarchitekci.pl/projekt/design-kabina-tport/): Design, 2003
+- [Słupek informacyjny Infomat](https://metaforaarchitekci.pl/projekt/design-slupek-infomat/): Design, 2002
+- [Branding Akademii Kuraszków](https://metaforaarchitekci.pl/projekt/design-branding-akademia/): Design, Kuraszków, 2016
+- [Logo Simba](https://metaforaarchitekci.pl/projekt/design-logo-simba/): Design, 2015
+- [Branding Hospicjum św. Świerada](https://metaforaarchitekci.pl/projekt/design-branding-hospicjum/): Design, Świdnica, 2025
+- [Branding NEODOMI](https://metaforaarchitekci.pl/projekt/design-branding-neodomi/): Design, Wrocław, 2024
+- [Branding Language Tourism](https://metaforaarchitekci.pl/projekt/design-branding-language-tourism/): Design, Ostrów Wielkopolski, 2006
+- [Branding New Choice Nutrition](https://metaforaarchitekci.pl/projekt/design-branding-new-choice-nutrition/): Design, Manlius, USA, 2008
+- [Branding WoodGood](https://metaforaarchitekci.pl/projekt/design-branding-woodgood/): Design, Wrocław, 2025
+- [Branding Siente](https://metaforaarchitekci.pl/projekt/design-branding-siente/): Design, 2015
