@@ -1,0 +1,4 @@
+0 surowa.txt
+0 spis_katalogi_i_obrazy.txt
+0 total
+find: Not connected
