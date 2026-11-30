@@ -17,10 +17,16 @@ jobs:
           U: ${{ secrets.FTP_USERNAME }}
           P: ${{ secrets.FTP_PASSWORD }}
         run: |
-          lftp -u "$U","$P" "$S" -e "set ssl:verify-certificate no; set ftp:ssl-allow yes; find --maxdepth=5 / ; bye" > surowa.txt 2> blad.txt || true
+          echo "dlugosc S=${#S} U=${#U} P=${#P}" > podsumowanie.txt
+          H="${S#ftp://}"; H="${H#ftps://}"; H="${H%/}"
+          for opt in "set ftp:ssl-allow no; set ftp:passive-mode yes" "set ftp:ssl-force yes; set ssl:verify-certificate no" "set ftp:ssl-allow yes; set ssl:verify-certificate no; set ftp:passive-mode no"; do
+            echo "== $opt" >> podsumowanie.txt
+            timeout 300 lftp -e "set net:max-retries 2; set net:timeout 20; $opt; open -u \"$U\",\"$P\" ftp://$H; cls -1 / ; find --maxdepth=5 / ; bye" > surowa.txt 2> blad.txt || true
+            wc -l < surowa.txt >> podsumowanie.txt; head -5 blad.txt >> podsumowanie.txt
+            [ -s surowa.txt ] && break
+          done
           grep -iE '/$|\.(jpe?g|png|gif|webp|pdf)$' surowa.txt > spis_katalogi_i_obrazy.txt || true
-          wc -l surowa.txt spis_katalogi_i_obrazy.txt > podsumowanie.txt
-          sed -E 's/(pass|user)[^ ]*/***/Ig' blad.txt | head -20 >> podsumowanie.txt
+          wc -l spis_katalogi_i_obrazy.txt >> podsumowanie.txt
           rm -f surowa.txt blad.txt
       - name: Zapis w gałęzi
         run: |
