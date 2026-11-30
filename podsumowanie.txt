@@ -1,4 +1,17 @@
-0 surowa.txt
-0 spis_katalogi_i_obrazy.txt
-0 total
+dlugosc S=0 U=0 P=0
+== set ftp:ssl-allow no; set ftp:passive-mode yes
+0
+open: Not connected
+Not connected
 find: Not connected
+== set ftp:ssl-force yes; set ssl:verify-certificate no
+0
+open: Not connected
+Not connected
+find: Not connected
+== set ftp:ssl-allow yes; set ssl:verify-certificate no; set ftp:passive-mode no
+0
+open: Not connected
+Not connected
+find: Not connected
+0 spis_katalogi_i_obrazy.txt
