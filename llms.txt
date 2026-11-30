@@ -63,6 +63,9 @@ Uwaga o autorstwie: prace sprzed 2026 r. są dorobkiem architektów zespołu (au
 - [Wnętrza domu w Warszawie](https://metaforaarchitekci.pl/projekt/wnetrze-dom-warszawa/): Wnętrze, Warszawa, 2026
 - [Wnętrze na Borku](https://metaforaarchitekci.pl/projekt/wnetrze-wroclaw-borek/): Wnętrze, Wrocław, Borek
 - [Mieszkanie na Nadodrzu](https://metaforaarchitekci.pl/projekt/wnetrze-wroclaw-nadodrze/): Wnętrze, Wrocław, Nadodrze, 2015
+- [Mieszkanie we Wrocławiu (VASCO 2008)](https://metaforaarchitekci.pl/projekt/wnetrze-mieszkanie-wroclaw-2008/): Wnętrze, Wrocław, 2008–2009
+- [Studio mieszkalne we Wrocławiu](https://metaforaarchitekci.pl/projekt/wnetrze-studio-wroclaw-2007/): Wnętrze, Wrocław, 2006–2007
+- [Kawiarnia Piano Caffe w Ostrowie Wlkp.](https://metaforaarchitekci.pl/projekt/wnetrze-piano-caffe-ostrow/): Wnętrze, Ostrów Wielkopolski, 2007
 - [Hol budynku Nowa Manufaktura](https://metaforaarchitekci.pl/projekt/wnetrze-hol-nowa-manufaktura/): Wnętrze, Wrocław, 2024
 
 ### Design
@@ -79,3 +82,7 @@ Uwaga o autorstwie: prace sprzed 2026 r. są dorobkiem architektów zespołu (au
 - [Branding New Choice Nutrition](https://metaforaarchitekci.pl/projekt/design-branding-new-choice-nutrition/): Design, Manlius, USA, 2008
 - [Branding WoodGood](https://metaforaarchitekci.pl/projekt/design-branding-woodgood/): Design, Wrocław, 2025
 - [Branding Siente](https://metaforaarchitekci.pl/projekt/design-branding-siente/): Design, 2015
+- [Ławka WOODSTUFF](https://metaforaarchitekci.pl/projekt/design-lawka-woodstuff/): Design, 2003
+- [Hoker CZAIR](https://metaforaarchitekci.pl/projekt/design-hoker-czair/): Design, 2002
+- [Gazetka CERMAGIA dla firmy Cermag](https://metaforaarchitekci.pl/projekt/design-gazeta-cermagia/): Design, Wrocław, 2004
+- [Branding Marketing Lab](https://metaforaarchitekci.pl/projekt/design-branding-marketing-lab/): Design, 2002–2009
