@@ -1,4 +1,4 @@
-/* Wygenerowane przez tools/obrazy.mjs 261201_0054 – nie edytowac. Rzeczywiste wymiary zdjec [szerokosc,wysokosc] (strona liczy z nich srcset/width/height). */
+/* Wygenerowane przez tools/obrazy.mjs 261201_0255 – nie edytowac. Rzeczywiste wymiary zdjec [szerokosc,wysokosc] (strona liczy z nich srcset/width/height). */
 window.WARIANTY={
 "biura-warszawa":{"01":[1800,1013],"04":[1800,1013],"03":[1800,1013],"02":[1800,1013],"05":[1800,1013],"t":[1000,563]},
 "design-branding-akademia":{"01":[2400,2400],"03":[1800,1800],"02":[1800,1800],"04":[1800,1800],"t":[1100,1100]},
@@ -15,7 +15,7 @@ window.WARIANTY={
 "design-hoker-czair":{"04":[285,360],"01":[365,360],"02":[358,360],"03":[312,360],"05":[329,360],"06":[455,360]},
 "design-kabina-tport":{"01":[1074,1464],"02":[1086,1448],"03":[1086,1448],"04":[1084,1451],"05":[1090,1443],"06":[1087,1446],"07":[1076,1462],"08":[1254,1254],"t":[1000,1363]},
 "design-lampa-unic":{"02":[1800,1013],"01":[2560,1440],"03":[1800,1013],"t":[1400,788]},
-"design-lawka-woodstuff":{"03":[392,360],"01":[374,360],"02":[374,360]},
+"design-lawka-woodstuff":{"02":[2400,1600],"01":[2400,1600],"03":[2400,1600],"04":[2400,1600],"t":[1100,733],"05":[2400,1600]},
 "design-logo-simba":{"01":[2400,1600],"02":[1800,1200],"04":[1800,1200],"03":[1800,1200],"t":[1100,733]},
 "design-publikacja-bizneshotel-2015":{"03":[2400,1600],"t":[880,1100],"02":[2400,1600],"04":[1920,2400],"01":[1920,2400]},
 "design-slupek-infomat":{"01":[2400,2400],"02":[1800,1800],"03":[1800,1800],"04":[1800,1800],"t":[1100,1100]},
