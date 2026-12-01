@@ -1,4 +1,4 @@
-/* Wygenerowane przez tools/obrazy.mjs 261201_2249 – nie edytowac. Rzeczywiste wymiary zdjec [szerokosc,wysokosc] (strona liczy z nich srcset/width/height). */
+/* Wygenerowane przez tools/obrazy.mjs 261201_2251 – nie edytowac. Rzeczywiste wymiary zdjec [szerokosc,wysokosc] (strona liczy z nich srcset/width/height). */
 window.WARIANTY={
 "biura-warszawa":{"01":[1800,1013],"04":[1800,1013],"03":[1800,1013],"02":[1800,1013],"05":[1800,1013],"t":[1000,563]},
 "design-branding-akademia":{"01":[2400,2400],"03":[1800,1800],"02":[1800,1800],"04":[1800,1800],"t":[1100,1100]},
