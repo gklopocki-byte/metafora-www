@@ -1,10 +1,10 @@
-/* Wygenerowane przez tools/obrazy.mjs 261201_0255 – nie edytowac. Rzeczywiste wymiary zdjec [szerokosc,wysokosc] (strona liczy z nich srcset/width/height). */
+/* Wygenerowane przez tools/obrazy.mjs 261201_0259 – nie edytowac. Rzeczywiste wymiary zdjec [szerokosc,wysokosc] (strona liczy z nich srcset/width/height). */
 window.WARIANTY={
 "biura-warszawa":{"01":[1800,1013],"04":[1800,1013],"03":[1800,1013],"02":[1800,1013],"05":[1800,1013],"t":[1000,563]},
 "design-branding-akademia":{"01":[2400,2400],"03":[1800,1800],"02":[1800,1800],"04":[1800,1800],"t":[1100,1100]},
 "design-branding-hospicjum":{"02":[1800,1440],"01":[2400,2400],"03":[1800,1012],"04":[1800,1800],"06":[1800,1800],"05":[1800,1800],"t":[1100,1100]},
 "design-branding-language-tourism":{"01":[1920,2400],"02":[1440,1800],"03":[1440,1800],"t":[880,1100]},
-"design-branding-marketing-lab":{"01":[800,350],"02":[800,336],"03":[562,800]},
+"design-branding-marketing-lab":{"04":[2244,2804],"02":[2244,2804],"03":[2244,2804],"t":[880,1100],"01":[2244,2804],"05":[2244,2804],"06":[2244,2804]},
 "design-branding-neodomi":{"01":[1920,2400],"03":[1440,1800],"02":[1440,1800],"04":[1800,1200],"05":[1800,1200],"06":[1440,1800],"t":[880,1100]},
 "design-branding-new-choice-nutrition":{"01":[1920,2400],"02":[1440,1800],"03":[1440,1800],"t":[880,1100]},
 "design-branding-siente":{"03":[1920,2400],"02":[1920,2400],"01":[1920,2400],"04":[1920,2400],"t":[880,1100],"06":[1920,2400],"05":[1920,2400]},
