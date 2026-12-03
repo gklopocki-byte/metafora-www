@@ -1,6 +1,22 @@
 # Metafora Architekci – cache i typy plików (LiteSpeed/Apache). Dodane 29.11.2026 (K-082).
 # Zasada: zdjęcia w p/ mają adresy z ?v=<numer projektu> (podbijany przy podmianie) – cache 1 rok w p/.htaccess.
 # Skrypty/style/dane: krótki cache + walidacja (index.html dopisuje ?v=RRMMDDx; zmieniając site.js/site.css/projekty.js/warianty.js podbij to v w index.html).
+# K-082 audyt Z-261203-27 (3.12.2026): przekierowania, blokady plików wewnętrznych, nagłówki bezpieczeństwa.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # www -> bez www (od razu https, jedno przekierowanie)
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+  # http -> https
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  # Pliki wewnętrzne – 403 na wszystkich hostach
+  RewriteRule ^(tools|_tymczasowa|_stare|\.git|\.github|\.claude)(/|$) - [F,L]
+  RewriteRule \.(md|mjs|py|yml|yaml|bak|orig|old|sql|sh|log)$ - [F,L]
+  RewriteRule (^|/)\.(?!well-known) - [F,L]
+</IfModule>
+
 AddType image/webp .webp
 AddType image/avif .avif
 AddType font/woff2 .woff2
@@ -36,3 +52,14 @@ AddType font/woff2 .woff2
 
 # Strona 404 z menu (generowana przez tools/prerender.mjs). Dodane 30.11.2026 (Z-261130-05).
 ErrorDocument 404 /404.html
+
+# Nagłówki bezpieczeństwa (audyt Z-261203-27). CSP na razie tylko Report-Only, HSTS 5 min – podnieść po udanym starcie.
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set Strict-Transport-Security "max-age=300" env=HTTPS
+  Header always set Content-Security-Policy-Report-Only "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+</IfModule>
