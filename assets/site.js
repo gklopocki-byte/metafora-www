@@ -407,7 +407,8 @@ function subOpen(){
   if(!s){b.classList.remove("subopen");b.style.removeProperty("--cut");b.style.removeProperty("--subpad");stkTop=hdrEl.offsetHeight+STKGAP;return}
   const r=s.getBoundingClientRect(),a=s.querySelector("a").getBoundingClientRect(),hb=hdrEl.getBoundingClientRect();
   b.classList.add("subopen");
-  b.style.setProperty("--cut",Math.round(a.top-hb.top)+"px");
+  const fs=parseFloat(getComputedStyle(s.querySelector("a")).fontSize)||11;
+  b.style.setProperty("--cut",Math.round(a.top+a.height/2-hb.top+fs*.7)+"px"); /* GK 4.12: treść chowa się pod podmenu, linia cięcia pół wysokości litery pod napisami */
   b.style.setProperty("--subpad",Math.max(0,Math.round(r.bottom-hb.bottom+SUBGAP))+"px");
   stkTop=Math.round(r.bottom+STKGAP);
 }

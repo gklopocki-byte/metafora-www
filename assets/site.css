@@ -543,3 +543,8 @@ figure[data-i]:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
   .hdr .nav .sub a{color:var(--ink);text-shadow:0 0 2px var(--paper),0 0 6px var(--paper),0 0 12px var(--paper),0 0 20px var(--paper)}
   body.hero-on:not(.solid) .hdr .nav .sub a{color:#fff;text-shadow:0 0 2px rgba(0,0,0,.55),0 0 8px rgba(0,0,0,.5),0 0 18px rgba(0,0,0,.4)}
 }
+
+/* GK 4.12.2026: przy otwartym podmenu (strony grupy) zdjęcia i tekst chowają się już pod podmenu – papier do linii pół wysokości litery pod napisami podmenu (--cut z site.js) */
+@media (min-width:901px){
+  body.subopen:not(.hero-on) .hdr::after,body.subopen.hero-on.solid .hdr::after{content:"";position:absolute;left:0;right:0;top:0;height:var(--cut,104px);background:var(--paper);z-index:-1;pointer-events:none}
+}
