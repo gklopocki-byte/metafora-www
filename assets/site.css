@@ -548,3 +548,11 @@ figure[data-i]:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 @media (min-width:901px){
   body.subopen:not(.hero-on) .hdr::after,body.subopen.hero-on.solid .hdr::after{content:"";position:absolute;left:0;right:0;top:0;height:var(--cut,104px);background:var(--paper);z-index:-1;pointer-events:none}
 }
+
+/* GK 4.12.2026: logo w belce górnej ×1,5 (85→128 px, telefon 58→87 px); belka wyższa, żeby logo miało oddech */
+:root{--hdr:118px}
+.hdr .logo{width:128px}
+@media (max-width:900px){
+  :root{--hdr:82px}
+  .hdr .logo,.mnav-top .logo{width:87px}
+}
