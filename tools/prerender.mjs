@@ -158,7 +158,7 @@ async function capture(hash, n, lang = "pl") {
     const M = window.__metafora, cap = window.__cap;
     const map = html => { const t = document.createElement("template"); t.innerHTML = html; t.content.querySelectorAll('a[href^="#"]').forEach(a => { if (a.getAttribute("href") !== "#main") a.setAttribute("href", M.staticHref(a.getAttribute("href"))); }); return t.innerHTML; };
     const v = document.createElement("div"); v.innerHTML = cap.view || "";
-    const ps = [...v.querySelectorAll("p")].map(p => p.textContent.replace(/\s+/g, " ").trim()).filter(t => t.length > 60);
+    const ps = [...v.querySelectorAll("p")].map(p => p.textContent.replace(/\s+/g, " ").trim()).filter(t => t.length > 60 && !t.endsWith("↗"));
     return {
       view: map(cap.view || ""), nav: map(cap.nav || ""), mnavL: map(cap.mnavL || ""), footG: map(cap.footG || ""),
       title: document.title, desc: (document.querySelector('meta[name="description"]') || {}).content || "",

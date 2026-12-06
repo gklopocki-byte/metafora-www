@@ -334,7 +334,7 @@
    "grupa": "03 Szablon strony (nagłówek, stopka, okno powiększenia)",
    "gdzie": "szablon strony › szablon strony",
    "pl": "© 2026 Metafora Architekci Sp. z o.o. – strona i teksty. Prawa do projektów i ilustracji należą do ich autorów. · ul. Legnicka 55/10, 54-203 Wrocław · Sąd Rejonowy dla Wrocławia-Fabrycznej we Wrocławiu, VI Wydział Gospodarczy KRS · KRS 0001273221 · NIP 894 329 66 91 · REGON 545958965 · kapitał zakładowy 5 000,00 zł",
-   "en": "© 2026 Metafora Architekci Sp. z o.o. – website and texts. Rights to the designs and illustrations belong to their authors. · ul. Legnicka 55/10, 54-203 Wrocław · Wrocław-Fabryczna District Court in Wrocław, 6th Commercial Division of the National Court Register (KRS) · KRS 0001273221 · NIP 894 329 66 91 · REGON 545958965 · share capital PLN 5,000.00",
+   "en": "© 2026 Metafora Architekci Sp. z o.o. – website and texts. Rights to the designs and illustrations belong to their authors. · ul. Legnicka 55/10, 54-203 Wrocław · District Court for Wrocław-Fabryczna in Wrocław, 6th Commercial Division of the National Court Register (KRS) · KRS 0001273221 · NIP 894 329 66 91 · REGON 545958965 · share capital PLN 5,000.00",
    "uwaga": ""
   },
   {
@@ -358,7 +358,7 @@
    "grupa": "04 Wspólne (statusy, rodzaje obrazów)",
    "gdzie": "wspólne",
    "pl": "Projekt",
-   "en": "Project",
+   "en": "Design",
    "uwaga": ""
   },
   {
@@ -438,7 +438,7 @@
    "grupa": "05 Strona główna",
    "gdzie": "widok start",
    "pl": "Dbając o relacje między ludźmi w przestrzeni, projektujemy domy, wnętrza, hotele, budynki mieszkalne i usługowe, scenografie i produkt. Dotykamy krajobrazu, bryły i detalu, optyki i haptyki doświadczenia.",
-   "en": "Caring for the relationships between people in space, we design houses, interiors, hotels, residential and commercial buildings, stage sets and products. We work with landscape, form and detail, with the optics and haptics of experience.",
+   "en": "Caring for the relationships between people in space, we design houses, interiors, hotels, residential and commercial buildings, set designs and products. We work with landscape, form and detail, with the optics and haptics of experience.",
    "uwaga": ""
   },
   {
@@ -574,7 +574,7 @@
    "grupa": "07 Pracownia",
    "gdzie": "widok o-nas",
    "pl": "Grzegorz i Hanna Kłopoccy z zespołu Metafory",
-   "en": "Grzegorz and Hanna Kłopocki from the Metafora team",
+   "en": "Grzegorz Kłopocki and Hanna Kłopocka from the Metafora team",
    "uwaga": ""
   },
   {
@@ -590,7 +590,7 @@
    "grupa": "07 Pracownia",
    "gdzie": "widok o-nas",
    "pl": "Od 1997 roku projektuję domy, wnętrza i miejsca, w których ludzie się spotykają. Z czasem zrozumiałem, że najważniejsze w architekturze dzieje się między ludźmi – między tymi, którzy z niej korzystają. Proporcja, kolor i bryła są ważne. Ważne są ergonomia, funkcjonalność i wygoda. Ale design i funkcja mają przede wszystkim służyć temu, żeby ludziom łatwiej się ze sobą żyło i żeby mogli budować relacje.",
-   "en": "I have been designing houses, interiors and places where people meet since 1997. Over time I came to understand that the most important thing in architecture happens between people – between those who use it. Proportion, colour and form matter. So do ergonomics, function and comfort. But design and function above all exist to make it easier for people to live with one another and to build relationships.",
+   "en": "I have been designing houses, interiors and places where people meet since 1997. Over time I came to understand that the most important thing in architecture happens between people – between those who use it. Proportion, colour and form matter. So do ergonomics, function and comfort. But design and function exist, above all, to make it easier for people to live together and to build relationships.",
    "uwaga": ""
   },
   {
@@ -710,7 +710,7 @@
    "grupa": "07 Pracownia",
    "gdzie": "widok o-nas",
    "pl": "domów jednorodzinnych w dorobku naszych architektów",
-   "en": "single-family houses in the body of work of our architects",
+   "en": "single-family houses designed by our architects",
    "uwaga": ""
   },
   {
@@ -790,7 +790,7 @@
    "grupa": "08 Proces",
    "gdzie": "widok proces › opis",
    "pl": "Zapraszamy Cię na sesję twórczą: poznajemy się, inspirujemy się nawzajem, rozmawiamy o marzeniach, rozwiewamy obawy i urealniamy obraz. Analizujemy warunki terenowe – klimat, wiatry, nasłonecznienie, grunt, zieleń, sąsiedztwo, kontekst historyczny, prawo miejscowe i budowlane – a potem nakładamy na nie filtry zależne od Ciebie: styl życia, upodobania, budżet, terminy i cele. Tak powstaje pierwsza przymiarka domu na działce i wstępny program.",
-   "en": "We invite you to a creative session: we get to know each other, inspire one another, talk about dreams, dispel worries and make the picture realistic. We analyse the conditions of the site – climate, winds, sunlight, ground, greenery, neighbourhood, historical context, local and building regulations – and then apply filters that depend on you: lifestyle, preferences, budget, deadlines and goals. This is how the first fitting of the house onto the plot and the preliminary brief come about.",
+   "en": "We invite you to a creative session: we get to know each other, inspire one another, talk about dreams, dispel worries and bring the picture down to earth. We analyse the conditions of the site – climate, winds, sunlight, ground conditions, greenery, neighbourhood, historical context, local and building regulations – and then apply filters that depend on you: lifestyle, preferences, budget, deadlines and goals. This is how the first test fit of the house on the plot and the preliminary brief come about.",
    "uwaga": ""
   },
   {
@@ -806,7 +806,7 @@
    "grupa": "08 Proces",
    "gdzie": "widok proces › wyniki",
    "pl": "Analizy warunków i wytycznych wyjściowych",
-   "en": "Analyses of conditions and starting guidelines",
+   "en": "Analyses of site conditions and baseline requirements",
    "uwaga": ""
   },
   {
@@ -854,7 +854,7 @@
    "grupa": "08 Proces",
    "gdzie": "widok proces › potrzebujemy od Ciebie",
    "pl": "Karty projektu i kwestionariusza do sesji twórczej (wzory wysyłamy), wypisu i wyrysu z rejestru gruntów, miejscowego planu albo decyzji o warunkach zabudowy, opinii geotechnicznej, mapy 1:500 – a przede wszystkim otwartości, szczerości i zaufania. Brakujące dokumenty możemy zlecić w Twoim imieniu.",
-   "en": "The project card and the questionnaire for the creative session (we send templates), an extract and a map extract from the land register, the local spatial development plan or a decision on development conditions, a geotechnical opinion, a 1:500 map – and above all openness, honesty and trust. We can order missing documents on your behalf.",
+   "en": "The project card and the questionnaire for the creative session (we send templates), an extract and plan from the land register, the local spatial development plan or a decision on development conditions, a geotechnical opinion, a 1:500 site survey map – and above all openness, honesty and trust. We can order missing documents on your behalf.",
    "uwaga": ""
   },
   {
@@ -886,7 +886,7 @@
    "grupa": "08 Proces",
    "gdzie": "widok proces › opis",
    "pl": "Układamy sposób i jakość życia w przestrzeni. Świadomie projektujemy relacje między domownikami, między ludźmi a przestrzenią i w samej przestrzeni. Powstaje bryła budynku i idea elewacji wpisana w krajobraz.",
-   "en": "We arrange the way and quality of life in the space. We consciously design the relationships between members of the household, between people and space, and within the space itself. The form of the building and the idea of the elevations take shape, set into the landscape.",
+   "en": "We shape the way and quality of life in the space. We consciously design the relationships between members of the household, between people and space, and within the space itself. The form of the building and the idea of the elevations take shape, set into the landscape.",
    "uwaga": ""
   },
   {
@@ -998,7 +998,7 @@
    "grupa": "08 Proces",
    "gdzie": "widok proces › opis",
    "pl": "Do pracy zapraszamy inżynierów i specjalistów innych branż. To również czas na wystąpienie o warunki przyłączenia mediów i zjazd z drogi – jeśli chcesz, załatwimy to w Twoim imieniu. Rysunki wyglądają już jak budowlane, ale na ich podstawie nie można jeszcze budować.",
-   "en": "We invite engineers and specialists from other disciplines to join the work. This is also the time to apply for conditions for connecting utilities and for the access from the road – if you wish, we will arrange this on your behalf. The drawings already look like construction drawings, but you cannot yet build from them.",
+   "en": "We invite engineers and specialists from other disciplines to join the work. This is also the time to apply for the conditions for connecting utilities and for a driveway connection to the road – if you wish, we will arrange this on your behalf. The drawings already look like construction drawings, but you cannot yet build from them.",
    "uwaga": ""
   },
   {
@@ -1046,7 +1046,7 @@
    "grupa": "08 Proces",
    "gdzie": "widok proces › potrzebujemy od Ciebie",
    "pl": "Ostatecznych decyzji o konstrukcji, elewacjach, dachu i technologiach. Do tego warunków przyłączenia mediów, wyłączenia gruntu z produkcji rolnej, uzgodnienia zjazdu, a na terenach chronionych – uzgodnienia konserwatorskiego.",
-   "en": "Final decisions on structure, elevations, roof and technologies. Together with the conditions for connecting utilities, the removal of the land from agricultural use, the agreement of the road access and, in protected areas, the approval of the conservation officer.",
+   "en": "Final decisions on structure, elevations, roof and technologies. Also the conditions for connecting utilities, the exclusion of the land from agricultural use, approval of the road access and, in protected areas, the conservation officer's approval.",
    "uwaga": ""
   },
   {
@@ -1166,7 +1166,7 @@
    "grupa": "08 Proces",
    "gdzie": "widok proces › opis",
    "pl": "To odpowiedni moment na wybór kierownika budowy. Pomagamy w rozmowach z wykonawcami, w negocjacjach i układaniu harmonogramu. Projekt techniczny nie jest jeszcze dokumentacją wykonawczą.",
-   "en": "This is the right moment to choose the site manager. We help with talks with contractors, with negotiations and with drawing up the schedule. The technical design is not yet the set of working drawings.",
+   "en": "This is the right moment to choose the site manager. We help with talks with contractors, with negotiations and with drawing up the schedule. The technical design is not yet the detailed construction documentation.",
    "uwaga": ""
   },
   {
@@ -1230,7 +1230,7 @@
    "grupa": "08 Proces",
    "gdzie": "widok proces › opis",
    "pl": "Wykonujemy rysunki szczegółowe: od detali architektonicznych przez konstrukcję po instalacje. Zakres ustalamy z kierownikiem budowy – im więcej wyjaśnimy w projekcie, tym mniej zostaje do interpretacji wykonawcy i tym mniej okazji do zmian w umówionych pracach.",
-   "en": "We produce detailed drawings: from architectural details, through structure, to installations. We agree the scope with the site manager – the more we explain in the design, the less is left to the contractor's interpretation and the fewer occasions there are for changes to the agreed work.",
+   "en": "We produce detailed drawings: from architectural details, through structure, to installations. We agree the scope with the site manager – the more we explain in the design, the less is left to the contractor's interpretation and the fewer opportunities there are for changes to the agreed work.",
    "uwaga": ""
   },
   {
@@ -1318,7 +1318,7 @@
    "grupa": "08 Proces",
    "gdzie": "widok proces › opis",
    "pl": "Projektujemy też otoczenie budynku – plany widokowe, sceny, perspektywy, może sad albo zielnik. Inwestycja to cała posesja, więc dom, wnętrze i ogród układamy spójnie, z pomocą specjalistów od zieleni i prac ogrodowych.",
-   "en": "We also design the surroundings of the building – views, scenes, perspectives, perhaps an orchard or a herb garden. The investment is the whole property, so we arrange house, interior and garden coherently, with the help of specialists in planting and garden work.",
+   "en": "We also design the surroundings of the building – views, scenes and vistas, perhaps an orchard or a herb garden. The project covers the whole plot, so we arrange house, interior and garden as one coherent whole, with the help of planting and garden specialists.",
    "uwaga": ""
   },
   {
@@ -1334,7 +1334,7 @@
    "grupa": "08 Proces",
    "gdzie": "widok proces › wyniki",
    "pl": "Rysunki realizacyjne wnętrz",
-   "en": "Interior execution drawings",
+   "en": "Interior working drawings",
    "uwaga": ""
   },
   {
@@ -1390,7 +1390,7 @@
    "grupa": "08 Proces",
    "gdzie": "widok proces › opis",
    "pl": "Wspólnie planujemy miejsce każdego elementu wyposażenia – od tkanin po naczynia i drobiazgi codziennego użytku. Dobrze ułożona przestrzeń od początku to łatwy porządek na lata.",
-   "en": "Together we plan the place of every item of furnishing – from textiles to dishes and small everyday things. A well-arranged space from the start means easy order for years.",
+   "en": "Together we plan the place of every item of furnishing – from textiles to crockery and small everyday things. A well-arranged space from the start means lasting order for years.",
    "uwaga": ""
   },
   {
@@ -1438,7 +1438,7 @@
    "grupa": "08 Proces",
    "gdzie": "widok proces › potrzebujemy od Ciebie",
    "pl": "Bardzo dużego zaangażowania – to Ty będziesz używać każdego zakamarka. Każdą decyzję podejmujemy razem, świadomie i celowo.",
-   "en": "Very great involvement – you will be using every nook. We take every decision together, consciously and purposefully.",
+   "en": "A very high level of involvement – you will be using every nook and cranny. We take every decision together, consciously and purposefully.",
    "uwaga": ""
   },
   {
@@ -1470,7 +1470,7 @@
    "grupa": "10 Zespół",
    "gdzie": "zespół",
    "pl": "upr. bez ograniczeń 156/01/DUW",
-   "en": "unrestricted licence to practise 156/01/DUW",
+   "en": "Polish licence for architectural design, unrestricted in scope, no. 156/01/DUW",
    "uwaga": ""
   },
   {
@@ -1494,7 +1494,7 @@
    "grupa": "10 Zespół",
    "gdzie": "zespół",
    "pl": "upr. bez ograniczeń 157/01/DUW",
-   "en": "unrestricted licence to practise 157/01/DUW",
+   "en": "Polish licence for architectural design, unrestricted in scope, no. 157/01/DUW",
    "uwaga": ""
   },
   {
@@ -1550,7 +1550,7 @@
    "grupa": "10 Zespół",
    "gdzie": "widok zespol › imię i tytuł",
    "pl": "arch. Grzegorz Kłopocki",
-   "en": "=",
+   "en": "Grzegorz Kłopocki",
    "uwaga": ""
   },
   {
@@ -1566,7 +1566,7 @@
    "grupa": "10 Zespół",
    "gdzie": "widok zespol › imię i tytuł",
    "pl": "arch. Klementyna Kopczyńska‑Kłopocka",
-   "en": "=",
+   "en": "Klementyna Kopczyńska‑Kłopocka",
    "uwaga": ""
   },
   {
@@ -1582,7 +1582,7 @@
    "grupa": "10 Zespół",
    "gdzie": "widok zespol › imię i tytuł",
    "pl": "arch. Patryk Flis",
-   "en": "=",
+   "en": "Patryk Flis",
    "uwaga": ""
   },
   {
@@ -1630,7 +1630,7 @@
    "grupa": "10 Zespół",
    "gdzie": "widok zespol › imię i tytuł",
    "pl": "inż. Grzegorz Najbar",
-   "en": "=",
+   "en": "Grzegorz Najbar",
    "uwaga": ""
   },
   {
@@ -1646,7 +1646,7 @@
    "grupa": "10 Zespół",
    "gdzie": "widok zespol › imię i tytuł",
    "pl": "inż. Tomasz Puzanowski",
-   "en": "=",
+   "en": "Tomasz Puzanowski",
    "uwaga": ""
   },
   {
@@ -1662,7 +1662,7 @@
    "grupa": "10 Zespół",
    "gdzie": "widok zespol › imię i tytuł",
    "pl": "inż. Marcin Nejman",
-   "en": "=",
+   "en": "Marcin Nejman",
    "uwaga": ""
   },
   {
@@ -1678,7 +1678,7 @@
    "grupa": "10 Zespół",
    "gdzie": "widok zespol › imię i tytuł",
    "pl": "inż. Mirosław Majda",
-   "en": "=",
+   "en": "Mirosław Majda",
    "uwaga": ""
   },
   {
@@ -1686,7 +1686,7 @@
    "grupa": "10 Zespół",
    "gdzie": "widok zespol › rola",
    "pl": "kierownik budów, nadzory",
-   "en": "construction manager, site supervision",
+   "en": "site manager, construction supervision",
    "uwaga": ""
   },
   {
@@ -1758,7 +1758,7 @@
    "grupa": "11 Media i Filmy",
    "gdzie": "widok media",
    "pl": "Mieszkanie-apartament o powierzchni 90 m² we Wrocławiu (projekt 2008, realizacja 2009). Nagrodę w III edycji konkursu autorzy projektu odebrali na gali w Warszawie 16 maja 2009.",
-   "en": "A 90 m² apartment in Wrocław (designed 2008, built 2009). The authors of the design received the prize in the 3rd edition of the competition at a gala in Warsaw on 16 May 2009.",
+   "en": "A 90 m² flat in Wrocław (designed 2008, built 2009). The authors of the design received the prize in the 3rd edition of the competition at a gala in Warsaw on 16 May 2009.",
    "uwaga": ""
   },
   {
@@ -1886,7 +1886,7 @@
    "grupa": "11 Media i Filmy",
    "gdzie": "widok media",
    "pl": "Wyróżnienie w konkursie na najlepszą realizację roku 2002: aula główna uczelni SWSPiZ w Łodzi, wnętrze o powierzchni ok. 4000 m².",
-   "en": "Honourable mention in the competition for the best completed project of 2002: the main hall of the SWSPiZ university in Łódź, an interior of approx. 4,000 m².",
+   "en": "Honourable mention in the competition for the best completed project of 2002: the main auditorium of the SWSPiZ university in Łódź, an interior of approx. 4,000 m².",
    "uwaga": ""
   },
   {
@@ -2134,7 +2134,7 @@
    "grupa": "12 Kontakt i formularz",
    "gdzie": "formularz",
    "pl": "Otworzyliśmy program pocztowy z gotową wiadomością – wystarczy ją wysłać.",
-   "en": "We have opened your email programme with a ready message – you only need to send it.",
+   "en": "We have opened your email app with a message ready to send – you only need to press send.",
    "uwaga": ""
   },
   {
@@ -2270,7 +2270,7 @@
    "grupa": "12 Kontakt i formularz",
    "gdzie": "widok kontakt",
    "pl": "Administratorem Twoich danych jest Metafora Architekci Sp. z o.o., ul. Legnicka 55/10, 54-203 Wrocław. Dane z formularza przetwarzamy, aby odpowiedzieć na wiadomość i ewentualnie przygotować ofertę (art. 6 ust. 1 lit. b i f RODO). Więcej, w tym o Twoich prawach: {a}.",
-   "en": "The controller of your personal data is Metafora Architekci Sp. z o.o., ul. Legnicka 55/10, 54-203 Wrocław. We process the data from the form in order to reply to your message and, where relevant, to prepare an offer (Article 6(1)(b) and (f) GDPR). More, including about your rights: {a}.",
+   "en": "The controller of your personal data is Metafora Architekci Sp. z o.o., ul. Legnicka 55/10, 54-203 Wrocław. We process the data from the form in order to reply to your message and, where relevant, to prepare an offer (Article 6(1)(b) and (f) GDPR). For more information, including your rights: {a}.",
    "uwaga": "Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program)."
   },
   {
@@ -2310,7 +2310,7 @@
    "grupa": "13 Tytuły i opisy (title, description)",
    "gdzie": "meta",
    "pl": "z dorobku architektów zespołu Metafora Architekci, Wrocław.",
-   "en": "from the body of work of the architects of the Metafora Architekci team, Wrocław.",
+   "en": "a work by the architects of the Metafora Architekci team, Wrocław.",
    "uwaga": ""
   },
   {
@@ -2398,7 +2398,7 @@
    "grupa": "14 Strona projektu (etykiety)",
    "gdzie": "strona projektu",
    "pl": "Ilustracje",
-   "en": "Illustrations",
+   "en": "Images",
    "uwaga": ""
   },
   {
@@ -2534,7 +2534,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt dom-nowy-sacz › opis",
    "pl": "Koncepcja domu jednorodzinnego na osiedlu Sączne Wzgórze w Nowym Sączu: dwie białe bryły z dwuspadowymi dachami w grafitowej blasze, połączone niższym łącznikiem. Od ogrodu przeszklone szczyty i drewniana pergola z zasłonami otwierają salon na taras, od ulicy dom zamyka się prostą elewacją z drewnianymi akcentami.",
-   "en": "Concept for a single-family house on the Sączne Wzgórze housing estate in Nowy Sącz: two white volumes with gabled roofs in graphite sheet metal, joined by a lower link. On the garden side, glazed gables and a timber pergola with curtains open the living room onto the terrace; from the street the house closes itself with a plain elevation with timber accents.",
+   "en": "Concept for a single-family house on the Sączne Wzgórze housing estate in Nowy Sącz: two white volumes with gabled roofs in graphite sheet metal, joined by a lower link. On the garden side, glazed gables and a timber pergola with curtains open the living room onto the terrace; towards the street the house presents a plain façade with timber accents.",
    "uwaga": ""
   },
   {
@@ -2630,7 +2630,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt dom-woodgood-i0307 › opis",
    "pl": "Mały dom z CLT o powierzchni 18,5 m², w obrysie ok. 3,5 × 7 m. Przeszklony szczyt otwiera wnętrze na taras, a pod dwuspadowym stropem z odsłoniętego CLT mieści się przestrzeń dzienna z kominkiem, łazienka i sypialnia oraz antresola. Czarna elewacja, jasne drewno świerkowe we wnętrzu, a obok stolika ściana wykończona grafitowym kamieniem.",
-   "en": "A small CLT house of 18.5 m², with a footprint of approx. 3.5 × 7 m. A glazed gable opens the interior to the terrace, and under the gabled ceiling of exposed CLT there is a living space with a fireplace, a bathroom and a bedroom, as well as a mezzanine. Black elevation, light spruce timber inside, and beside the table a wall finished in graphite stone.",
+   "en": "A small CLT house of 18.5 m², with a footprint of approx. 3.5 × 7 m. A glazed gable opens the interior to the terrace, and beneath the pitched ceiling of exposed CLT are a living space with a fireplace, a bathroom, a bedroom and a mezzanine. The façade is black, the interior is lined with light spruce, and the wall beside the table is finished in graphite-coloured stone.",
    "uwaga": ""
   },
   {
@@ -3102,7 +3102,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt dom-pireneje › opis",
    "pl": "Dwa domy weekendowo-całoroczne połączone wiatą, na łagodnym stoku w Cerdanyi we francuskich Pirenejach, z widokiem na dolinę i ośnieżone szczyty. Proste bryły pod stromym dwuspadowym dachem z ciemnego łupka. Efekt jasnego betonu architektonicznego na elewacji zestawiony z łupanym kamieniem, drewniane okna i tarasy z desek. Na parterze strefa dzienna z kuchnią, otwarta nad stołem aż pod połać dachu; na poddaszu dwa pokoje i łazienka. Projekt z 2011 roku, w 2026 roku opracowany przez autorów na nowo dla katalogu WoodGood. We wnętrzach dobrze widać płyty CLT ścian i dachu.",
-   "en": "Two weekend and year-round houses joined by an open shelter, on a gentle slope in Cerdanya in the French Pyrenees, with a view of the valley and snow-capped peaks. Simple volumes under a steep gabled roof of dark slate. A light architectural-concrete effect on the elevation set against split stone, timber windows and decked terraces. On the ground floor, a living area with a kitchen, open over the table up to the roof pitch; in the attic floor, two rooms and a bathroom. A design from 2011, reworked by its authors in 2026 for the WoodGood catalogue. The CLT panels of the walls and roof are clearly visible in the interiors.",
+   "en": "Two weekend and year-round houses joined by an open-sided canopy, on a gentle slope in Cerdanya in the French Pyrenees, with a view of the valley and snow-capped peaks. Simple volumes under a steep gabled roof of dark slate. The elevations combine a light architectural-concrete finish with split stone; the windows are timber and the terraces are decked. On the ground floor, a living area with a kitchen, double-height over the dining table and open up to the roof slope; in the attic floor, two rooms and a bathroom. A design from 2011, reworked by its authors in 2026 for the WoodGood catalogue. The CLT panels of the walls and roof are clearly visible in the interiors.",
    "uwaga": ""
   },
   {
@@ -3190,7 +3190,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt mieszk-osiedle-saczne-wzgorze › opis",
    "pl": "Domy mają taką wielkość, jakiej potrzeba – nie są ani za duże, ani za małe – żeby rodzina była blisko siebie, a czas, pieniądze i energia nie szły na utrzymanie nadmiaru. Trzy typy bliźniaków (mały, średni i duży) mają jasne elewacje, dwuspadowe dachy, drewniane akcenty i własne ogrody. Na tym osiedlu powstały też koncepcje Domu w Nowym Sączu i Domu parterowego.",
-   "en": "The houses are as big as they need to be – neither too large nor too small – so that the family can be close together and time, money and energy do not go into maintaining excess. The three types of semi-detached house (small, medium and large) have light elevations, gabled roofs, timber accents and their own gardens. The concepts for the House in Nowy Sącz and the Single-storey House were also created on this estate.",
+   "en": "The houses are as big as they need to be – neither too large nor too small – so that the family can be close together and time, money and energy do not go into maintaining unneeded space. The three types of semi-detached house (small, medium and large) have light façades, gabled roofs, timber accents and their own gardens. The concepts for the House in Nowy Sącz and the Single-storey House were also created on this estate.",
    "uwaga": ""
   },
   {
@@ -3326,7 +3326,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt hotel-brzeg › nagłówek galerii",
    "pl": "Projekt · wizualizacja recepcji",
-   "en": "Project · visualisation of the reception",
+   "en": "Design · visualisation of the reception",
    "uwaga": ""
   },
   {
@@ -3510,7 +3510,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt wnetrze-angel-river › opis",
    "pl": "Apartament wysoko nad Wrocławiem, w budynku Angel River, z widokiem na panoramę miasta. Przez całe mieszkanie prowadzi jasny dąb ułożony w jodełkę francuską, ściany dzielą klasyczne ramy sztukaterii, a płyty o wyrazistym, marmurowym użyleniu budują wyspę kuchenną i łazienki. W strefie dziennej centralne miejsce zajmuje przeszklona winiarnia w czarnych stalowych ramach. Sypialnie otulają tapicerowane wezgłowia na całą ścianę, a mosiężne detale spinają wnętrze w spokojną, elegancką całość.",
-   "en": "An apartment high above Wrocław, in the Angel River building, with a view of the panorama of the city. Light oak laid in a French herringbone runs through the whole apartment, classic stucco frames divide the walls, and slabs with pronounced, marble-like veining form the kitchen island and the bathrooms. In the living area the central place is taken by a glazed wine room in black steel frames. The bedrooms are wrapped in full-wall upholstered headboards, and brass details tie the interior into a calm, elegant whole.",
+   "en": "An apartment high above Wrocław, in the Angel River building, with a panoramic view of the city. Light oak laid in a French herringbone runs through the whole apartment, classic stucco panel mouldings divide the walls, and slabs with pronounced, marble-like veining form the kitchen island and the bathrooms. In the living area the central place is taken by a glazed wine room in black steel frames. The bedrooms are wrapped in full-wall upholstered headboards, and brass details tie the interior into a calm, elegant whole.",
    "uwaga": ""
   },
   {
@@ -3670,7 +3670,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt wnetrze-dom-warszawa › opis",
    "pl": "Wnętrza domu w zabudowie bliźniaczej w Warszawie. Kuchnię z wyspą i barem porządkują jasne fronty, ciemny blat i drewniane półki, a jodełka z jasnego dębu łączy ją ze strefą wejścia i schodami. Cztery łazienki mają ciepłe, naturalne wykończenie: piaskowy kamień, drewniane fronty i lamele, w jednej z nich zielone płytki ceramiczne.",
-   "en": "Interiors of a semi-detached house in Warsaw. The kitchen with island and bar is organised by light fronts, a dark worktop and timber shelves, and a light oak herringbone connects it with the entrance area and the stairs. The four bathrooms have warm, natural finishes: sand-coloured stone, timber fronts and slats, and in one of them green ceramic tiles.",
+   "en": "Interiors of a semi-detached house in Warsaw. The kitchen with island and bar is organised by light cabinet fronts, a dark worktop and timber shelves, and a light oak herringbone connects it with the entrance area and the stairs. The four bathrooms have warm, natural finishes: sand-coloured stone, timber fronts and slats, and in one of them green ceramic tiles.",
    "uwaga": ""
   },
   {
@@ -3806,7 +3806,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt wnetrze-piano-caffe-ostrow › tytuł",
    "pl": "Kawiarnia Piano Caffe w Ostrowie Wlkp.",
-   "en": "Piano Caffe café in Ostrów Wielkopolski",
+   "en": "Piano Caffe in Ostrów Wielkopolski",
    "uwaga": ""
   },
   {
@@ -3814,7 +3814,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt wnetrze-piano-caffe-ostrow › opis",
    "pl": "Wnętrze klubowej kawiarni z pubem o powierzchni użytkowej 250 m² w Ostrowie Wielkopolskim. Charakter sali nadaje rzeźbiarska ściana z wygiętych, nachodzących na siebie paneli, oświetlona od dołu ciepłym światłem i barwnymi projekcjami. Ciemna posadzka i drewniane ławy podkreślają nastrój wnętrza, a rośliny i czerwone akcenty światła ocieplają strefę stolików.",
-   "en": "The interior of a club café with a pub, with a usable floor area of 250 m², in Ostrów Wielkopolski. The character of the room is given by a sculptural wall of curved, overlapping panels, lit from below with warm light and coloured projections. The dark floor and timber benches underline the mood of the interior, and plants and red accents of light warm the area of the tables.",
+   "en": "The interior of a club café with a pub, with a usable floor area of 250 m², in Ostrów Wielkopolski. The character of the room is given by a sculptural wall of curved, overlapping panels, lit from below with warm light and coloured projections. The dark floor and timber benches reinforce the mood, and plants and red accents of light warm the seating area.",
    "uwaga": ""
   },
   {
@@ -3886,7 +3886,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt design-kabina-tport › tytuł",
    "pl": "Kabina prysznicowa T-port",
-   "en": "T-port shower cabin",
+   "en": "T-port shower enclosure",
    "uwaga": ""
   },
   {
@@ -3894,7 +3894,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt design-kabina-tport › opis",
    "pl": "Kabina prysznicowa w formie walcowej kolumny z giętego szkła, zamkniętej górnym i dolnym pierścieniem ze szczotkowanej stali. Poziome żebra na szkle są jednocześnie dyszami: wypuszczają wodę i parę, a w suficie kabiny świeci światło. W środku pionowa kolumna natryskowa z deszczownicą i składane siedzisko. Projekt z 2003 roku.",
-   "en": "A shower cabin in the form of a cylindrical column of bent glass, closed by an upper and a lower ring of brushed steel. The horizontal ribs on the glass are also nozzles: they release water and steam, and a light shines in the ceiling of the cabin. Inside there is a vertical shower column with a rain shower head and a folding seat. A design from 2003.",
+   "en": "A shower enclosure in the form of a cylindrical column of bent glass, capped by an upper and a lower ring of brushed steel. The horizontal ribs on the glass are also nozzles: they release water and steam, and a light shines in the ceiling of the enclosure. Inside there is a vertical shower column with a rain shower head and a folding seat. A design from 2003.",
    "uwaga": ""
   },
   {
@@ -3950,7 +3950,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt kom-olawa › opis",
    "pl": "Wielokondygnacyjny budynek biurowy w Oławie. Biała ramowa siatka elewacji z głęboko osadzonymi oknami i grafitowymi panelami, ułożonymi w swobodnym, nieregularnym rytmie. Pionowy pas klatki schodowej obłożony szarą blachą, wieczorem podświetlany od dołu ciepłym światłem.",
-   "en": "A multi-storey office building in Oława. A white framed grid of the elevation with deeply set windows and graphite panels, arranged in a free, irregular rhythm. A vertical band of the staircase clad in grey sheet metal, lit from below with warm light in the evening.",
+   "en": "A multi-storey office building in Oława. The elevation is a white framed grid with deeply set windows and graphite panels arranged in a free, irregular rhythm. A vertical band of the staircase, clad in grey sheet metal, is lit from below by warm light in the evening.",
    "uwaga": ""
   },
   {
@@ -3982,7 +3982,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt oskp-brzezinka-sredzka › opis",
    "pl": "Okręgowa stacja kontroli pojazdów przy drodze w Brzezince Średzkiej. Hala diagnostyczna w grafitowej blasze ryflowanej ma pod daszkami wycięty czerwony pas z bramami – na czerwieni stoją duże szablonowe litery OSKP i numer stacji. Obok, połączony niskim łącznikiem, piętrowy budynek biurowy obłożony ciemną deską w pionie, z szerokimi przeszkleniami.",
-   "en": "A district vehicle inspection station by the road in Brzezinka Średzka. The diagnostic hall in graphite ribbed sheet metal has a red band with doors cut out under the canopies – on the red stand large stencil letters OSKP and the station number. Alongside, joined by a low link, a two-storey office building clad in dark vertical boarding, with wide glazing.",
+   "en": "A district vehicle inspection station by the road in Brzezinka Średzka. The testing hall, clad in graphite ribbed sheet metal, has a red band cut out beneath the canopies, with the doors set into it; large stencil letters OSKP and the station number stand on the red. Alongside, joined by a low link, is a two-storey office building clad in dark vertical boarding, with wide glazing.",
    "uwaga": ""
   },
   {
@@ -3990,7 +3990,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt kom-hala-blonie › tytuł",
    "pl": "Hala serwisowa w Błoniach",
-   "en": "Service hall in Błonia",
+   "en": "Service building in Błonia",
    "uwaga": ""
   },
   {
@@ -3998,7 +3998,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt kom-hala-blonie › rodzaj obiektu",
    "pl": "Hala serwisowa z częścią biurową",
-   "en": "Service hall with an office section",
+   "en": "Service building with an office section",
    "uwaga": ""
   },
   {
@@ -4014,7 +4014,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt kom-hala-blonie › opis",
    "pl": "Hala serwisowo-magazynowa maszyn rolniczych z częścią biurową, na skraju pól w gminie Miękinia. Prosta bryła w grafitowej blasze z pionowym podziałem, szeroki okap nad bramami serwisu i duża supergrafika z szewronów w barwach inwestora, widoczna z daleka od strony drogi. Część biurowa otwiera się na wjazd przeszkleniami, a parking przykrywają wiaty z panelami fotowoltaicznymi. Budynek został wybudowany.",
-   "en": "A service and storage hall for agricultural machinery with an office section, at the edge of fields in Miękinia municipality. A simple volume in graphite sheet metal with a vertical division, a wide eave over the service doors and a large chevron supergraphic in the client's colours, visible from afar from the road. The office section opens onto the entrance with glazing, and the car park is covered by shelters with photovoltaic panels. The building has been built.",
+   "en": "A service and storage building for agricultural machinery with an office section, on the edge of fields in Miękinia municipality. A simple volume in graphite sheet metal with a vertical division, a deep canopy over the service doors and a large chevron supergraphic in the client's colours, visible from afar from the road. The office section opens towards the entrance with glazing, and the car park is covered by canopies with photovoltaic panels. The building is complete.",
    "uwaga": ""
   },
   {
@@ -4054,7 +4054,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt kom-fort-warszawa › opis",
    "pl": "Fort Traugutta, XIX-wieczne dzieło Twierdzy Warszawskiej, w studium autorów staje się aktywnym muzeum, czyli miejscem wystaw, konferencji, spotkań i gastronomii. Funkcję komercyjną traktują jako narzędzie ochrony zabytku. Chronione elementy stają się ekspozycją: mur Carnota, kanały minerskie, historyczne posadzki i ceglane sklepienia cel. Dziedziniec wieży artyleryjskiej przykrywa lekki szklany dach, tworząc przeszkloną salę wydarzeń, a w kazamatach stają czarne, odwracalne moduły z ekspozycją i zapleczem. Cele pozostają uniwersalne i można je łączyć, otwierać i dowolnie aranżować. Nowe wejście kładką nad fosą i odtworzone nasypy z tarasami widokowymi otwierają fort na otaczający park.",
-   "en": "Fort Traugutta, a 19th-century work of the Warsaw Fortress, becomes in the authors' study an active museum – a place for exhibitions, conferences, meetings and gastronomy. They treat the commercial function as a tool for protecting the historic monument. Protected elements become the exhibition: the Carnot wall, the mine galleries, the historic floors and the brick vaulting of the cells. The courtyard of the artillery tower is covered by a light glass roof, creating a glazed event hall, and in the casemates stand black, reversible modules with exhibits and back-of-house space. The cells remain universal and can be joined, opened and freely arranged. A new entrance by a footbridge over the moat and restored embankments with viewing terraces open the fort to the surrounding park.",
+   "en": "Fort Traugutta, a 19th-century work of the Warsaw Fortress, becomes in the authors' study an active museum – a place for exhibitions, conferences, meetings, food and drink. The authors treat the commercial function as a tool for protecting the historic monument. Protected elements become the exhibition: the Carnot wall, the mine galleries, the historic floors and the brick vaulting of the cells. The courtyard of the artillery tower is covered by a light glass roof, creating a glazed event hall, and in the casemates stand black, reversible modules with exhibits and back-of-house space. The cells remain flexible and can be joined, opened and freely arranged. A new entrance by a footbridge over the moat and restored embankments with viewing terraces open the fort to the surrounding park.",
    "uwaga": ""
   },
   {
@@ -4174,7 +4174,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt design-lawka-woodstuff › opis",
    "pl": "Ławka z serii mebli drewnianych WOODSTUFF na taras i do ogrodu, projekt z 2003 roku. Dwie pochylone, skośnie ścięte podpory niosą masywne drewniane siedzisko; z każdej strony bryła wygląda inaczej. Projekt powstał jako koncepcja, pokazana na wizualizacjach. Z tej samej serii pochodzi fotel WOODSTUFF.",
-   "en": "A bench from the WOODSTUFF series of timber furniture for the terrace and garden, designed in 2003. Two inclined, diagonally cut supports carry a massive timber seat; the form looks different from each side. The design was produced as a concept, shown in visualisations. The WOODSTUFF armchair comes from the same series.",
+   "en": "A bench from the WOODSTUFF series of timber furniture for the terrace and garden, designed in 2003. Two inclined, diagonally cut supports carry a solid timber seat; the form looks different from each side. The design was produced as a concept, shown in visualisations. The WOODSTUFF armchair comes from the same series.",
    "uwaga": ""
   },
   {
@@ -4198,7 +4198,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt design-gazeta-cermagia › tytuł",
    "pl": "Gazetka CERMAGIA dla firmy Cermag",
-   "en": "CERMAGIA newsletter for Cermag",
+   "en": "CERMAGIA house magazine for Cermag",
    "uwaga": ""
   },
   {
@@ -4262,7 +4262,7 @@
    "grupa": "15 Projekty (treść z danych)",
    "gdzie": "projekt design-publikacja-bizneshotel-2015 › opis",
    "pl": "Nasz artykuł ukazał się w dziale Trends & Design pisma „bizneshotel – pismo menedżerów hoteli”, nr 3(9)/2015 (maj–czerwiec), na stronach 10–12. Opisujemy w nim koncept HOTELSRECOVERY, grę słów z czterech części: HOTELS, R (ARE), ECO i VERY. Hotel jest w niej miejscem relacji i życia, a nie tylko designu, a detal ma wejść w relację z użytkownikiem. Projektując, uwzględniamy proksemikę: dystans publiczny, społeczny, osobisty i intymny. Koncept rozwijamy do dziś w kolejnych opracowaniach HOTELSRECOVERY i SPACESRECOVERY.",
-   "en": "An article by the team’s architects appeared in the Trends & Design section of the magazine “bizneshotel – pismo menedżerów hoteli” (bizneshotel – a magazine for hotel managers), no. 3(9)/2015 (May–June), on pages 10–12. It describes the HOTELSRECOVERY concept, a play on words in four parts: HOTELS, R (ARE), ECO and VERY. In it the hotel is a place of relationships and life, not only of design, and a detail is meant to enter into a relationship with the user. The design takes proxemics into account: public, social, personal and intimate distance. The authors continue to develop the concept to this day in further HOTELSRECOVERY and SPACESRECOVERY studies.",
+   "en": "An article by the team’s architects appeared in the Trends & Design section of the magazine “bizneshotel – pismo menedżerów hoteli” (bizneshotel – a magazine for hotel managers), no. 3(9)/2015 (May–June), on pages 10–12. It describes the HOTELSRECOVERY concept, a play on words in four parts: HOTELS, R (ARE), ECO and VERY. The article presents the hotel as a place of relationships and life, not only of design, in which every detail is meant to relate to the user. The authors take proxemics into account when designing: public, social, personal and intimate distance. They continue to develop the concept in further HOTELSRECOVERY and SPACESRECOVERY studies.",
    "uwaga": ""
   },
   {
@@ -4454,7 +4454,7 @@
    "grupa": "16 Polityka prywatności",
    "gdzie": "polityka prywatności › p",
    "pl": "Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia, a gdy przetwarzamy je na podstawie prawnie uzasadnionego interesu – prawo sprzeciwu. Przysługuje Ci także skarga do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa, <a href=\"https://uodo.gov.pl\" rel=\"noopener\">uodo.gov.pl</a>).",
-   "en": "You have the right of access to your data, to rectification, erasure, restriction of processing and data portability and, where we process data on the basis of legitimate interests, the right to object. You also have the right to lodge a complaint with the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Warszawa, <a href=\"https://uodo.gov.pl\" rel=\"noopener\">uodo.gov.pl</a>).",
+   "en": "You have the right of access to your data, to rectification, erasure, restriction of processing and data portability and, where we process data on the basis of legitimate interests, the right to object. You also have the right to lodge a complaint with the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych, ul. Stanisława Moniuszki 1A, 00-014 Warszawa, <a href=\"https://uodo.gov.pl\" rel=\"noopener\">uodo.gov.pl</a>).",
    "uwaga": "Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach."
   },
   {
@@ -4470,7 +4470,7 @@
    "grupa": "16 Polityka prywatności",
    "gdzie": "polityka prywatności › p",
    "pl": "Strona nie używa plików cookies ani narzędzi analitycznych. W pamięci przeglądarki (localStorage) zapisuje jedynie, które zdjęcie główne pokazała ostatnio, żeby przy kolejnej wizycie pokazać inne – to nie są dane osobowe i nie trafiają do nas. Czcionki, skrypty i mapy strony (rysowane z danych OpenStreetMap) są wczytywane z naszego serwera. Odnośniki „Google Maps” przy adresach biur prowadzą do serwisu Google – po ich kliknięciu obowiązują zasady prywatności Google.",
-   "en": "The website does not use cookies or analytics tools. In the browser's memory (localStorage) it stores only which main image it showed last, so that on the next visit it can show a different one – this is not personal data and does not reach us. Fonts, scripts and the website's maps (drawn from OpenStreetMap data) are loaded from our server. The “Google Maps” links next to the office addresses lead to Google's service – once you click them, Google's privacy rules apply.",
+   "en": "The website does not use cookies or analytics tools. In the browser's local storage (localStorage) it stores only which main image it showed last, so that on the next visit it can show a different one – this is not personal data and does not reach us. Fonts, scripts and the website's maps (drawn from OpenStreetMap data) are loaded from our server. The “Google Maps” links next to the office addresses lead to Google's service – once you click them, Google's privacy policy applies.",
    "uwaga": ""
   },
   {
@@ -4502,7 +4502,7 @@
    "grupa": "16 Polityka prywatności",
    "gdzie": "polityka prywatności › p",
    "pl": "O zmianach tej polityki informujemy na tej stronie.",
-   "en": "We inform about changes to this policy on this page.",
+   "en": "We will announce any changes to this policy on this page.",
    "uwaga": ""
   },
   {
@@ -4510,7 +4510,7 @@
    "grupa": "16 Polityka prywatności",
    "gdzie": "polityka prywatności › footer",
    "pl": "© 2026 METAFORA ARCHITEKCI sp. z o.o. · ul. Legnicka 55/10, 54-203 Wrocław · Sąd Rejonowy dla Wrocławia-Fabrycznej we Wrocławiu, VI Wydział Gospodarczy KRS · KRS 0001273221 · NIP 894 329 66 91 · REGON 545958965 · kapitał zakładowy 5 000,00 zł",
-   "en": "© 2026 METAFORA ARCHITEKCI sp. z o.o. · ul. Legnicka 55/10, 54-203 Wrocław · Wrocław-Fabryczna District Court in Wrocław, 6th Commercial Division of the National Court Register · KRS 0001273221 · NIP 894 329 66 91 · REGON 545958965 · share capital PLN 5,000.00",
+   "en": "© 2026 METAFORA ARCHITEKCI sp. z o.o. · ul. Legnicka 55/10, 54-203 Wrocław · District Court for Wrocław-Fabryczna in Wrocław, 6th Commercial Division of the National Court Register · KRS 0001273221 · NIP 894 329 66 91 · REGON 545958965 · share capital PLN 5,000.00",
    "uwaga": ""
   },
   {
@@ -4542,7 +4542,7 @@
    "grupa": "17 Strona 404, noscript, sitemap, llms.txt",
    "gdzie": "prerender › 404",
    "pl": "Nie znaleziono strony. Wróć na stronę główną Metafora Architekci lub przejdź do prac, pracowni albo kontaktu.",
-   "en": "Page not found. Return to the Metafora Architekci home page or go to the works, the studio or the contact page.",
+   "en": "Page not found. Return to the Metafora Architekci home page or go to Works, About or Contact.",
    "uwaga": ""
   },
   {
