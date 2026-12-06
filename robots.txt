@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /_tymczasowa/
+Disallow: /kontakt.php
+
+Sitemap: https://metaforaarchitekci.pl/sitemap.xml
