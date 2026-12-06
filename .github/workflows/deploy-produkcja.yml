@@ -1,0 +1,42 @@
+# Nowa strona -> metaforaarchitekci.pl (SeoHost, FTP). Uruchamia się przy wypchnięciu gałęzi „produkcja”
+# (DYRO robi to dopiero po „wrzucamy” Grzegorza) albo ręcznie (Actions -> Run workflow).
+# Dane FTP wpisuje Grzegorz: GitHub -> Settings -> Secrets and variables -> Actions:
+#   FTP_SERVER, FTP_USERNAME, FTP_PASSWORD; opcjonalnie FTP_DIR (katalog strony, domyślnie ./domains/metaforaarchitekci.pl/public_html/)
+name: Strona -> metaforaarchitekci.pl
+on:
+  workflow_dispatch:
+  push:
+    branches: [produkcja]
+concurrency: produkcja
+jobs:
+  ftp:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Czy są dane FTP
+        env:
+          S: ${{ secrets.FTP_SERVER }}
+          U: ${{ secrets.FTP_USERNAME }}
+          P: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          [ -n "$S" ] && [ -n "$U" ] && [ -n "$P" ] || { echo "Brak FTP_SERVER / FTP_USERNAME / FTP_PASSWORD w Secrets"; exit 1; }
+      - uses: actions/checkout@v4
+      - name: Wysyłka FTP (tylko zmienione pliki, nic nie kasuje na serwerze)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./
+          server-dir: ${{ secrets.FTP_DIR || './domains/metaforaarchitekci.pl/public_html/' }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            .claude/**
+            _tymczasowa/**
+            _stare/**
+            tools/**
+            node_modules/**
+            README.md
+            **/.DS_Store
