@@ -1,0 +1,4558 @@
+{
+ "opis": "Słownik tekstów wersji angielskiej. KLUCZEM jest polski tekst (pole pl) – nie zmieniaj go. Wpisz tłumaczenie w polu en (pusty = brak tłumaczenia, zatrzymuje publikację EN; „=” = bez zmian). Zachowaj znaczniki HTML i symbole {…}. Zasady: tools/EN.md. Wygenerowano: 2026-12-06 (node tools/prerender.mjs --slownik).",
+ "pozycje": [
+  {
+   "id": "1d626c48",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry | prerender › noscript",
+   "pl": "Architektura",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1fcf9202",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Grafika",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8fddec25",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Sztuka",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2d69662d",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Domy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "968128f5",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Mieszkaniowe",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b3ce8072",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Przemysł i usługi",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0d21b437",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Mieszkalne",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "54fb7c05",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Hotelowe",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1f680c1d",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Biura i komercja",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "7907ceb6",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Meble",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "672dd7fe",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Oświetlenie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "97fd551c",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Produkt",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d17dc384",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Branding",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b18983bc",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Identyfikacja wizualna",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "88045a5f",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Plakat",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "059eadfa",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Druk reklamowy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e690accd",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Malarstwo",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f0a439d7",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Fotografia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "94da23d2",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Scenografia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "131c33fc",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Obiekt usługowy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5463cdec",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry | widok media",
+   "pl": "Wnętrze mieszkalne",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c61d53dd",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Wnętrze hotelowe",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "32d5434e",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Biuro",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "68014c02",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Mebel",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ff885975",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry | stopka | widok prace | widok prace/x/domy | widok prace/x/mieszkaniowe | widok prace/x/przemysl | widok prace/x/mieszkalne | widok prace/x/hotelowe | widok prace/x/biura | widok prace/x/meble | widok prace/x/oswietlenie | widok prace/x/produkt | widok prace/x/branding | widok prace/x/identyfikacja | widok prace/x/plakat | widok prace/x/druk | widok prace/x/malarstwo | widok prace/x/fotografia | widok prace/x/scenografia | prerender › JSON-LD | prerender › 404",
+   "pl": "Prace",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "91dbf87f",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry | stopka | widok indeks | widok indeks/architektura | widok indeks/wnetrza | widok indeks/design | widok indeks/grafika | widok indeks/sztuka | prerender › 404",
+   "pl": "Indeks",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5b23bd71",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry | stopka",
+   "pl": "Studio",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f08e9c9d",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry | stopka | meta | widok o-nas | prerender › 404 | prerender › noscript",
+   "pl": "Pracownia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3c9b101e",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry | stopka | meta | widok proces | prerender › noscript",
+   "pl": "Proces",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1753d6f7",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry | stopka | meta | widok zespol | prerender › noscript",
+   "pl": "Zespół",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0c77aeec",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry | stopka | meta | widok media | prerender › noscript",
+   "pl": "Media",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a92b9bcb",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry | stopka | meta | widok kontakt | prerender › 404 | prerender › noscript",
+   "pl": "Kontakt",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "37e3f032",
+   "grupa": "01 Menu, filtry, dziedziny, typy",
+   "gdzie": "menu i filtry",
+   "pl": "Pokaż opcje: {n}",
+   "en": "",
+   "uwaga": "Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program)."
+  },
+  {
+   "id": "d99a0581",
+   "grupa": "02 Stopka",
+   "gdzie": "stopka | szablon strony › aria-label | polityka prywatności › aria-label",
+   "pl": "Metafora Architekci – strona główna",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "39038941",
+   "grupa": "02 Stopka",
+   "gdzie": "stopka › =adres | widok kontakt › =adres",
+   "pl": "ul. Legnicka 55/10<br>54-203 Wrocław",
+   "en": "=",
+   "uwaga": "bez zmian (nazwisko / adres / nazwa własna) Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach."
+  },
+  {
+   "id": "705155a7",
+   "grupa": "03 Szablon strony (nagłówek, stopka, okno powiększenia)",
+   "gdzie": "szablon strony › og:image:alt",
+   "pl": "Wizualizacja domu pod Ślężą – Metafora Architekci",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "aa063d21",
+   "grupa": "03 Szablon strony (nagłówek, stopka, okno powiększenia)",
+   "gdzie": "szablon strony › szablon strony",
+   "pl": "Przejdź do treści",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5c25ae78",
+   "grupa": "03 Szablon strony (nagłówek, stopka, okno powiększenia)",
+   "gdzie": "szablon strony › aria-label",
+   "pl": "Menu główne",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "57f5f5ef",
+   "grupa": "03 Szablon strony (nagłówek, stopka, okno powiększenia)",
+   "gdzie": "szablon strony › szablon strony | szablon strony › aria-label",
+   "pl": "Menu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "7cf2ab82",
+   "grupa": "03 Szablon strony (nagłówek, stopka, okno powiększenia)",
+   "gdzie": "szablon strony › szablon strony",
+   "pl": "Zamknij",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "18685f9f",
+   "grupa": "03 Szablon strony (nagłówek, stopka, okno powiększenia)",
+   "gdzie": "szablon strony › szablon strony | prerender › =adres",
+   "pl": "ul. Legnicka 55/10, 54-203 Wrocław",
+   "en": "=",
+   "uwaga": "bez zmian (nazwisko / adres / nazwa własna)"
+  },
+  {
+   "id": "f1e07d3d",
+   "grupa": "03 Szablon strony (nagłówek, stopka, okno powiększenia)",
+   "gdzie": "szablon strony › szablon strony",
+   "pl": "© 2026 Metafora Architekci Sp. z o.o. – strona i teksty. Prawa do projektów i ilustracji należą do ich autorów. · ul. Legnicka 55/10, 54-203 Wrocław · Sąd Rejonowy dla Wrocławia-Fabrycznej we Wrocławiu, VI Wydział Gospodarczy KRS · KRS 0001273221 · NIP 894 329 66 91 · REGON 545958965 · kapitał zakładowy 5 000,00 zł",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "43fdc5f2",
+   "grupa": "03 Szablon strony (nagłówek, stopka, okno powiększenia)",
+   "gdzie": "szablon strony › szablon strony",
+   "pl": "Projekty, rysunki i wizualizacje: ich autorzy – architekci i projektanci zespołu, wymienieni przy każdym projekcie. Grafiki i malarstwo: Hanna Kłopocka.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3e411203",
+   "grupa": "03 Szablon strony (nagłówek, stopka, okno powiększenia)",
+   "gdzie": "szablon strony › aria-label",
+   "pl": "Powiększone zdjęcie – kliknij, żeby zamknąć",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "20bda6d2",
+   "grupa": "04 Wspólne (statusy, rodzaje obrazów)",
+   "gdzie": "wspólne",
+   "pl": "Projekt",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "920d3134",
+   "grupa": "04 Wspólne (statusy, rodzaje obrazów)",
+   "gdzie": "wspólne",
+   "pl": "wizualizacja",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "cc9a1b03",
+   "grupa": "04 Wspólne (statusy, rodzaje obrazów)",
+   "gdzie": "wspólne",
+   "pl": "wizualizacja · retusz AI",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b013004f",
+   "grupa": "04 Wspólne (statusy, rodzaje obrazów)",
+   "gdzie": "wspólne",
+   "pl": "fotografia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f70d41be",
+   "grupa": "04 Wspólne (statusy, rodzaje obrazów)",
+   "gdzie": "wspólne",
+   "pl": "fotografia · retusz AI",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1dabdb37",
+   "grupa": "04 Wspólne (statusy, rodzaje obrazów)",
+   "gdzie": "wspólne",
+   "pl": "zdjęcie realizacji",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e3512f3b",
+   "grupa": "04 Wspólne (statusy, rodzaje obrazów)",
+   "gdzie": "wspólne",
+   "pl": "ryc.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f3adf066",
+   "grupa": "05 Strona główna",
+   "gdzie": "widok start",
+   "pl": "Najnowszy projekt",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1d8fefe5",
+   "grupa": "05 Strona główna",
+   "gdzie": "widok start",
+   "pl": "Wdzięczni Bogu, kochając życie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a3ea6209",
+   "grupa": "05 Strona główna",
+   "gdzie": "widok start",
+   "pl": "Projektujemy architekturę,<br>w której się po prostu <span class=\"nw\">„dobrze żyje”</span>",
+   "en": "",
+   "uwaga": "Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach."
+  },
+  {
+   "id": "40cb9a63",
+   "grupa": "05 Strona główna",
+   "gdzie": "widok start",
+   "pl": "Dbając o relacje między ludźmi w przestrzeni, projektujemy domy, wnętrza, hotele, budynki mieszkalne i usługowe, scenografie i produkt. Dotykamy krajobrazu, bryły i detalu, optyki i haptyki doświadczenia.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0c2d2ebd",
+   "grupa": "05 Strona główna",
+   "gdzie": "widok start",
+   "pl": "Wybrany projekt",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0911b3fd",
+   "grupa": "05 Strona główna",
+   "gdzie": "widok start | widok media",
+   "pl": "Zobacz projekt",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "159c9dbf",
+   "grupa": "05 Strona główna",
+   "gdzie": "widok start",
+   "pl": "Najnowsze",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6cea9094",
+   "grupa": "05 Strona główna",
+   "gdzie": "widok start",
+   "pl": "Wszystkie prace",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b27027d2",
+   "grupa": "05 Strona główna",
+   "gdzie": "widok start",
+   "pl": "Dziedziny",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "78a49bd9",
+   "grupa": "05 Strona główna",
+   "gdzie": "widok start",
+   "pl": "Co projektujemy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4c2f547f",
+   "grupa": "05 Strona główna",
+   "gdzie": "widok start",
+   "pl": "Indeks wszystkich prac ({n})",
+   "en": "",
+   "uwaga": "Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program)."
+  },
+  {
+   "id": "a1015ef5",
+   "grupa": "05 Strona główna",
+   "gdzie": "widok start",
+   "pl": "{n}: wszystkie prace ({c})",
+   "en": "",
+   "uwaga": "Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program)."
+  },
+  {
+   "id": "3ff6015f",
+   "grupa": "05 Strona główna",
+   "gdzie": "widok start | widok prace | widok indeks | widok o-nas | widok proces | widok woodgood | widok zespol | widok media | widok filmy | widok kontakt | strona projektu | widok prace/architektura | widok indeks/architektura | widok prace/wnetrza | widok indeks/wnetrza | widok prace/design | widok indeks/design | widok prace/grafika | widok indeks/grafika | widok prace/sztuka | widok indeks/sztuka | widok prace/x/domy | widok prace/x/mieszkaniowe | widok prace/x/przemysl | widok prace/x/mieszkalne | widok prace/x/hotelowe | widok prace/x/biura | widok prace/x/meble | widok prace/x/oswietlenie | widok prace/x/produkt | widok prace/x/branding | widok prace/x/identyfikacja | widok prace/x/plakat | widok prace/x/druk | widok prace/x/malarstwo | widok prace/x/fotografia | widok prace/x/scenografia",
+   "pl": "Skopiowano",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0f151b0b",
+   "grupa": "05 Strona główna",
+   "gdzie": "widok start | widok prace | widok indeks | widok o-nas | widok proces | widok woodgood | widok zespol | widok media | widok filmy | widok kontakt | strona projektu | widok prace/architektura | widok indeks/architektura | widok prace/wnetrza | widok indeks/wnetrza | widok prace/design | widok indeks/design | widok prace/grafika | widok indeks/grafika | widok prace/sztuka | widok indeks/sztuka | widok prace/x/domy | widok prace/x/mieszkaniowe | widok prace/x/przemysl | widok prace/x/mieszkalne | widok prace/x/hotelowe | widok prace/x/biura | widok prace/x/meble | widok prace/x/oswietlenie | widok prace/x/produkt | widok prace/x/branding | widok prace/x/identyfikacja | widok prace/x/plakat | widok prace/x/druk | widok prace/x/malarstwo | widok prace/x/fotografia | widok prace/x/scenografia",
+   "pl": "Zaznaczono",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "44dcb75f",
+   "grupa": "06 Prace i Indeks",
+   "gdzie": "widok prace | widok indeks | widok prace/architektura | widok indeks/architektura | widok prace/wnetrza | widok indeks/wnetrza | widok prace/design | widok indeks/design | widok prace/grafika | widok indeks/grafika | widok prace/sztuka | widok indeks/sztuka | widok prace/x/domy | widok prace/x/mieszkaniowe | widok prace/x/przemysl | widok prace/x/mieszkalne | widok prace/x/hotelowe | widok prace/x/biura | widok prace/x/meble | widok prace/x/oswietlenie | widok prace/x/produkt | widok prace/x/branding | widok prace/x/identyfikacja | widok prace/x/plakat | widok prace/x/druk | widok prace/x/malarstwo | widok prace/x/fotografia | widok prace/x/scenografia",
+   "pl": "Filtr prac",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2a6a215f",
+   "grupa": "06 Prace i Indeks",
+   "gdzie": "widok prace | widok indeks | widok prace/architektura | widok indeks/architektura | widok prace/wnetrza | widok indeks/wnetrza | widok prace/design | widok indeks/design | widok prace/grafika | widok indeks/grafika | widok prace/sztuka | widok indeks/sztuka | widok prace/x/domy | widok prace/x/mieszkaniowe | widok prace/x/przemysl | widok prace/x/mieszkalne | widok prace/x/hotelowe | widok prace/x/biura | widok prace/x/meble | widok prace/x/oswietlenie | widok prace/x/produkt | widok prace/x/branding | widok prace/x/identyfikacja | widok prace/x/plakat | widok prace/x/druk | widok prace/x/malarstwo | widok prace/x/fotografia | widok prace/x/scenografia",
+   "pl": "Wszystkie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0b019437",
+   "grupa": "06 Prace i Indeks",
+   "gdzie": "widok indeks › liczba mnoga: jeden|wiele | widok indeks/architektura › liczba mnoga: jeden|wiele | widok indeks/wnetrza › liczba mnoga: jeden|wiele | widok indeks/design › liczba mnoga: jeden|wiele | widok indeks/grafika › liczba mnoga: jeden|wiele | widok indeks/sztuka › liczba mnoga: jeden|wiele",
+   "pl": "pozycja|pozycje|pozycji",
+   "en": "",
+   "uwaga": "liczba mnoga: forma dla 1 i forma dla pozostałych, rozdzielone znakiem |  (np. item|items)"
+  },
+  {
+   "id": "c01d2012",
+   "grupa": "06 Prace i Indeks",
+   "gdzie": "widok indeks | widok indeks/architektura | widok indeks/wnetrza | widok indeks/design | widok indeks/grafika | widok indeks/sztuka",
+   "pl": "Wszystkie prace w jednym miejscu – {n} {u}.",
+   "en": "",
+   "uwaga": "Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program)."
+  },
+  {
+   "id": "661902a2",
+   "grupa": "06 Prace i Indeks",
+   "gdzie": "widok prace/grafika | widok prace/sztuka",
+   "pl": "Wkrótce.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "32211145",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Architektura to przede wszystkim relacje – między ludźmi oraz między człowiekiem a przestrzenią.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ce339766",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Grzegorz i Hanna Kłopoccy z zespołu Metafory",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "22904e4e",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Od spotkania zaczyna się każdy projekt",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "bbbf0c52",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Od 1997 roku projektuję domy, wnętrza i miejsca, w których ludzie się spotykają. Z czasem zrozumiałem, że najważniejsze w architekturze dzieje się między ludźmi – między tymi, którzy z niej korzystają. Proporcja, kolor i bryła są ważne. Ważne są ergonomia, funkcjonalność i wygoda. Ale design i funkcja mają przede wszystkim służyć temu, żeby ludziom łatwiej się ze sobą żyło i żeby mogli budować relacje.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "859958b2",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Pracownia jest kwintesencją naszych wcześniejszych doświadczeń. Zebraliśmy w niej to, czego przez lata nauczyła każdego z nas praca z ludźmi: ich opowieści o życiu, potrzebach i priorytetach.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6f051b26",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Założyliśmy ją w 2026 roku po to, by projektować przestrzeń, w której łatwiej być razem i łatwiej znaleźć miejsce wyciszenia. Gdzie można być samemu i gdzie można być w relacji.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "729bd9c7",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Trzy relacje",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "eaba1aa3",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Naszą definicją architektury jest relacja w przestrzeni. Widzimy ją w trzech kategoriach ważności.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9324ef0c",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Pierwsza to relacja przedmiotu z przedmiotem: proporcja, kolor, bryła, kształt. To „design”. Działa najmocniej na oko, więc łatwo uznać go za najważniejszy – często to on decyduje o naszych wyborach. Ta relacja jest najmniej ważna, choć ważna. Ma służyć następnej.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0034b9b6",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Druga to relacja człowieka z przedmiotem. Krzesło z siedziskiem na wysokości 1,40 m, choć piękne, nie będzie służyć. Korytarz o wysokości 1,40 m będzie nie do przejścia. Tę kategorię nazywamy „ergonomią i funkcjonalnością”. Ona również służy kolejnej.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4becf15c",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Trzecia to relacja między ludźmi. To ona rozstrzyga, czy architektura jest dobra. To „życie w przestrzeni”. Edward T. Hall opisał w „The Hidden Dimension” (1966) strefy odległości: intymną (do ok. 45 cm), osobistą (do ok. 1,20 m) i społeczną (do ok. 3,5 m). W każdej z nich, w małej skali i w dużej, przestrzeń może dawać ludziom okazję do spotkania, do budowania relacji, do przeżywania życia.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "fb290996",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Różne skale",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d614965e",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Moja droga projektowa prowadziła przez różne skale: grafikę, tapetę, lampę, mebel, dom, osiedle, miasto. To doświadczenia podobne, a jednak inne. Grafika, tapeta czy przedmiot użytkowy działają designem, ale też fakturą – a to, czego dotykamy z bliska, wpływa na to, jak zapamiętujemy całą przestrzeń, w której to się wydarzyło.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e493113b",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Projektowanie w różnej skali pozwala lepiej zrozumieć zależności między nimi. W każdej jest człowiek – w relacji z przedmiotem albo z przestrzenią. I w każdej chodzi o to samo: żeby żyło mu się lepiej. Żeby doświadczenie intymne w małej skali, osobiste i społeczne w większej, aż po doświadczenie miejskie, a czasem nawet makrospołeczne, było doświadczeniem dobrym.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8f6fb419",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Dlatego Design i Grafika stoją na tej stronie obok Architektury. To jedna droga, tylko w różnej skali.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b8cc0243",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "pierwsze projekty naszych architektów",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e89ef7f3",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "zostaje założona spółka Metafora Architekci Sp. z o.o.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a8e89d3a",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "ponad 160",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6e11a73d",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "domów jednorodzinnych w dorobku naszych architektów",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "7101d1a2",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Nasza marka produktowa: domy modułowe z drewna klejonego krzyżowo (CLT).",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1c8308a9",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Hanna Kłopocka, artystka i scenografka z zespołu Metafory, w fotelu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "fd6dda25",
+   "grupa": "07 Pracownia",
+   "gdzie": "widok o-nas",
+   "pl": "Dobry design dobrze się użytkuje",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e776dcb9",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces",
+   "pl": "Wypracowaliśmy nasz standard współpracy. Możemy Cię wesprzeć od rozmowy o marzeniach po otwarcie drzwi w pierwszy dzień zamieszkania. Każda faza procesu kończy się konkretnym opracowaniem i Twoją akceptacją, a fazę 1 traktujemy jako fundament każdej współpracy.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ca370ddd",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces",
+   "pl": "Faza {n}",
+   "en": "",
+   "uwaga": "Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program)."
+  },
+  {
+   "id": "5499a964",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › nazwa fazy",
+   "pl": "Marzenia, wizje",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "cf48687e",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis fazy",
+   "pl": "Projektowanie wstępne",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "eec5b4f5",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › czas trwania",
+   "pl": "4–8 tygodni",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "921e7087",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "To faza gromadzenia informacji, analiz i wniosków, które stają się fundamentem kolejnych faz. Poznajemy Twoje potrzeby, styl życia, cele i założenia.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5516fc45",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "Zapraszamy Cię na sesję twórczą: poznajemy się, inspirujemy się nawzajem, rozmawiamy o marzeniach, rozwiewamy obawy i urealniamy obraz. Analizujemy warunki terenowe – klimat, wiatry, nasłonecznienie, grunt, zieleń, sąsiedztwo, kontekst historyczny, prawo miejscowe i budowlane – a potem nakładamy na nie filtry zależne od Ciebie: styl życia, upodobania, budżet, terminy i cele. Tak powstaje pierwsza przymiarka domu na działce i wstępny program.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "35c6976e",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces",
+   "pl": "Wyniki",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d019aed7",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Analizy warunków i wytycznych wyjściowych",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3a21cf1e",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Szkice proponowanych rozwiązań",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9b07be11",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Wytyczne do sposobu zabudowy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "7ced5bac",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Wstępny program inwestycji",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "98fbd57d",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Wstępny budżet i harmonogram",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d746b4fa",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces",
+   "pl": "Potrzebujemy od Ciebie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f645ef44",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › potrzebujemy od Ciebie",
+   "pl": "Karty projektu i kwestionariusza do sesji twórczej (wzory wysyłamy), wypisu i wyrysu z rejestru gruntów, miejscowego planu albo decyzji o warunkach zabudowy, opinii geotechnicznej, mapy 1:500 – a przede wszystkim otwartości, szczerości i zaufania. Brakujące dokumenty możemy zlecić w Twoim imieniu.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "64963ce8",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › nazwa fazy",
+   "pl": "Koncept",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f43b8848",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis fazy",
+   "pl": "Projektowanie koncepcyjne",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "241fe9b5",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › czas trwania",
+   "pl": "6–12 tygodni",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9ac5d755",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "Układamy sposób i jakość życia w przestrzeni. Świadomie projektujemy relacje między domownikami, między ludźmi a przestrzenią i w samej przestrzeni. Powstaje bryła budynku i idea elewacji wpisana w krajobraz.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ea88efc8",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "Z wielu idei i szkiców wyłaniamy koncepcję spójną formalnie, programowo, budżetowo i funkcjonalnie – po akceptacji jest podstawą dalszej pracy. To dobry moment, żeby nadać inwestycji nazwę z charakterem, na przykład „Zakątek pod dębami”.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9e767719",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Kilka spotkań twórczych",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "fd9b61ac",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Koncepcja zagospodarowania terenu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5c539bd7",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Rzuty kondygnacji i elewacje",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "beb458d7",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Model 3D",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "dd4eac31",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Wstępny kosztorys szacunkowy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b6ff5ab3",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Skorygowany harmonogram",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "294a3e05",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Wizualizacje – na życzenie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f4ff0bac",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › potrzebujemy od Ciebie",
+   "pl": "Zaangażowania i czasu: decyzji o programie użytkowym, technologii i materiałach, akceptacji układu pomieszczeń i wstępnego budżetu oraz pełnomocnictwa do reprezentowania Cię w urzędach i u dostawców mediów.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "deef7da6",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › nazwa fazy",
+   "pl": "Rozwój",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6a865505",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis fazy",
+   "pl": "Projektowanie zasadnicze, model cyfrowy i uzgodnienia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "61f1196b",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › czas trwania",
+   "pl": "2–4 tygodnie + uzgodnienia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3a4f09dd",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "Na podstawie zatwierdzonej koncepcji tworzymy cyfrowy model budynku i dokładnie sytuujemy go na mapie do celów projektowych. Doprecyzowujemy relacje przestrzenne i szczegóły, ostatecznie uzgadniamy technologie.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f979450d",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "Do pracy zapraszamy inżynierów i specjalistów innych branż. To również czas na wystąpienie o warunki przyłączenia mediów i zjazd z drogi – jeśli chcesz, załatwimy to w Twoim imieniu. Rysunki wyglądają już jak budowlane, ale na ich podstawie nie można jeszcze budować.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a81f170d",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Projekt zagospodarowania terenu z sieciami",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d2f8cfdb",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Elewacje z dyspozycją materiałową",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "cb858696",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Model cyfrowy 3D",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b61bc24f",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Podkłady dla branż",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6e7f2bbd",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Kosztorys szacunkowy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "bd03e8c2",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › potrzebujemy od Ciebie",
+   "pl": "Ostatecznych decyzji o konstrukcji, elewacjach, dachu i technologiach. Do tego warunków przyłączenia mediów, wyłączenia gruntu z produkcji rolnej, uzgodnienia zjazdu, a na terenach chronionych – uzgodnienia konserwatorskiego.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "730f22ed",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › nazwa fazy",
+   "pl": "Pozwolenia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0efeb192",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis fazy",
+   "pl": "Projektowanie budowlane – rysunki „dla urzędu”",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "42480cfc",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › czas trwania",
+   "pl": "3–5 tygodni + ok. 90 dni procedury",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d8ad25df",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "Na podstawie wcześniejszych opracowań i wspólnych decyzji przygotowujemy projekt budowlany potrzebny do uzyskania pozwolenia na budowę. Jego zakres służy weryfikacji w urzędzie, a po wydaniu decyzji staje się wiążący dla dalszych opracowań.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c3706a7e",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "Jeśli zechcesz, reprezentujemy Cię w postępowaniu. Urząd ma na decyzję 65 dni, do tego dochodzą doręczenia i uprawomocnienie – realnie pozwolenia można się spodziewać po około 90 dniach od złożenia dokumentów.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0d711f79",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Projekt budowlany",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c5dceb35",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Projekt zagospodarowania terenu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8c0f3ac6",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Złożenie wniosku w Twoim imieniu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "559d897d",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Koordynacja administracyjna",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d343e340",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › potrzebujemy od Ciebie",
+   "pl": "Niewiele – większość decyzji już zapadła. Kontakty z urzędem, które bywają czasochłonne, możemy poprowadzić za Ciebie.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "03c286d6",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › nazwa fazy",
+   "pl": "Technologia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "bb7d7ad1",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis fazy",
+   "pl": "Projektowanie techniczne – rysunki „dla budowlańców”",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0200de76",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › czas trwania",
+   "pl": "8–10 tygodni",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5d3ba700",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "Równolegle z procedurą w urzędzie przygotowujemy projekt techniczny: koordynujemy branże i uzupełniamy projekt budowlany o dane technologiczne, konstrukcyjne i instalacyjne. Na jego podstawie można formalnie rozpocząć budowę i rozmawiać z wykonawcami.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "bfd13361",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "To odpowiedni moment na wybór kierownika budowy. Pomagamy w rozmowach z wykonawcami, w negocjacjach i układaniu harmonogramu. Projekt techniczny nie jest jeszcze dokumentacją wykonawczą.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1c209404",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Koordynacja międzybranżowa",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b4271a9c",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Wielobranżowy projekt techniczny",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6271a914",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Oświadczenie o wykonaniu projektu technicznego",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "390bbc8c",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › potrzebujemy od Ciebie",
+   "pl": "Udziału w rozmowach z wykonawcami. Warto już teraz pomyśleć o projekcie wnętrz (faza 7) – przyłącza i instalacje ustawione na tym etapie to mniej zmian i kosztów na budowie.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "7b0c0d2f",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › nazwa fazy",
+   "pl": "Produkcja",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ceecc133",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis fazy",
+   "pl": "Projektowanie wykonawcze, realizacja i nadzór",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9174b4e0",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › czas trwania",
+   "pl": "4–10 tygodni + 10–20 wizyt",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ca404941",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "Wykonujemy rysunki szczegółowe: od detali architektonicznych przez konstrukcję po instalacje. Zakres ustalamy z kierownikiem budowy – im więcej wyjaśnimy w projekcie, tym mniej zostaje do interpretacji wykonawcy i tym mniej okazji do zmian w umówionych pracach.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8653719b",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "Przy budowie prywatnej rysunki powstają sukcesywnie, z wyprzedzeniem prac. W tym czasie jesteśmy Twoim doradcą w kontaktach z wykonawcami i pomagamy podejmować decyzje techniczne.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "052e058b",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Rysunki wykonawcze konstrukcji, architektury i instalacji",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "893a41df",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Spotkania koordynacyjne z kierownikiem budowy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "caeb4efe",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Nadzór autorski na budowie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "fbf92c1b",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Kosztorys inwestorski",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "639f2777",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › potrzebujemy od Ciebie",
+   "pl": "Akceptacji niektórych rozwiązań szczegółowych. Najlepiej, gdy ta faza zazębia się z projektem wnętrz – unikamy wtedy zmian w trakcie prac wykończeniowych.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a44f0bd7",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › nazwa fazy",
+   "pl": "Haptyka",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "97625c84",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis fazy",
+   "pl": "Projektowanie wnętrz, krajobrazu i zieleni",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "cfd30a83",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › czas trwania",
+   "pl": "10–20 tygodni",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f4873ec9",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "Projektujemy wnętrza: wspólnie dobieramy materiały, kolory, struktury i faktury, wygodne meble stałe i ruchome, oświetlenie i wyposażenie. Zestawiamy i zamawiamy materiały, a potem nadzorujemy ich montaż.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "58d8e741",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "Projektujemy też otoczenie budynku – plany widokowe, sceny, perspektywy, może sad albo zielnik. Inwestycja to cała posesja, więc dom, wnętrze i ogród układamy spójnie, z pomocą specjalistów od zieleni i prac ogrodowych.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4e64008c",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Koncepcja wnętrz",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b6a30d51",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Rysunki realizacyjne wnętrz",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "cd4d6312",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Projekt krajobrazu i zieleni",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8c89cc14",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Nadzór autorski",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "18eca916",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › potrzebujemy od Ciebie",
+   "pl": "Dużego zaangażowania: wyboru wykończeń i wczucia się w to, jak będziesz żyć w przestrzeni – w domu i wokół niego. My podpowiadamy scenariusze, decyzje są Twoje.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "448dadf1",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › nazwa fazy",
+   "pl": "Praktyka",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4ced4a2a",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis fazy",
+   "pl": "Wprowadzenie się, wyposażenie, organizacja",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "304f8e02",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › czas trwania",
+   "pl": "3–6 tygodni",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "adac9b8a",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "Wspólnie planujemy miejsce każdego elementu wyposażenia – od tkanin po naczynia i drobiazgi codziennego użytku. Dobrze ułożona przestrzeń od początku to łatwy porządek na lata.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6963ef67",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › opis",
+   "pl": "Pomagamy dobrać nowe wyposażenie kolorystycznie, stylowo i ilościowo, a na koniec złożyć zawiadomienie o zakończeniu budowy. Potem po prostu przyjeżdżasz i zaczynasz mieszkać, pracować, tworzyć. Gratulacje!",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1c33cf05",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Dyspozycja i adresacja wyposażenia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "781590cb",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Indywidualny charakter wnętrza przez dobór detali",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "87ea7806",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Katalog wyposażenia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "7ce32b1f",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › wyniki",
+   "pl": "Zawiadomienie o zakończeniu budowy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0760bde0",
+   "grupa": "08 Proces",
+   "gdzie": "widok proces › potrzebujemy od Ciebie",
+   "pl": "Bardzo dużego zaangażowania – to Ty będziesz używać każdego zakamarka. Każdą decyzję podejmujemy razem, świadomie i celowo.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "35a99bd6",
+   "grupa": "09 WoodGood",
+   "gdzie": "widok woodgood",
+   "pl": "Nasza marka produktowa i kierunek rozwoju do 2030: domy modułowe z drewna klejonego krzyżowo (CLT). Prefabrykacja, szybka budowa i zdrowy mikroklimat.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1cac8cc8",
+   "grupa": "10 Zespół",
+   "gdzie": "zespół",
+   "pl": "Dolnośląska Okręgowa Izba Architektów RP",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b8910afd",
+   "grupa": "10 Zespół",
+   "gdzie": "zespół",
+   "pl": "Gminna Komisja Urbanistyczno-Architektoniczna",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b24e5269",
+   "grupa": "10 Zespół",
+   "gdzie": "zespół",
+   "pl": "upr. bez ograniczeń 156/01/DUW",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "71049908",
+   "grupa": "10 Zespół",
+   "gdzie": "zespół",
+   "pl": "członek {a}, nr DS‑0315",
+   "en": "",
+   "uwaga": "Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program)."
+  },
+  {
+   "id": "fcb1b57c",
+   "grupa": "10 Zespół",
+   "gdzie": "zespół",
+   "pl": "członek {a} w Miękini",
+   "en": "",
+   "uwaga": "Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program)."
+  },
+  {
+   "id": "254a0c08",
+   "grupa": "10 Zespół",
+   "gdzie": "zespół",
+   "pl": "upr. bez ograniczeń 157/01/DUW",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d0b0c35f",
+   "grupa": "10 Zespół",
+   "gdzie": "zespół",
+   "pl": "członkini {a}, nr DS‑0334",
+   "en": "",
+   "uwaga": "Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program)."
+  },
+  {
+   "id": "7daf95d5",
+   "grupa": "10 Zespół",
+   "gdzie": "zespół",
+   "pl": "Mapa: Wrocław, biuro główne",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "72cc45d7",
+   "grupa": "10 Zespół",
+   "gdzie": "zespół › =nazwa własna",
+   "pl": "WROCŁAW",
+   "en": "=",
+   "uwaga": "bez zmian (nazwisko / adres / nazwa własna)"
+  },
+  {
+   "id": "c0af56ac",
+   "grupa": "10 Zespół",
+   "gdzie": "zespół",
+   "pl": "biuro główne",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "afd2c009",
+   "grupa": "10 Zespół",
+   "gdzie": "zespół | widok kontakt",
+   "pl": "Wrocław – biuro główne",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "fd69ca71",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol",
+   "pl": "Dzięki fantastycznym ludziom nasze projekty stają się architekturą.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "143795af",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › imię i tytuł",
+   "pl": "arch. Grzegorz Kłopocki",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "7cb3d284",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › rola",
+   "pl": "założyciel, prezes zarządu, architekt prowadzący",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4d1bf01d",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › imię i tytuł",
+   "pl": "arch. Klementyna Kopczyńska‑Kłopocka",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "590c4dbd",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › rola",
+   "pl": "architekt prowadzący",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8f0fd36d",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › imię i tytuł",
+   "pl": "arch. Patryk Flis",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f832fd5f",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › rola | szablon strony › JSON-LD jobTitle",
+   "pl": "architekt",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "24b6c603",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › imię i tytuł",
+   "pl": "Marianna Łata",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "481dfb4a",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › rola",
+   "pl": "arch. praktykantka",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c3269fa3",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › rola",
+   "pl": "artystka, scenografka",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3ed99385",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol",
+   "pl": "Specjaliści, z którymi współpracujemy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f46e1aa0",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › imię i tytuł",
+   "pl": "inż. Grzegorz Najbar",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "571a49a0",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › rola",
+   "pl": "konstrukcje",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1b42ec8d",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › imię i tytuł",
+   "pl": "inż. Tomasz Puzanowski",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b1599347",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › rola",
+   "pl": "instalacje sanitarne",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6c3504bd",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › imię i tytuł",
+   "pl": "inż. Marcin Nejman",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f0ed7ef5",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › rola",
+   "pl": "instalacje elektryczne i teletechniczne",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a832ce78",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › imię i tytuł",
+   "pl": "inż. Mirosław Majda",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "83240b1b",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › rola",
+   "pl": "kierownik budów, nadzory",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c434327e",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › imię i tytuł",
+   "pl": "Krzysztof Steczkiewicz",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "06eb07f6",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › rola",
+   "pl": "oświetlenie architektury",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ade33931",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › imię i tytuł",
+   "pl": "Nikolaj Delineszew †",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2cbea8fa",
+   "grupa": "10 Zespół",
+   "gdzie": "widok zespol › rola",
+   "pl": "nauczyciel, mentor, konstruktor artysta – in memoriam",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e2e2a0db",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Murator – nominacja do nagrody głównej Remont Roku 2018",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "10ca1f70",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Nominacja do nagrody głównej w konkursie Remont Roku 2018 miesięcznika „Murator” dla koncepcji mieszkania w poznańskiej kamienicy.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a834f0d6",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Nominacja",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "db61e3fa",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "III nagroda · konkurs VASCO Integracja 2008",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d5933ffc",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Mieszkanie-apartament o powierzchni 90 m² we Wrocławiu (projekt 2008, realizacja 2009). Nagrodę w III edycji konkursu autorzy projektu odebrali na gali w Warszawie 16 maja 2009.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0bb2e84e",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Nagroda",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f4f477c8",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Zobacz zdjęcia ({n})",
+   "en": "",
+   "uwaga": "Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program)."
+  },
+  {
+   "id": "a2dafe59",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "I nagroda · konkurs na przebudowę kamienicy na Starówce we Wrocławiu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "cc692485",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Projekt przebudowy kamienicy na budynek usługowy, wykonany we współpracy z Autorskim Studiem Architektury Strzebala Cichoń.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d53f89fc",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Wyróżnienia · katalog „DOMY – Złote projekty 2004” (Murator)",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "893c2071",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Trzy projekty domów jednorodzinnych autorstwa architektów zespołu w katalogu Wydawnictwa Murator nr 1/2004: dom z poddaszem 137 m², dom z poddaszem 151 m² i dom parterowy 161 m².",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9d73a277",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media › autorzy",
+   "pl": "Klementyna Kopczyńska‑Kłopocka, Grzegorz Kłopocki, Ewa Bryniak",
+   "en": "=",
+   "uwaga": "bez zmian (nazwisko / adres / nazwa własna)"
+  },
+  {
+   "id": "a7028a52",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Zobacz strony katalogu (3)",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ccc0a49b",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Wyróżnienia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "10011799",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Katalog, s. 59–61",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "95a38517",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "III nagroda · konkurs „Dom ceramiczny z poddaszem użytkowym” · Dom C-O-T-T-O",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f52b5c39",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Dom jednorodzinny z poddaszem użytkowym, 190 m², Oborniki Śląskie. Nagroda w ogólnopolskim konkursie z patronatem „Architektury-Murator” i „Architektury & Biznesu”.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "00b9d8ce",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Wizualizacje",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3325a5c2",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Zobacz wizualizacje ({n})",
+   "en": "",
+   "uwaga": "Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program)."
+  },
+  {
+   "id": "9236c1f3",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Wyróżnienie · konkurs „GIPS – sztuka wyobraźni”",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a5f3539b",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Wyróżnienie w konkursie na najlepszą realizację roku 2002: aula główna uczelni SWSPiZ w Łodzi, wnętrze o powierzchni ok. 4000 m².",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0a5b49c7",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Wyróżnienie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1a6ee955",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Wnętrze uczelni",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ed7708ef",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "III nagroda · ogólnopolski konkurs na najładniejszą budowę roku 2001",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d76ad459",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Nagroda za wnętrza Wratislavia Center we Wrocławiu.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "75671954",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media › autorzy",
+   "pl": "Autorzy: Klementyna Kopczyńska‑Kłopocka, Jerzy Chmura<br>IMPRESSIO Sp. z o.o.",
+   "en": "",
+   "uwaga": "Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach."
+  },
+  {
+   "id": "b9dcf3a4",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Nominacja · nagroda na najładniejszy obiekt użyteczności publicznej Wrocławia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d1571797",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Nominacja dla Hotelu Maria Magdalena we Wrocławiu, zaprojektowanego we współpracy z Autorskim Studiem Architektury Strzebala Cichoń.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0c82d98d",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Wyróżnienie · konkurs na najlepsze wnętrze w pasażu Real w Zgorzelcu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b9df33ca",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Wyróżnienie dla butiku MODEX II (ok. 40 m²) jako najlepszego butiku w pasażu Real. Realizacja z 2000 roku.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1632098f",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Wnętrze handlowe",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "19a3d4f5",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Videocast RTCK „Osiedla RTCK – Życie w architekturze”",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "56c5eb79",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Rozmowa z Grzegorzem Kłopockim o osiedlu Sączne Wzgórze w Nowym Sączu, o relacjach między sąsiadami i przestrzeni, która je wzmacnia.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f64f2946",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Videocast",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "818ee4fb",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Wizualizacja osiedla Sączne Wzgórze – film",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1407dd41",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Film z wizualizacją osiedla Sączne Wzgórze w Nowym Sączu.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c2bf6b2c",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Obejrzyj na Vimeo ↗",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b9aec111",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Film",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5d9b29d3",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "bizneshotel nr 3(9)/2015 – artykuł HOTELSRECOVERY concept",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f7746b3a",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Zobacz zdjęcia artykułu (4)",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e650a32a",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Publikacja",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ae89ca6e",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Trends & Design, s. 10–12",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8c67490d",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Nagrody, wyróżnienia, publikacje i filmy o projektach architektów zespołu.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c834133e",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Nagrody i wyróżnienia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d7d2f8e0",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok media",
+   "pl": "Publikacje i filmy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ac295b64",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok filmy",
+   "pl": "Metafora Architekci",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "046a975e",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok filmy",
+   "pl": "film o pracowni",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "7e68b23b",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok filmy",
+   "pl": "Wizualizacja osiedla – film (Vimeo) ↗",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6ab1d500",
+   "grupa": "11 Media i Filmy",
+   "gdzie": "widok filmy",
+   "pl": "Rozmowa o osiedlu – videocast RTCK (YouTube) ↗",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "cc792936",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "formularz",
+   "pl": "Wysyłamy…",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0c781735",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "formularz",
+   "pl": "Strona www – zapytanie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a1fcd248",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "formularz",
+   "pl": "Otworzyliśmy program pocztowy z gotową wiadomością – wystarczy ją wysłać.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4c4bce41",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "formularz",
+   "pl": "Dziękujemy! Wiadomość wysłana, odezwiemy się wkrótce.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e0afe68a",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "formularz",
+   "pl": "Uzupełnij imię, poprawny e-mail i treść wiadomości.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a11f8fcb",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "formularz",
+   "pl": "Nie udało się wysłać wiadomości. Zadzwoń: {t} albo napisz: {m}.",
+   "en": "",
+   "uwaga": "Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program)."
+  },
+  {
+   "id": "6af098ad",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "formularz | widok kontakt",
+   "pl": "Imię i nazwisko",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0d01e2e8",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "formularz | widok kontakt",
+   "pl": "E-mail",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "40314f88",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "formularz | widok kontakt",
+   "pl": "Telefon",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5a309dc8",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "widok kontakt",
+   "pl": "Opowiedz nam o swoim miejscu. Zapraszamy na półgodzinną bezpłatną konsultację.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9d76c3d0",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "widok kontakt",
+   "pl": "Kopiuj",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b74e0f23",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "widok kontakt",
+   "pl": "Mapa",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1527a8f7",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "widok kontakt",
+   "pl": "spotkania po wcześniejszym umówieniu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "dacc1e9d",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "widok kontakt",
+   "pl": "Cała mapa",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b8040aaa",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "widok kontakt",
+   "pl": "Mapa: © autorzy OpenStreetMap",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5558386f",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "widok kontakt",
+   "pl": "Telefon (opcjonalnie)",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c3161f9e",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "widok kontakt",
+   "pl": "Wiadomość",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3e0d3897",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "widok kontakt",
+   "pl": "Opowiedz krótko o swoim miejscu i planach",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "84722ba5",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "widok kontakt | szablon strony › szablon strony | polityka prywatności › h1",
+   "pl": "Polityka prywatności",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0788e561",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "widok kontakt",
+   "pl": "Administratorem Twoich danych jest Metafora Architekci Sp. z o.o., ul. Legnicka 55/10, 54-203 Wrocław. Dane z formularza przetwarzamy, aby odpowiedzieć na wiadomość i ewentualnie przygotować ofertę (art. 6 ust. 1 lit. b i f RODO). Więcej, w tym o Twoich prawach: {a}.",
+   "en": "",
+   "uwaga": "Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program)."
+  },
+  {
+   "id": "843bbb17",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "widok kontakt",
+   "pl": "Wyślij wiadomość",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "09d8fae9",
+   "grupa": "12 Kontakt i formularz",
+   "gdzie": "widok kontakt",
+   "pl": "Wnętrze domu z CLT w Czernej",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9877d27b",
+   "grupa": "13 Tytuły i opisy (title, description)",
+   "gdzie": "meta | prerender › meta",
+   "pl": "Metafora Architekci – pracownia architektoniczna, Wrocław",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6d97460d",
+   "grupa": "13 Tytuły i opisy (title, description)",
+   "gdzie": "meta",
+   "pl": "Metafora Architekci – pracownia architektoniczna we Wrocławiu. Projektujemy domy jednorodzinne, wnętrza, zabudowę mieszkaniową, budynki usługowe i produkt; specjalizujemy się w budynkach z drewna CLT.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6ffd17bf",
+   "grupa": "13 Tytuły i opisy (title, description)",
+   "gdzie": "meta",
+   "pl": "z dorobku architektów zespołu Metafora Architekci, Wrocław.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e620a942",
+   "grupa": "13 Tytuły i opisy (title, description)",
+   "gdzie": "meta",
+   "pl": "Powiększ zdjęcie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5fe4d393",
+   "grupa": "13 Tytuły i opisy (title, description)",
+   "gdzie": "meta | prerender › 404",
+   "pl": "Strona główna",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5ab80266",
+   "grupa": "13 Tytuły i opisy (title, description)",
+   "gdzie": "meta | widok filmy | prerender › noscript",
+   "pl": "Filmy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a034135a",
+   "grupa": "13 Tytuły i opisy (title, description)",
+   "gdzie": "meta | strona projektu",
+   "pl": "Autorzy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "edcaf9aa",
+   "grupa": "13 Tytuły i opisy (title, description)",
+   "gdzie": "meta | strona projektu",
+   "pl": "Typ",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e2b46913",
+   "grupa": "14 Strona projektu (etykiety)",
+   "gdzie": "strona projektu",
+   "pl": "Miejsce",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2a8f0d44",
+   "grupa": "14 Strona projektu (etykiety)",
+   "gdzie": "strona projektu",
+   "pl": "Klient",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f7181bd0",
+   "grupa": "14 Strona projektu (etykiety)",
+   "gdzie": "strona projektu",
+   "pl": "Zakres",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6a68ad66",
+   "grupa": "14 Strona projektu (etykiety)",
+   "gdzie": "strona projektu",
+   "pl": "Rok",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "03df57fc",
+   "grupa": "14 Strona projektu (etykiety)",
+   "gdzie": "strona projektu",
+   "pl": "Zdjęcia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "407046ca",
+   "grupa": "14 Strona projektu (etykiety)",
+   "gdzie": "strona projektu",
+   "pl": "Ilustracje",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e68cf7d7",
+   "grupa": "14 Strona projektu (etykiety)",
+   "gdzie": "strona projektu",
+   "pl": "Dziedzina",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2a77b033",
+   "grupa": "14 Strona projektu (etykiety)",
+   "gdzie": "strona projektu",
+   "pl": "Powierzchnia użytkowa",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "bf7c727d",
+   "grupa": "14 Strona projektu (etykiety)",
+   "gdzie": "strona projektu",
+   "pl": "Powierzchnie orientacyjne.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "462d50c4",
+   "grupa": "14 Strona projektu (etykiety)",
+   "gdzie": "strona projektu",
+   "pl": "Nawigacja projektów",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4ec78b97",
+   "grupa": "14 Strona projektu (etykiety)",
+   "gdzie": "strona projektu",
+   "pl": "Wróć",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4d043908",
+   "grupa": "14 Strona projektu (etykiety)",
+   "gdzie": "strona projektu",
+   "pl": "Następny projekt",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d7a684a8",
+   "grupa": "14 Strona projektu (etykiety)",
+   "gdzie": "strona projektu",
+   "pl": "Projekt marki WoodGood",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "385205c8",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-sleza › tytuł",
+   "pl": "Dom pod Ślężą",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5badfd96",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-sleza › rodzaj obiektu | projekt dom-nowy-sacz › rodzaj obiektu | projekt dom-parterowy-nowy-sacz › rodzaj obiektu | projekt dom-chwalowice › rodzaj obiektu | projekt dom-wroclaw-biskupin › rodzaj obiektu | projekt dom-wilczyce › rodzaj obiektu | projekt dom-w-trzcinsku › rodzaj obiektu | projekt dom-h010-mrozow › rodzaj obiektu | projekt dom-k7 › rodzaj obiektu | projekt dom-k8 › rodzaj obiektu | projekt dom-kudowa-zdroj › rodzaj obiektu | projekt dom-bialy-kosciol › rodzaj obiektu",
+   "pl": "Dom jednorodzinny",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "415a8d2b",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-sleza › miejsce",
+   "pl": "gmina Kobierzyce",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "957ba527",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-sleza › nagłówek rzutu | projekt dom-nowy-sacz › nagłówek rzutu | projekt dom-cotto-oborniki › nagłówek rzutu | projekt dom-pireneje › nagłówek rzutu | projekt mieszk-osiedle-wroclaw-lesnica › nagłówek rzutu | widok proces › wyniki",
+   "pl": "Rzuty kondygnacji",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "21747a94",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-sleza › wzorzec liczbowy (ok. przed liczbą) | projekt dom-nowy-sacz › wzorzec liczbowy (ok. przed liczbą) | projekt dom-parterowy-nowy-sacz › wzorzec liczbowy (ok. przed liczbą) | projekt dom-woodgood-trzcinsko › wzorzec liczbowy (ok. przed liczbą) | projekt dom-woodgood-h2026 › wzorzec liczbowy (ok. przed liczbą) | projekt dom-k2-wierzbice › wzorzec liczbowy (ok. przed liczbą) | projekt dom-woodgood-h2122 › wzorzec liczbowy (ok. przed liczbą) | projekt dom-wroclaw-biskupin › wzorzec liczbowy (ok. przed liczbą) | projekt dom-h010-mrozow › wzorzec liczbowy (ok. przed liczbą) | projekt dom-czerna › wzorzec liczbowy (ok. przed liczbą) | wspólne › wzorzec liczbowy (ok. przed liczbą)",
+   "pl": "ok.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "328f8376",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-sleza › rzut: pozycja | projekt dom-nowy-sacz › rzut: pozycja | projekt dom-parterowy-nowy-sacz › rzut: pozycja | projekt dom-woodgood-trzcinsko › rzut: pozycja | projekt dom-k2-wierzbice › rzut: pozycja | projekt dom-wroclaw-biskupin › rzut: pozycja | projekt dom-pireneje › rzut: pozycja",
+   "pl": "Parter",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2a5ad8de",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-sleza › rzut: pozycja | projekt dom-nowy-sacz › rzut: pozycja | projekt dom-wroclaw-biskupin › rzut: pozycja",
+   "pl": "Piętro",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ca6097ee",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-nowy-sacz › tytuł",
+   "pl": "Dom w Nowym Sączu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "cb080507",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-nowy-sacz › miejsce | projekt dom-parterowy-nowy-sacz › miejsce",
+   "pl": "Nowy Sącz, osiedle Sączne Wzgórze",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "cc32feaf",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-nowy-sacz › opis",
+   "pl": "Koncepcja domu jednorodzinnego na osiedlu Sączne Wzgórze w Nowym Sączu: dwie białe bryły z dwuspadowymi dachami w grafitowej blasze, połączone niższym łącznikiem. Od ogrodu przeszklone szczyty i drewniana pergola z zasłonami otwierają salon na taras, od ulicy dom zamyka się prostą elewacją z drewnianymi akcentami.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4113706e",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-nowy-sacz › rzut: powierzchnia",
+   "pl": "ok. 39 m² + antresola ok. 5 m²",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f18f0b4a",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-nowy-sacz › rzut: pozycja | projekt dom-parterowy-nowy-sacz › rzut: pozycja | projekt dom-woodgood-h2026 › rzut: pozycja",
+   "pl": "Garaż",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4e528fb2",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-parterowy-nowy-sacz › tytuł",
+   "pl": "Dom parterowy w Nowym Sączu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "382ca2e4",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-parterowy-nowy-sacz › nagłówek rzutu | projekt dom-woodgood-d1 › nagłówek rzutu | projekt dom-woodgood-h2026 › nagłówek rzutu | projekt dom-woodgood-h2122 › nagłówek rzutu | projekt dom-w-trzcinsku › nagłówek rzutu | projekt dom-czerna › nagłówek rzutu | projekt dom-pat-ostrow › nagłówek rzutu",
+   "pl": "Rzut parteru",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "7fe715f4",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-parterowy-nowy-sacz › opis",
+   "pl": "Koncepcja parterowego domu na osiedlu Sączne Wzgórze w Nowym Sączu, obok Domu w Nowym Sączu. Niska, płaska bryła w bieli łączy się z grafitowym skrzydłem pod dwuspadowym dachem; wejście prowadzi przez zielone patio za ekranem z drewnianych lameli, a salon wychodzi pod drewnianą pergolą na taras i ogród.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "131b992c",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-d1 › tytuł",
+   "pl": "WoodGood GOOD HOUSE I 0412 – dom modułowy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8bad5035",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-d1 › rodzaj obiektu",
+   "pl": "Dom modułowy rekreacyjny",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "857a8276",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-d1 › opis",
+   "pl": "Pierwszy modułowy dom WoodGood – prosta bryła z dwuspadowym dachem i cofniętym szczytem w drewnianej ramie, konstrukcja CLT, 38,5 m² powierzchni użytkowej (ok. 48 m² zabudowy). Moduł bazowy systemu WoodGood Family: dołączane łącznikami moduły tworzą domy różnej wielkości i o różnym układzie.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "22a7e637",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-i0307 › tytuł",
+   "pl": "WoodGood I-0307 – mały dom",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "61da43f7",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-i0307 › rodzaj obiektu",
+   "pl": "Mały dom z CLT",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d875fc93",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-i0307 › nagłówek rzutu | strona projektu",
+   "pl": "Rzut",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5756b6d5",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-i0307 › opis",
+   "pl": "Mały dom z CLT o powierzchni 18,5 m², w obrysie ok. 3,5 × 7 m. Przeszklony szczyt otwiera wnętrze na taras, a pod dwuspadowym stropem z odsłoniętego CLT mieści się przestrzeń dzienna z kominkiem, łazienka i sypialnia oraz antresola. Czarna elewacja, jasne drewno świerkowe we wnętrzu, a obok stolika ściana wykończona grafitowym kamieniem.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f9fcd678",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-trzcinsko › tytuł",
+   "pl": "WoodGood Trzcińsko – zespół domów",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0525434e",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-trzcinsko › rodzaj obiektu",
+   "pl": "Zespół domów z CLT",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e68a68a2",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-trzcinsko › miejsce | projekt dom-w-trzcinsku › miejsce",
+   "pl": "Rudawy Janowickie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2d46e848",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-trzcinsko › nagłówek rzutu",
+   "pl": "Rzut parteru i poddasza z antresolą – dom referencyjny",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f827db77",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-trzcinsko › opis",
+   "pl": "Jedenaście domów z CLT na skraju lasu w Rudawach Janowickich. Jeden dom referencyjny – parter z salonem i antresola pod dwuspadowym dachem – powtarzany na kolejnych działkach i osadzany w terenie na własnej rzędnej. Szara, ręcznie formowana cegła, pionowe ciemne deski i dach z blachy na rąbek; we wnętrzach odsłonięte płyty CLT ścian, stropów i dachu.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e23103bd",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-trzcinsko › rzut: pozycja",
+   "pl": "Antresola (poddasze)",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9ef6d11f",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-h2026 › tytuł",
+   "pl": "WoodGood H 2026 – dom parterowy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "70253faf",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-h2026 › rodzaj obiektu",
+   "pl": "Dom parterowy z CLT",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "73b63c32",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-h2026 › opis",
+   "pl": "Parterowy dom z CLT z garażem, typ H o wymiarach 20,24 × 26,13 m. Duża strefa dzienna z kuchnią otwiera się na taras pod pergolą; trzy sypialnie, gabinet i skrzydło gospodarcze z garażem na dwa auta. Ciemna cegła, jasny tynk i drewniane lamele, a we wnętrzach odsłonięte CLT ścian i stropów.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "640a7ba2",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-h2026 › rzut: pozycja | projekt dom-woodgood-h2122 › rzut: pozycja | menu i filtry",
+   "pl": "Dom",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0f930ab7",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-k2-wierzbice › tytuł",
+   "pl": "WoodGood H 0913 – dom w Wierzbicach",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "94b85d6d",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-k2-wierzbice › rodzaj obiektu",
+   "pl": "Dom z CLT z poddaszem",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d318eec0",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-k2-wierzbice › miejsce | projekt dom-woodgood-h2122 › miejsce",
+   "pl": "Wierzbice",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "40b379bb",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-k2-wierzbice › nagłówek rzutu",
+   "pl": "Rzuty parteru, poddasza i budynku gospodarczego",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6595a033",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-k2-wierzbice › opis",
+   "pl": "Dom z CLT o wymiarach 9,26 × 13,21 m: dwa dwuspadowe szczyty z białej cegły połączone niższym łącznikiem, drewniane pasy między oknami i blacha na rąbek. Na parterze strefa dzienna z kuchnią i wyjściem na taras oraz sypialnia z łazienką i gabinet, na poddaszu dwa małe pokoje. Obok drewniany budynek gospodarczy z garażem.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "be411f73",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-k2-wierzbice › rzut: pozycja | projekt dom-pireneje › rzut: pozycja",
+   "pl": "Poddasze",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8170077e",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-k2-wierzbice › rzut: pozycja | projekt dom-woodgood-h2122 › rzut: pozycja",
+   "pl": "Budynek gospodarczy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5e0c1f62",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-h2122 › tytuł",
+   "pl": "WoodGood H 2122 – dom zagrodowy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "00f04fff",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-h2122 › rodzaj obiektu",
+   "pl": "Dom zagrodowy z CLT",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6cf401c7",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-h2122 › powierzchnia użytkowa",
+   "pl": "ok. 200 m² + antresole",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e6b9f09e",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-woodgood-h2122 › opis",
+   "pl": "Dom z CLT na planie litery H, 21,15 × 22,18 m: skrzydło dzienne z kuchnią i salonem, skrzydło pokoi dzieci z antresolami i skrzydło rodziców z gabinetem, między nimi osłonięte tarasy. Cały dom w pionowej klepce z wyblakłego drewna opalanego, dach z ciemnej blachy na rąbek. Obok budynek gospodarczy z garażem.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ac866d29",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-chwalowice › tytuł",
+   "pl": "Dom w Chwałowicach",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "463a164a",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-wroclaw-biskupin › tytuł",
+   "pl": "Dom na Biskupinie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "41a5ffa9",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-wroclaw-biskupin › miejsce",
+   "pl": "Wrocław, Biskupin",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c84a8695",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-wroclaw-biskupin › rzut: pozycja",
+   "pl": "II piętro",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "65566a46",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-wilczyce › tytuł",
+   "pl": "Dom w Wilczycach",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ac53bba1",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-wilczyce › miejsce",
+   "pl": "Wilczyce",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "51f0d7bd",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-w-trzcinsku › tytuł",
+   "pl": "Dom w Trzcińsku",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "cddb507d",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-h010-mrozow › tytuł",
+   "pl": "Dom w Mrozowie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d04b0648",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-h010-mrozow › miejsce",
+   "pl": "gmina Miękinia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "92dd4f87",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-k7 › tytuł",
+   "pl": "Dom K7",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "622b8d2a",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-k7 › nagłówek galerii | wspólne",
+   "pl": "Realizacja",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1e5ce158",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-k7 › nagłówek galerii",
+   "pl": "Wizualizacje 2008",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8e2f65eb",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-k8 › tytuł",
+   "pl": "Dom K8",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "38b51589",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-kudowa-zdroj › tytuł",
+   "pl": "Dom w Kudowie-Zdroju",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ccf9fc66",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-kudowa-zdroj › miejsce",
+   "pl": "Kudowa-Zdrój",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "62da88e9",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-bialy-kosciol › tytuł",
+   "pl": "Dom w Białym Kościele",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9dd074f5",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-czerna › tytuł",
+   "pl": "Dom z CLT w Czernej",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ab956547",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-ostrow › tytuł",
+   "pl": "Dom w Ostrowie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4db932b3",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-cotto-oborniki › tytuł",
+   "pl": "Dom C-O-T-T-O",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "dc63aab3",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-cotto-oborniki › miejsce",
+   "pl": "Oborniki Śląskie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "50d1d7c3",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-cotto-oborniki › autorzy | projekt dom-pat-ostrow › autorzy",
+   "pl": "Klementyna Kopczyńska‑Kłopocka",
+   "en": "=",
+   "uwaga": "bez zmian (nazwisko / adres / nazwa własna)"
+  },
+  {
+   "id": "babf72a9",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-cotto-oborniki › autorzy | projekt dom-pat-ostrow › autorzy | projekt hotel-brzeg › zdjęcia (autor)",
+   "pl": "Grzegorz Kłopocki",
+   "en": "=",
+   "uwaga": "bez zmian (nazwisko / adres / nazwa własna)"
+  },
+  {
+   "id": "2b410081",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-cotto-oborniki › autorzy | projekt dom-pat-ostrow › autorzy",
+   "pl": "Ewa Bryniak",
+   "en": "=",
+   "uwaga": "bez zmian (nazwisko / adres / nazwa własna)"
+  },
+  {
+   "id": "d7e1dd7a",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-cotto-oborniki › opis",
+   "pl": "Dom jednorodzinny z poddaszem użytkowym o powierzchni ok. 190 m². III nagroda w konkursie „Dom ceramiczny z poddaszem użytkowym” 2003/2004.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "521360be",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-pat-ostrow › tytuł",
+   "pl": "Dom P-A-T",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4a555dfd",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-pat-ostrow › miejsce | projekt wnetrze-piano-caffe-ostrow › miejsce | projekt design-branding-language-tourism › miejsce",
+   "pl": "Ostrów Wielkopolski",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6d5b366b",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-pat-ostrow › opis",
+   "pl": "Parterowy dom jednorodzinny z atrium, o powierzchni użytkowej 161,2 m² bez garażu (wg katalogu „DOMY – Złote projekty 2004”, Murator). Projekt wyróżniony w konkursie „Dom ceramiczny z poddaszem użytkowym”.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "31d909f9",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-wilk-wilkszyn › tytuł",
+   "pl": "Dom W-I-L-K",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3f3c1f5e",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-wilk-wilkszyn › miejsce | widok kontakt › =nazwa własna",
+   "pl": "Wilkszyn",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d4df3d8e",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-wilk-wilkszyn › opis",
+   "pl": "Dom jednorodzinny dwukondygnacyjny o powierzchni użytkowej ok. 120 m². Pierwsza zrealizowana praca pracowni, 1998.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "7b9bcb24",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-pireneje › tytuł",
+   "pl": "WoodGood Pireneje – domy weekendowo-całoroczne",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "df978b66",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-pireneje › rodzaj obiektu",
+   "pl": "Domy weekendowo-całoroczne z CLT",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "95e020d6",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-pireneje › miejsce",
+   "pl": "Saillagouse, Francja",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "cff1ee33",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-pireneje › rok (dopisek)",
+   "pl": "2026 – katalog WoodGood",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "08f5e1c8",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-pireneje › autorzy | projekt wnetrze-mieszkanie-rondo › autorzy | projekt design-fotel-woodstuff › autorzy | projekt kom-fort-warszawa › autorzy | projekt design-lawka-woodstuff › autorzy | projekt design-publikacja-bizneshotel-2015 › autorzy | strona projektu › autorzy",
+   "pl": "architekt Grzegorz Kłopocki",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "25ec5b81",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-pireneje › autorzy | projekt wnetrze-mieszkanie-rondo › autorzy | projekt kom-biurowiec-wroclaw › autorzy | projekt kom-fort-warszawa › autorzy | projekt design-publikacja-bizneshotel-2015 › autorzy | strona projektu › autorzy",
+   "pl": "architekt Klementyna Kopczyńska‑Kłopocka",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ea6c02ba",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-pireneje › autorzy",
+   "pl": "architekt Monika Przychodzińska",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3f4d7d3c",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt dom-pireneje › opis",
+   "pl": "Dwa domy weekendowo-całoroczne połączone wiatą, na łagodnym stoku w Cerdanyi we francuskich Pirenejach, z widokiem na dolinę i ośnieżone szczyty. Proste bryły pod stromym dwuspadowym dachem z ciemnego łupka. Efekt jasnego betonu architektonicznego na elewacji zestawiony z łupanym kamieniem, drewniane okna i tarasy z desek. Na parterze strefa dzienna z kuchnią, otwarta nad stołem aż pod połać dachu; na poddaszu dwa pokoje i łazienka. Projekt z 2011 roku, w 2026 roku opracowany przez autorów na nowo dla katalogu WoodGood. We wnętrzach dobrze widać płyty CLT ścian i dachu.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "52678a16",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-wroclaw-lesnica › tytuł",
+   "pl": "Osiedle UNILIVING Leśnica",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b414f95b",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-wroclaw-lesnica › rodzaj obiektu | projekt mieszk-osiedle-saczne-wzgorze › rodzaj obiektu | projekt mieszk-apartamenty-szczytna › rodzaj obiektu | projekt mieszk-ostroda-szeregowce › rodzaj obiektu | projekt mieszk-ostroda-zespol › rodzaj obiektu | projekt mieszk-ostroda-domy › rodzaj obiektu | menu i filtry",
+   "pl": "Zabudowa mieszkaniowa",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "94efa2ad",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-wroclaw-lesnica › miejsce",
+   "pl": "Wrocław-Leśnica",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "87cc53e6",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-wroclaw-lesnica › opis",
+   "pl": "Osiedle czterech domów jednorodzinnych w zabudowie bliźniaczej we Wrocławiu-Leśnicy, zaprojektowane dla inwestora UNIBLOK. Koncepcja powstała w 2021 roku, projekt budowlany w 2021, projekt techniczny w 2023, a realizacja trwała w latach 2023–2024. Proste, jasne bryły o płaskich dachach łączą biały tynk z grafitowymi i drewnianymi akcentami; domy rozdziela wspólny dziedziniec z brukowanym dojazdem. Zdjęcia z realizacji, wizualizacje zewnętrzne z 2021 roku i wizualizacje wnętrz z 2022 roku.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "dc7ef710",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-wroclaw-lesnica › nagłówek galerii | projekt mieszk-osiedle-saczne-wzgorze › nagłówek galerii",
+   "pl": "Osiedle",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d7381542",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-wroclaw-lesnica › nagłówek galerii | menu i filtry | widok media | prerender › noscript",
+   "pl": "Wnętrza",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9e4e15d0",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-saczne-wzgorze › tytuł | widok filmy",
+   "pl": "Osiedle RTCK – Sączne Wzgórze",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d1f90fe4",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-saczne-wzgorze › miejsce | widok filmy",
+   "pl": "Nowy Sącz",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8952b477",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-saczne-wzgorze › opis",
+   "pl": "Koncepcja osiedla domów w zabudowie bliźniaczej na wzgórzu w Nowym Sączu. Wychodzi z przekonania, że architektura to przede wszystkim relacje: nie tylko między bryłami i materiałami, nie tylko między człowiekiem a przestrzenią, ale między ludźmi, którzy w tej przestrzeni żyją.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f57a3d39",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-saczne-wzgorze › opis",
+   "pl": "Dlatego między domami nie ma klasycznej ulicy z krawężnikami, która dzieli sąsiadów. Wspólna przestrzeń jest zaprojektowana dla tempa pieszego, około 5 km/h, a samochód wjeżdża tu na prawach pieszego. Drogi mieszkańców się krzyżują: przy spacerze z psem, w drodze do domu, przy ławce, przy której można się zatrzymać i porozmawiać. W środku osiedla jest zielona strefa wspólna ze schodkowym placem przy ognisku, placem zabaw i siłownią plenerową.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "bb391a13",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-saczne-wzgorze › opis",
+   "pl": "Domy mają taką wielkość, jakiej potrzeba – nie są ani za duże, ani za małe – żeby rodzina była blisko siebie, a czas, pieniądze i energia nie szły na utrzymanie nadmiaru. Trzy typy bliźniaków (mały, średni i duży) mają jasne elewacje, dwuspadowe dachy, drewniane akcenty i własne ogrody. Na tym osiedlu powstały też koncepcje Domu w Nowym Sączu i Domu parterowego.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "bb29e9d7",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-saczne-wzgorze › nagłówek galerii",
+   "pl": "Bliźniak duży",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3b6a4216",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-saczne-wzgorze › nagłówek galerii",
+   "pl": "Bliźniak mały",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3b9619fc",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-saczne-wzgorze › nagłówek galerii",
+   "pl": "Bliźniak średni",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0eb8fe69",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-saczne-wzgorze › nagłówek galerii",
+   "pl": "Strefa wspólna · ognisko, plac zabaw, siłownia plenerowa",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "95dace8f",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-saczne-wzgorze › link",
+   "pl": "Rozmowa o osiedlu – videocast RTCK z Grzegorzem Kłopockim (YouTube)",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5217fd9a",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-osiedle-saczne-wzgorze › link",
+   "pl": "Film z wizualizacją osiedla (Vimeo)",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1fe88025",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-apartamenty-szczytna › tytuł",
+   "pl": "Apartamenty w Szczytnej",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "82c8e3f6",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-apartamenty-szczytna › miejsce",
+   "pl": "Szczytna",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "27c957c7",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-ostroda-szeregowce › tytuł",
+   "pl": "Domy szeregowe w Ostródzie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "37b045b8",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-ostroda-szeregowce › miejsce | projekt mieszk-ostroda-zespol › miejsce | projekt mieszk-ostroda-domy › miejsce",
+   "pl": "Ostróda",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a7c10e94",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-ostroda-zespol › tytuł",
+   "pl": "Zespół domów w Ostródzie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c97dece4",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt mieszk-ostroda-domy › tytuł",
+   "pl": "Domy w Ostródzie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "93cd2aa2",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt hotel-brzeg › tytuł",
+   "pl": "Hotel w Brzegu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9c4ba7d0",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt hotel-brzeg › rodzaj obiektu | projekt hotel-scandic › rodzaj obiektu | projekt kom-akademia-konska › rodzaj obiektu | projekt hotel-holiday-inn-express › rodzaj obiektu | projekt hotel-radisson-warszawa › rodzaj obiektu",
+   "pl": "Hotel",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1f440436",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt hotel-brzeg › miejsce",
+   "pl": "Brzeg",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "227a24ea",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt hotel-brzeg › nagłówek galerii",
+   "pl": "Realizacja · zdjęcia 2015",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "406d84f2",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt hotel-brzeg › nagłówek galerii",
+   "pl": "Projekt · wizualizacja recepcji",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "39a2587c",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt hotel-scandic › tytuł",
+   "pl": "Hotel Scandic",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9e503472",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt hotel-scandic › zakres | projekt hotel-holiday-inn-express › zakres | projekt hotel-radisson-warszawa › zakres",
+   "pl": "projekt wnętrz",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "db22efca",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt hotel-scandic › opis",
+   "pl": "Projekt wnętrz hotelu sieci Scandic. Autorzy odpowiadali za projekt wnętrz; marka i standardy należą do operatora sieci.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a12cf70f",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-akademia-konska › tytuł",
+   "pl": "Akademia Końska",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a96f7945",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-akademia-konska › miejsce | projekt design-branding-akademia › miejsce",
+   "pl": "Kuraszków",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "fa1dafc1",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt hotel-holiday-inn-express › tytuł",
+   "pl": "Hotel Holiday Inn Express",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "aa0a2fa5",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt hotel-holiday-inn-express › miejsce | projekt wnetrze-angel-river › miejsce | projekt wnetrze-mieszkanie-rondo › miejsce | projekt wnetrze-dom-magnoliowa › miejsce | projekt wnetrze-mieszkanie-wroclaw-2008 › miejsce | projekt wnetrze-studio-wroclaw-2007 › miejsce | projekt wnetrze-hol-nowa-manufaktura › miejsce | projekt kom-biurowiec-wroclaw › miejsce | projekt design-branding-neodomi › miejsce | projekt design-branding-woodgood › miejsce | projekt design-gazeta-cermagia › miejsce",
+   "pl": "Wrocław",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5e618f23",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt hotel-holiday-inn-express › opis",
+   "pl": "Projekt wnętrz hotelu sieci Holiday Inn Express we Wrocławiu. Autorzy odpowiadali za projekt wnętrz; marka i standardy należą do operatora sieci.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3aa0f1ee",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt hotel-radisson-warszawa › tytuł",
+   "pl": "Hotel Radisson",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "cba9c23b",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt hotel-radisson-warszawa › miejsce | projekt wnetrze-mieszkanie-warszawa-2017 › miejsce | projekt wnetrze-dom-warszawa › miejsce | projekt kom-fort-warszawa › miejsce",
+   "pl": "Warszawa",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "94b9ae22",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt hotel-radisson-warszawa › opis",
+   "pl": "Projekt wnętrz hotelu sieci Radisson w Warszawie. Autorzy odpowiadali za projekt wnętrz; marka i standardy należą do operatora sieci.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "90fd732b",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-poznan-jezyce › tytuł",
+   "pl": "Mieszkanie na Jeżycach",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5c115cf7",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-poznan-jezyce › rodzaj obiektu | projekt wnetrze-angel-river › rodzaj obiektu | projekt wnetrze-mieszkanie-rondo › rodzaj obiektu | projekt wnetrze-mieszkanie-poznan-2022 › rodzaj obiektu | projekt wnetrze-loft-radomsko-2022 › rodzaj obiektu | projekt wnetrze-mieszkanie-warszawa-2017 › rodzaj obiektu | projekt wnetrze-dom-magnoliowa › rodzaj obiektu | projekt wnetrze-dom-warszawa › rodzaj obiektu | projekt wnetrze-wroclaw-borek › rodzaj obiektu | projekt wnetrze-wroclaw-nadodrze › rodzaj obiektu | projekt wnetrze-mieszkanie-wroclaw-2008 › rodzaj obiektu | projekt wnetrze-studio-wroclaw-2007 › rodzaj obiektu",
+   "pl": "Wnętrze",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "7dbf7b47",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-poznan-jezyce › miejsce",
+   "pl": "Poznań, Jeżyce",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d0824ae4",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-poznan-jezyce › zdjęcia (autor)",
+   "pl": "autorzy projektu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ccaf1595",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-poznan-jezyce › opis",
+   "pl": "Mieszkanie 37 m² na parterze oficyny kamienicy w Poznaniu, podzielone na dwa niezależne lokale bez przestawiania istniejących ścian. Koncepcja otrzymała nominację do nagrody głównej w konkursie Remont Roku 2018 miesięcznika „Murator”, a rok później została zrealizowana. Zachowano surową cegłę kamienicy, częściowo bieloną, ościeża okien wykończono stalową blachą, a nad korytarzem zawieszono antresolę. Drewno ociepla wnętrze, a światło smużące wydobywa fakturę ścian.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8177184b",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-poznan-jezyce › nagłówek galerii",
+   "pl": "Realizacja 2019 · lokal B",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "82394025",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-poznan-jezyce › nagłówek galerii",
+   "pl": "Realizacja 2019 · lokal A",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2d8426d7",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-poznan-jezyce › nagłówek galerii",
+   "pl": "Realizacja 2019 · część wspólna i detale",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1300edf9",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-poznan-jezyce › nagłówek galerii",
+   "pl": "Koncepcja konkursowa · 2018 · nominacja do nagrody głównej w konkursie Remont Roku 2018",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4673235b",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-angel-river › tytuł",
+   "pl": "Apartament Angel River",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "447a8c37",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-angel-river › zdjęcia (autor)",
+   "pl": "materiały inwestora, publikowane za zgodą",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "882dbcee",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-angel-river › opis",
+   "pl": "Apartament wysoko nad Wrocławiem, w budynku Angel River, z widokiem na panoramę miasta. Przez całe mieszkanie prowadzi jasny dąb ułożony w jodełkę francuską, ściany dzielą klasyczne ramy sztukaterii, a płyty o wyrazistym, marmurowym użyleniu budują wyspę kuchenną i łazienki. W strefie dziennej centralne miejsce zajmuje przeszklona winiarnia w czarnych stalowych ramach. Sypialnie otulają tapicerowane wezgłowia na całą ścianę, a mosiężne detale spinają wnętrze w spokojną, elegancką całość.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "42c1bb36",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-angel-river › nagłówek galerii",
+   "pl": "Strefa dzienna · salon, kuchnia, winiarnia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1bb48448",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-angel-river › nagłówek galerii",
+   "pl": "Strefa nocna · sypialnie i łazienki",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "dc56d1c5",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-angel-river › nagłówek galerii",
+   "pl": "Z realizacji · salon, kuchnia, jadalnia, winiarnia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "365fba2c",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-angel-river › nagłówek galerii",
+   "pl": "Z realizacji · sypialnie, łazienka, pralnia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3ae3f937",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-angel-river › nagłówek galerii",
+   "pl": "Z realizacji · pokoje dziecięce",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a9674cac",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-angel-river › nagłówek galerii",
+   "pl": "Z realizacji · taras",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "499cd051",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-mieszkanie-rondo › tytuł",
+   "pl": "Mieszkanie Rondo",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9fa6c457",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-mieszkanie-rondo › opis",
+   "pl": "Mieszkanie w kamienicy, w którym klasyczna oprawa – ramowe sztukaterie na ścianach i dębowa jodełka na podłodze – spotyka się z wyrazistym kolorem: grafitowo-granatowymi ścianami holu i gabinetu, granatowymi regałami i morelowymi drzwiami. Sercem mieszkania jest kuchnia ze spiekiem o mocnym żyłkowaniu i długim stołem otoczonym giętymi krzesłami Thonet.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6fad556b",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-mieszkanie-poznan-2022 › tytuł",
+   "pl": "Mieszkanie w Poznaniu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0c267d1e",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-mieszkanie-poznan-2022 › miejsce",
+   "pl": "Poznań, Centrum",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "309f49aa",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-mieszkanie-poznan-2022 › opis",
+   "pl": "Projekt wnętrz mieszkania w Poznaniu. Strefę dzienną z kuchnią i jadalnią porządkuje czarny kamień ze złotymi żyłami zestawiony z jasnym marmurem, tynkiem w odcieniu betonu i dębową jodełką. Metal w satynowym niklu, pluszowe tkaniny i oszczędne dekoracje nadają wnętrzu powściągliwy, elegancki charakter. W mieszkaniu są też gabinet, dwa pokoje dziecięce ze ścianką wspinaczkową i antresolą, łazienki w marmurze oraz sypialnia z tapicerowaną ścianą.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "10c80d1d",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-loft-radomsko-2022 › tytuł",
+   "pl": "Mieszkanie loftowe w Radomsku",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8fea4ff0",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-loft-radomsko-2022 › miejsce",
+   "pl": "Radomsko",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2f785e4e",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-loft-radomsko-2022 › opis",
+   "pl": "Narożne mieszkanie w loftach dawnej fabryki mebli. Surowy beton stropów i podciągów oraz stara cegła zostały odsłonięte, a ciepło wnoszą dębowa jodełka, jasne drewno mebli i miękkie tkaniny. Otwarta strefa dzienna z kuchnią i jadalnią, gabinet, dwie sypialnie oraz łazienki w betonie z drewnianą jodełką na ścianach; czarny metal porządkuje całość.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "75b0a48d",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-mieszkanie-warszawa-2017 › tytuł",
+   "pl": "Mieszkanie w Warszawie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b4e3d6c0",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-mieszkanie-warszawa-2017 › opis",
+   "pl": "Rodzinne mieszkanie z otwartą strefą dzienną. Biała cegła i ciemny kamień porządkują salon z kuchnią i jadalnią, dąb na podłodze i w zabudowach ociepla wnętrze, a butelkowa zieleń ścian prowadzi przez hol i sypialnię. Linie światła w suficie, czarny metal konsol i lamp oraz łazienki w marmurze i grafitowym kamieniu.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a3d756ef",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-dom-magnoliowa › tytuł",
+   "pl": "Dom Magnoliowa",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "cc30abb9",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-dom-magnoliowa › opis",
+   "pl": "Wnętrze domu z otwartą strefą dzienną, w której salon, jadalnia i kuchnia tworzą jedną przestrzeń na jasnej dębowej jodełce. Kuchnię buduje grafitowa ściana z czarnym okapem i blat z ciemnego drewna, a strefy porządkują przeszklona szafa, ciemna komoda, ażurowe lampy i kominek przy schodach.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "95dd07f2",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-dom-warszawa › tytuł",
+   "pl": "Wnętrza domu w Warszawie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d0e19c8e",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-dom-warszawa › opis",
+   "pl": "Wnętrza domu w zabudowie bliźniaczej w Warszawie. Kuchnię z wyspą i barem porządkują jasne fronty, ciemny blat i drewniane półki, a jodełka z jasnego dębu łączy ją ze strefą wejścia i schodami. Cztery łazienki mają ciepłe, naturalne wykończenie: piaskowy kamień, drewniane fronty i lamele, w jednej z nich zielone płytki ceramiczne.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "453988fe",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-dom-warszawa › nagłówek galerii | projekt wnetrze-mieszkanie-wroclaw-2008 › nagłówek galerii",
+   "pl": "Kuchnia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b1d37231",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-dom-warszawa › nagłówek galerii",
+   "pl": "Łazienka 1",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "38e3ef6b",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-dom-warszawa › nagłówek galerii",
+   "pl": "Łazienka 2",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9002c1ad",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-dom-warszawa › nagłówek galerii",
+   "pl": "Łazienka 3",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "68ebf269",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-dom-warszawa › nagłówek galerii",
+   "pl": "Łazienka 4",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6bfa9a51",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-wroclaw-borek › tytuł",
+   "pl": "Wnętrze na Borku",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c1ebcc4f",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-wroclaw-borek › miejsce",
+   "pl": "Wrocław, Borek",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9f42bd42",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-wroclaw-nadodrze › tytuł",
+   "pl": "Mieszkanie na Nadodrzu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "56af6fce",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-wroclaw-nadodrze › miejsce",
+   "pl": "Wrocław, Nadodrze",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1bd7c2b7",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-wroclaw-nadodrze › opis",
+   "pl": "Mieszkanie we Wrocławiu z otwartą strefą dzienną: salon, jadalnia i kuchnia tworzą jedną przestrzeń, którą porządkują dwa mocne elementy – słup obłożony drewnianymi kostkami z przekrojów pni i ściana z szarej mozaiki. Biała kuchnia z betonowym fartuchem i czarną ścianą-tablicą, dębowa podłoga, skórzana sofa w kolorze karmelu i lampy na wysięgnikach. Strefę snu oddziela niska ścianka z telewizorem, łazienka utrzymana jest w szarych płytach o fakturze betonu.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a5719abd",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-mieszkanie-wroclaw-2008 › tytuł",
+   "pl": "Mieszkanie we Wrocławiu (VASCO 2008)",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "253b19a2",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-mieszkanie-wroclaw-2008 › opis",
+   "pl": "Mieszkanie o powierzchni użytkowej 90 m² we Wrocławiu, nagrodzone III nagrodą w konkursie VASCO „Integracja 2008” (producent grzejników). Wnętrze opiera się na ciemnych, grafitowych ścianach i posadzce oraz jasnych, miękkich bryłach siedzisk. Kuchnię od salonu oddziela ruchoma ściana ze szkła i blachy ryflowanej, a pionowe grzejniki stały się elementem kompozycji. Projekt powstał w 2008 roku, realizacja – w 2009.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "24215794",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-mieszkanie-wroclaw-2008 › nagłówek galerii",
+   "pl": "Salon",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "320bb1d1",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-mieszkanie-wroclaw-2008 › nagłówek galerii",
+   "pl": "Łazienka, sypialnia i detale",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5a6e313c",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-studio-wroclaw-2007 › tytuł",
+   "pl": "Studio mieszkalne we Wrocławiu",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d0ebc09a",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-studio-wroclaw-2007 › opis",
+   "pl": "Mieszkanie-studio o powierzchni użytkowej 45 m² we Wrocławiu, zaprojektowane w 2006 roku i zrealizowane rok później. Jedna przestrzeń łączy strefę dzienną, sypialnię i łazienkę, a o jej charakterze decydują czerwona kamienna ściana, szkło matowe, stal i ciemne okładziny. Strefy rozdzielają przesuwne i szklane przegrody oraz żaluzje, które regulują światło.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "bf04e788",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-piano-caffe-ostrow › tytuł",
+   "pl": "Kawiarnia Piano Caffe w Ostrowie Wlkp.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "7b9e44c8",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-piano-caffe-ostrow › opis",
+   "pl": "Wnętrze klubowej kawiarni z pubem o powierzchni użytkowej 250 m² w Ostrowie Wielkopolskim. Charakter sali nadaje rzeźbiarska ściana z wygiętych, nachodzących na siebie paneli, oświetlona od dołu ciepłym światłem i barwnymi projekcjami. Ciemna posadzka i drewniane ławy podkreślają nastrój wnętrza, a rośliny i czerwone akcenty światła ocieplają strefę stolików.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "77928cc8",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt wnetrze-hol-nowa-manufaktura › tytuł",
+   "pl": "Hol budynku Nowa Manufaktura",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9576ddcb",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-fotel-woodstuff › tytuł",
+   "pl": "Fotel ogrodowy WOODSTUFF",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "59b03536",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-fotel-woodstuff › rodzaj obiektu | projekt design-dystrybutor-4tu › rodzaj obiektu | projekt design-lampa-unic › rodzaj obiektu | projekt design-kabina-tport › rodzaj obiektu | projekt design-slupek-infomat › rodzaj obiektu | projekt design-branding-akademia › rodzaj obiektu | projekt design-logo-simba › rodzaj obiektu | projekt design-branding-hospicjum › rodzaj obiektu | projekt design-branding-neodomi › rodzaj obiektu | projekt design-branding-language-tourism › rodzaj obiektu | projekt design-branding-new-choice-nutrition › rodzaj obiektu | projekt design-branding-woodgood › rodzaj obiektu | prerender › noscript",
+   "pl": "Design",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "86ea9f3a",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-fotel-woodstuff › klient | prerender › noscript",
+   "pl": "WoodGood",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d100901a",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-fotel-woodstuff › opis",
+   "pl": "Fotel z serii mebli ogrodowych WOODSTUFF. Projekt: Grzegorz Kłopocki, 2003. Nowa wersja dla marki WoodGood, 2026. Prosta, pochylona bryła w całości z termowanego jesionu – tylko boki są opalane metodą shou sugi ban, matowe i czarne. W bok wpuszczona wkładka ze szczotkowanego aluminium grubości 4 mm z frezowanym logo – jej czoło widać na froncie po obu stronach fotela.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "72f1f743",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-dystrybutor-4tu › tytuł",
+   "pl": "Dystrybutor paliw 4-TU",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b6680ee5",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-dystrybutor-4tu › klient | projekt design-slupek-infomat › klient",
+   "pl": "ZAP Petro",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d7683d6a",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-lampa-unic › tytuł",
+   "pl": "Lampa UNIC",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "149e1daf",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-kabina-tport › tytuł",
+   "pl": "Kabina prysznicowa T-port",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c5cc9a74",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-kabina-tport › opis",
+   "pl": "Kabina prysznicowa w formie walcowej kolumny z giętego szkła, zamkniętej górnym i dolnym pierścieniem ze szczotkowanej stali. Poziome żebra na szkle są jednocześnie dyszami: wypuszczają wodę i parę, a w suficie kabiny świeci światło. W środku pionowa kolumna natryskowa z deszczownicą i składane siedzisko. Projekt z 2003 roku.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4839445f",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-biurowiec-wroclaw › tytuł | projekt kom-biurowiec-wroclaw › rodzaj obiektu",
+   "pl": "Budynek konferencyjno-biurowy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3a093de1",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-biurowiec-wroclaw › autorzy",
+   "pl": "we współpracy z Impresio",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e845ee84",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-biurowiec-wroclaw › opis",
+   "pl": "Koncepcja budynku konferencyjno-biurowego na narożniku dwóch ulic we Wrocławiu. Trzy kondygnacje z ciemnych płyt w nieregularnym rytmie pionowych pasm i okien, przesunięte względem siebie płytkimi uskokami, a nad nimi lekka szklana nadstawka z pomarańczowymi lamelami. Przeszklony parter na smukłych słupach otwiera się na pasy zieleni wzdłuż ulicy.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2ad0f9d2",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-olawa › tytuł",
+   "pl": "Budynek biurowy w Oławie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "95370ad4",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-olawa › rodzaj obiektu",
+   "pl": "Budynek biurowy",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "72afe685",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-olawa › miejsce",
+   "pl": "Oława",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2e9bcb7f",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-olawa › opis",
+   "pl": "Wielokondygnacyjny budynek biurowy w Oławie. Biała ramowa siatka elewacji z głęboko osadzonymi oknami i grafitowymi panelami, ułożonymi w swobodnym, nieregularnym rytmie. Pionowy pas klatki schodowej obłożony szarą blachą, wieczorem podświetlany od dołu ciepłym światłem.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1aec7208",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt oskp-brzezinka-sredzka › tytuł",
+   "pl": "Stacja kontroli pojazdów w Brzezince Średzkiej",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "cadcbf28",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt oskp-brzezinka-sredzka › rodzaj obiektu",
+   "pl": "Stacja kontroli pojazdów",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b7262ecd",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt oskp-brzezinka-sredzka › miejsce",
+   "pl": "Brzezinka Średzka",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8479912e",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt oskp-brzezinka-sredzka › opis",
+   "pl": "Okręgowa stacja kontroli pojazdów przy drodze w Brzezince Średzkiej. Hala diagnostyczna w grafitowej blasze ryflowanej ma pod daszkami wycięty czerwony pas z bramami – na czerwieni stoją duże szablonowe litery OSKP i numer stacji. Obok, połączony niskim łącznikiem, piętrowy budynek biurowy obłożony ciemną deską w pionie, z szerokimi przeszkleniami.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c1626751",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-hala-blonie › tytuł",
+   "pl": "Hala serwisowa w Błoniach",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "29fda989",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-hala-blonie › rodzaj obiektu",
+   "pl": "Hala serwisowa z częścią biurową",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f92b4533",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-hala-blonie › miejsce",
+   "pl": "Błonia, gmina Miękinia",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9e18edd5",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-hala-blonie › opis",
+   "pl": "Hala serwisowo-magazynowa maszyn rolniczych z częścią biurową, na skraju pól w gminie Miękinia. Prosta bryła w grafitowej blasze z pionowym podziałem, szeroki okap nad bramami serwisu i duża supergrafika z szewronów w barwach inwestora, widoczna z daleka od strony drogi. Część biurowa otwiera się na wjazd przeszkleniami, a parking przykrywają wiaty z panelami fotowoltaicznymi. Budynek został wybudowany.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e57965f7",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-fort-warszawa › tytuł",
+   "pl": "Fort",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4db0337d",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-fort-warszawa › rodzaj obiektu",
+   "pl": "Obiekt komercyjny",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5986ae40",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-fort-warszawa › nagłówek rzutu",
+   "pl": "Rzut parteru – układ funkcjonalny (aranżacja eventowa)",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2beab409",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-fort-warszawa › autorzy",
+   "pl": "we współpracy z Grzegorzem Pabjanem (71 Interior Design)",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1fe1f812",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-fort-warszawa › opis",
+   "pl": "Fort Traugutta, XIX-wieczne dzieło Twierdzy Warszawskiej, w studium autorów staje się aktywnym muzeum, czyli miejscem wystaw, konferencji, spotkań i gastronomii. Funkcję komercyjną traktują jako narzędzie ochrony zabytku. Chronione elementy stają się ekspozycją: mur Carnota, kanały minerskie, historyczne posadzki i ceglane sklepienia cel. Dziedziniec wieży artyleryjskiej przykrywa lekki szklany dach, tworząc przeszkloną salę wydarzeń, a w kazamatach stają czarne, odwracalne moduły z ekspozycją i zapleczem. Cele pozostają uniwersalne i można je łączyć, otwierać i dowolnie aranżować. Nowe wejście kładką nad fosą i odtworzone nasypy z tarasami widokowymi otwierają fort na otaczający park.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6aa4cbea",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt kom-fort-warszawa › nagłówek galerii",
+   "pl": "Makieta",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "57102294",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-slupek-infomat › tytuł",
+   "pl": "Słupek informacyjny Infomat",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c9c586d4",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-branding-akademia › tytuł",
+   "pl": "Branding Akademii Kuraszków",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "69aed478",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-logo-simba › tytuł",
+   "pl": "Logo Simba",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4388f39e",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-branding-hospicjum › tytuł",
+   "pl": "Branding Hospicjum św. Świerada",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "af50ef80",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-branding-hospicjum › miejsce",
+   "pl": "Świdnica",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a7105dec",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-branding-neodomi › tytuł",
+   "pl": "Branding NEODOMI",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f2803a59",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-branding-language-tourism › tytuł",
+   "pl": "Branding Language Tourism",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ff375a5f",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-branding-new-choice-nutrition › tytuł",
+   "pl": "Branding New Choice Nutrition",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "8809c5c4",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-branding-new-choice-nutrition › miejsce",
+   "pl": "Manlius, USA",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9d94a06c",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-branding-woodgood › tytuł",
+   "pl": "Branding WoodGood",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a356c060",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-branding-woodgood › autorzy | widok zespol › imię i tytuł",
+   "pl": "Hanna Kłopocka",
+   "en": "=",
+   "uwaga": "bez zmian (nazwisko / adres / nazwa własna)"
+  },
+  {
+   "id": "2c7db4c1",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-branding-siente › tytuł",
+   "pl": "Branding Siente",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9701e1bc",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-lawka-woodstuff › tytuł",
+   "pl": "Ławka WOODSTUFF",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e7044d8f",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-lawka-woodstuff › opis",
+   "pl": "Ławka z serii mebli drewnianych WOODSTUFF na taras i do ogrodu, projekt z 2003 roku. Dwie pochylone, skośnie ścięte podpory niosą masywne drewniane siedzisko; z każdej strony bryła wygląda inaczej. Projekt powstał jako koncepcja, pokazana na wizualizacjach. Z tej samej serii pochodzi fotel WOODSTUFF.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e8fc4976",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-hoker-czair › tytuł",
+   "pl": "Hoker CZAIR",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d178d889",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-hoker-czair › opis",
+   "pl": "Hoker do pubu z 2002 roku. Siedzisko w formie drewnianego bloku unosi się na smukłej, falującej ramie z gęsto ułożonych cienkich poprzeczek, które tworzą lekką, ażurową bryłę. Projekt pozostał na etapie koncepcji, pokazanej na wizualizacjach.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2543ae83",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-gazeta-cermagia › tytuł",
+   "pl": "Gazetka CERMAGIA dla firmy Cermag",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "08d918cc",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-gazeta-cermagia › klient",
+   "pl": "Cermag Wrocław",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "1687d3a0",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-gazeta-cermagia › opis",
+   "pl": "Kwartalnik reklamowy „cermagIA – idee, aktualności” dla klientów wrocławskiej firmy Cermag, sprzedawcy płytek, armatury i wyposażenia łazienek; pokazany numer 11/2004. Układ graficzny obejmuje okładkę z logotypem pisma, rozkładówki z kolekcjami płytek, mozaik i umywalek oraz ulotki z listą salonów sprzedaży. Kolorystyka opiera się na grafitowej czerni, pomarańczu i bieli. Prezentowane są projekty stron, nie zdjęcia druku.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "aebc30d8",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-branding-marketing-lab › tytuł",
+   "pl": "Branding Marketing Lab",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "67ccf0b1",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-branding-marketing-lab › klient",
+   "pl": "Marketing Lab",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a25e76d8",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-branding-marketing-lab › opis",
+   "pl": "Znak i materiały reklamowe laboratorium badań marketingowych Marketing Lab. W logotypie płomień świecy wieńczy literę „i” w słowie „marketing”; znak ma postać zwartego napisu „marketinglab”. Plansze pokazują okładkę materiału informacyjnego z mostem podwieszonym na tle nieba, papier firmowy i wizytówki.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "91c142d0",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-publikacja-bizneshotel-2015 › tytuł",
+   "pl": "Publikacja bizneshotel – HOTELSRECOVERY concept",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "33c1efd4",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-publikacja-bizneshotel-2015 › autorzy",
+   "pl": "architekt Alicja Homik",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "911baa41",
+   "grupa": "15 Projekty (treść z danych)",
+   "gdzie": "projekt design-publikacja-bizneshotel-2015 › opis",
+   "pl": "Nasz artykuł ukazał się w dziale Trends & Design pisma „bizneshotel – pismo menedżerów hoteli”, nr 3(9)/2015 (maj–czerwiec), na stronach 10–12. Opisujemy w nim koncept HOTELSRECOVERY, grę słów z czterech części: HOTELS, R (ARE), ECO i VERY. Hotel jest w niej miejscem relacji i życia, a nie tylko designu, a detal ma wejść w relację z użytkownikiem. Projektując, uwzględniamy proksemikę: dystans publiczny, społeczny, osobisty i intymny. Koncept rozwijamy do dziś w kolejnych opracowaniach HOTELSRECOVERY i SPACESRECOVERY.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "bdb79e25",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › title",
+   "pl": "Polityka prywatności – Metafora Architekci",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6da36eb6",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › p",
+   "pl": "Obowiązuje od 6 grudnia 2026 r.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4421c65e",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › h2",
+   "pl": "1. Administrator",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5c62e28b",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › p",
+   "pl": "Administratorem danych osobowych jest METAFORA ARCHITEKCI spółka z ograniczoną odpowiedzialnością z siedzibą we Wrocławiu, ul. Legnicka 55/10, 54-203 Wrocław, wpisana do rejestru przedsiębiorców Krajowego Rejestru Sądowego prowadzonego przez Sąd Rejonowy dla Wrocławia-Fabrycznej we Wrocławiu, VI Wydział Gospodarczy KRS, pod numerem 0001273221, NIP 894 329 66 91, REGON 545958965, kapitał zakładowy 5 000,00 zł („Administrator”, „my”).",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4f69b749",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › p",
+   "pl": "W sprawach danych osobowych można się z nami kontaktować e-mailem: <a href=\"mailto:biuro@metaforaarchitekci.pl\">biuro@metaforaarchitekci.pl</a>, telefonicznie: <a href=\"tel:+48606355220\">+48 606 355 220</a> lub listownie na adres siedziby.",
+   "en": "",
+   "uwaga": "Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach."
+  },
+  {
+   "id": "2141f105",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › h2",
+   "pl": "2. Jakie dane, w jakim celu i na jakiej podstawie",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ddbda775",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › li",
+   "pl": "<b>Formularz kontaktowy, e-mail i telefon</b> – imię (i nazwisko), adres e-mail, telefon (opcjonalnie), treść wiadomości i informacje, które podasz (np. lokalizacja działki). Przetwarzamy je, aby odpowiedzieć na zapytanie i ewentualnie przygotować ofertę – na podstawie art. 6 ust. 1 lit. b RODO (działania przed zawarciem umowy, podejmowane na Twoje żądanie), a w pozostałym zakresie art. 6 ust. 1 lit. f RODO (nasz prawnie uzasadniony interes: prowadzenie korespondencji).",
+   "en": "",
+   "uwaga": "Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach."
+  },
+  {
+   "id": "ffd70757",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › li",
+   "pl": "<b>Ustalenie, dochodzenie lub obrona roszczeń</b> – art. 6 ust. 1 lit. f RODO.",
+   "en": "",
+   "uwaga": "Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach."
+  },
+  {
+   "id": "0de9deb0",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › li",
+   "pl": "<b>Logi serwera</b> – adres IP, data i godzina, adres odwiedzanej podstrony, typ przeglądarki. Służą bezpieczeństwu i prawidłowemu działaniu strony (art. 6 ust. 1 lit. f RODO) i są przechowywane do 90 dni, a następnie usuwane.",
+   "en": "",
+   "uwaga": "Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach."
+  },
+  {
+   "id": "4d9df309",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › li",
+   "pl": "<b>Ochrona formularza przed spamem</b> – przy wysłaniu formularza serwer zapisuje skrót (hash) adresu IP i godzinę wysłania, aby ograniczyć liczbę wiadomości z jednego adresu. Wpisy starsze niż godzina są pomijane i nadpisywane (art. 6 ust. 1 lit. f RODO).",
+   "en": "",
+   "uwaga": "Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach."
+  },
+  {
+   "id": "ffd1bf0a",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › p",
+   "pl": "Podanie danych jest dobrowolne, ale bez adresu e-mail nie możemy odpowiedzieć na wiadomość z formularza.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5e57d617",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › h2",
+   "pl": "3. Odbiorcy danych",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2c1c01db",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › p",
+   "pl": "Dane mogą otrzymać podmioty, które przetwarzają je na nasze zlecenie:",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "67a0878b",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › li",
+   "pl": "dostawca hostingu strony i poczty e-mail w domenie metaforaarchitekci.pl – SEOHOST sp. z o.o. (Poznań);",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "4b2cd218",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › li",
+   "pl": "dostawcy usług IT, z których korzystamy przy prowadzeniu korespondencji i dokumentacji: przechowywanie plików w chmurze, poczta, kalendarz i narzędzia biurowe, w tym narzędzia oparte na sztucznej inteligencji – wyłącznie w zakresie potrzebnym do obsługi Twojej sprawy i na podstawie umów powierzenia lub warunków przetwarzania danych tych dostawców;",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9874187b",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › li",
+   "pl": "biuro rachunkowe i kancelaria prawna – gdy dojdzie do zawarcia umowy;",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "58e6af42",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › p",
+   "pl": "a także podmioty uprawnione do tego na podstawie przepisów prawa.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b55e248c",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › p",
+   "pl": "Część dostawców może przetwarzać dane poza Europejskim Obszarem Gospodarczym. Odbywa się to wyłącznie na podstawie decyzji Komisji Europejskiej stwierdzającej odpowiedni stopień ochrony (np. EU-US Data Privacy Framework) albo standardowych klauzul umownych zatwierdzonych przez Komisję.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "5d0c1a14",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › h2",
+   "pl": "4. Jak długo przechowujemy dane",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f2cb802f",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › li",
+   "pl": "Zapytania, które nie zakończyły się umową – 12 miesięcy od ostatniego kontaktu.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "a85c990b",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › li",
+   "pl": "Jeśli zawrzemy umowę – przez czas jej wykonywania, a następnie do upływu terminów przedawnienia roszczeń i obowiązków podatkowo-rachunkowych.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b481cf85",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › li",
+   "pl": "Logi serwera – do 90 dni; dłużej tylko wtedy, gdy są potrzebne do wyjaśnienia incydentu bezpieczeństwa.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "9dfdebc3",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › h2",
+   "pl": "5. Twoje prawa",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "605235c7",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › p",
+   "pl": "Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia, a gdy przetwarzamy je na podstawie prawnie uzasadnionego interesu – prawo sprzeciwu. Przysługuje Ci także skarga do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa, <a href=\"https://uodo.gov.pl\" rel=\"noopener\">uodo.gov.pl</a>).",
+   "en": "",
+   "uwaga": "Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach."
+  },
+  {
+   "id": "5b682716",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › h2",
+   "pl": "6. Pliki cookies i zasoby zewnętrzne",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "c48a7aee",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › p",
+   "pl": "Strona nie używa plików cookies ani narzędzi analitycznych. W pamięci przeglądarki (localStorage) zapisuje jedynie, które zdjęcie główne pokazała ostatnio, żeby przy kolejnej wizycie pokazać inne – to nie są dane osobowe i nie trafiają do nas. Czcionki, skrypty i mapy strony (rysowane z danych OpenStreetMap) są wczytywane z naszego serwera. Odnośniki „Google Maps” przy adresach biur prowadzą do serwisu Google – po ich kliknięciu obowiązują zasady prywatności Google.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "e3af79bc",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › h2",
+   "pl": "7. Zautomatyzowane decyzje",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "2d7cbfb8",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › p",
+   "pl": "Nie podejmujemy decyzji w sposób zautomatyzowany i nie profilujemy.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "f66f1bb2",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › h2",
+   "pl": "8. Zmiany",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "6ddb52ba",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › p",
+   "pl": "O zmianach tej polityki informujemy na tej stronie.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3ab306a1",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › footer",
+   "pl": "© 2026 METAFORA ARCHITEKCI sp. z o.o. · ul. Legnicka 55/10, 54-203 Wrocław · Sąd Rejonowy dla Wrocławia-Fabrycznej we Wrocławiu, VI Wydział Gospodarczy KRS · KRS 0001273221 · NIP 894 329 66 91 · REGON 545958965 · kapitał zakładowy 5 000,00 zł",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "0e1c8388",
+   "grupa": "16 Polityka prywatności",
+   "gdzie": "polityka prywatności › link",
+   "pl": "Wróć na stronę",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "b707b644",
+   "grupa": "17 Strona 404, noscript, sitemap, llms.txt",
+   "gdzie": "prerender › 404",
+   "pl": "Nie znaleziono strony",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "d61c247e",
+   "grupa": "17 Strona 404, noscript, sitemap, llms.txt",
+   "gdzie": "prerender › 404",
+   "pl": "Tego adresu nie ma na stronie albo został zmieniony. Wróć na stronę główną lub przejdź do jednej z podstron:",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "ed1e3abd",
+   "grupa": "17 Strona 404, noscript, sitemap, llms.txt",
+   "gdzie": "prerender › 404",
+   "pl": "Nie znaleziono strony. Wróć na stronę główną Metafora Architekci lub przejdź do prac, pracowni albo kontaktu.",
+   "en": "",
+   "uwaga": ""
+  },
+  {
+   "id": "3e5d1771",
+   "grupa": "17 Strona 404, noscript, sitemap, llms.txt",
+   "gdzie": "prerender › noscript",
+   "pl": "Projektujemy domy jednorodzinne, wnętrza, zabudowę mieszkaniową, budynki usługowe i produkty; specjalizujemy się w budynkach z drewna CLT. Strona wymaga włączonego JavaScriptu – poniżej bezpośrednie adresy podstron.",
+   "en": "",
+   "uwaga": ""
+  }
+ ],
+ "nieaktualne": []
+}

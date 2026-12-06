@@ -1,0 +1,570 @@
+id	grupa	gdzie	PL (oryginał)	EN	uwaga
+1d626c48	01 Menu, filtry, dziedziny, typy	menu i filtry | prerender › noscript	Architektura		
+1fcf9202	01 Menu, filtry, dziedziny, typy	menu i filtry	Grafika		
+8fddec25	01 Menu, filtry, dziedziny, typy	menu i filtry	Sztuka		
+2d69662d	01 Menu, filtry, dziedziny, typy	menu i filtry	Domy		
+968128f5	01 Menu, filtry, dziedziny, typy	menu i filtry	Mieszkaniowe		
+b3ce8072	01 Menu, filtry, dziedziny, typy	menu i filtry	Przemysł i usługi		
+0d21b437	01 Menu, filtry, dziedziny, typy	menu i filtry	Mieszkalne		
+54fb7c05	01 Menu, filtry, dziedziny, typy	menu i filtry	Hotelowe		
+1f680c1d	01 Menu, filtry, dziedziny, typy	menu i filtry	Biura i komercja		
+7907ceb6	01 Menu, filtry, dziedziny, typy	menu i filtry	Meble		
+672dd7fe	01 Menu, filtry, dziedziny, typy	menu i filtry	Oświetlenie		
+97fd551c	01 Menu, filtry, dziedziny, typy	menu i filtry	Produkt		
+d17dc384	01 Menu, filtry, dziedziny, typy	menu i filtry	Branding		
+b18983bc	01 Menu, filtry, dziedziny, typy	menu i filtry	Identyfikacja wizualna		
+88045a5f	01 Menu, filtry, dziedziny, typy	menu i filtry	Plakat		
+059eadfa	01 Menu, filtry, dziedziny, typy	menu i filtry	Druk reklamowy		
+e690accd	01 Menu, filtry, dziedziny, typy	menu i filtry	Malarstwo		
+f0a439d7	01 Menu, filtry, dziedziny, typy	menu i filtry	Fotografia		
+94da23d2	01 Menu, filtry, dziedziny, typy	menu i filtry	Scenografia		
+131c33fc	01 Menu, filtry, dziedziny, typy	menu i filtry	Obiekt usługowy		
+5463cdec	01 Menu, filtry, dziedziny, typy	menu i filtry | widok media	Wnętrze mieszkalne		
+c61d53dd	01 Menu, filtry, dziedziny, typy	menu i filtry	Wnętrze hotelowe		
+32d5434e	01 Menu, filtry, dziedziny, typy	menu i filtry	Biuro		
+68014c02	01 Menu, filtry, dziedziny, typy	menu i filtry	Mebel		
+ff885975	01 Menu, filtry, dziedziny, typy	menu i filtry | stopka | widok prace | widok prace/x/domy | widok prace/x/mieszkaniowe | widok prace/x/przemysl | widok prace/x/mieszkalne | widok prace/x/hotelowe | widok prace/x/biura | widok prace/x/meble | widok prace/x/oswietlenie | widok prace/x/produkt | widok prace/x/branding | widok prace/x/identyfikacja | widok prace/x/plakat | widok prace/x/druk | widok prace/x/malarstwo | widok prace/x/fotografia | widok prace/x/scenografia | prerender › JSON-LD | prerender › 404	Prace		
+91dbf87f	01 Menu, filtry, dziedziny, typy	menu i filtry | stopka | widok indeks | widok indeks/architektura | widok indeks/wnetrza | widok indeks/design | widok indeks/grafika | widok indeks/sztuka | prerender › 404	Indeks		
+5b23bd71	01 Menu, filtry, dziedziny, typy	menu i filtry | stopka	Studio		
+f08e9c9d	01 Menu, filtry, dziedziny, typy	menu i filtry | stopka | meta | widok o-nas | prerender › 404 | prerender › noscript	Pracownia		
+3c9b101e	01 Menu, filtry, dziedziny, typy	menu i filtry | stopka | meta | widok proces | prerender › noscript	Proces		
+1753d6f7	01 Menu, filtry, dziedziny, typy	menu i filtry | stopka | meta | widok zespol | prerender › noscript	Zespół		
+0c77aeec	01 Menu, filtry, dziedziny, typy	menu i filtry | stopka | meta | widok media | prerender › noscript	Media		
+a92b9bcb	01 Menu, filtry, dziedziny, typy	menu i filtry | stopka | meta | widok kontakt | prerender › 404 | prerender › noscript	Kontakt		
+37e3f032	01 Menu, filtry, dziedziny, typy	menu i filtry	Pokaż opcje: {n}		Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program).
+d99a0581	02 Stopka	stopka | szablon strony › aria-label | polityka prywatności › aria-label	Metafora Architekci – strona główna		
+39038941	02 Stopka	stopka › =adres | widok kontakt › =adres	ul. Legnicka 55/10<br>54-203 Wrocław	=	bez zmian (nazwisko / adres / nazwa własna) Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach.
+705155a7	03 Szablon strony (nagłówek, stopka, okno powiększenia)	szablon strony › og:image:alt	Wizualizacja domu pod Ślężą – Metafora Architekci		
+aa063d21	03 Szablon strony (nagłówek, stopka, okno powiększenia)	szablon strony › szablon strony	Przejdź do treści		
+5c25ae78	03 Szablon strony (nagłówek, stopka, okno powiększenia)	szablon strony › aria-label	Menu główne		
+57f5f5ef	03 Szablon strony (nagłówek, stopka, okno powiększenia)	szablon strony › szablon strony | szablon strony › aria-label	Menu		
+7cf2ab82	03 Szablon strony (nagłówek, stopka, okno powiększenia)	szablon strony › szablon strony	Zamknij		
+18685f9f	03 Szablon strony (nagłówek, stopka, okno powiększenia)	szablon strony › szablon strony | prerender › =adres	ul. Legnicka 55/10, 54-203 Wrocław	=	bez zmian (nazwisko / adres / nazwa własna)
+f1e07d3d	03 Szablon strony (nagłówek, stopka, okno powiększenia)	szablon strony › szablon strony	© 2026 Metafora Architekci Sp. z o.o. – strona i teksty. Prawa do projektów i ilustracji należą do ich autorów. · ul. Legnicka 55/10, 54-203 Wrocław · Sąd Rejonowy dla Wrocławia-Fabrycznej we Wrocławiu, VI Wydział Gospodarczy KRS · KRS 0001273221 · NIP 894 329 66 91 · REGON 545958965 · kapitał zakładowy 5 000,00 zł		
+43fdc5f2	03 Szablon strony (nagłówek, stopka, okno powiększenia)	szablon strony › szablon strony	Projekty, rysunki i wizualizacje: ich autorzy – architekci i projektanci zespołu, wymienieni przy każdym projekcie. Grafiki i malarstwo: Hanna Kłopocka.		
+3e411203	03 Szablon strony (nagłówek, stopka, okno powiększenia)	szablon strony › aria-label	Powiększone zdjęcie – kliknij, żeby zamknąć		
+20bda6d2	04 Wspólne (statusy, rodzaje obrazów)	wspólne	Projekt		
+920d3134	04 Wspólne (statusy, rodzaje obrazów)	wspólne	wizualizacja		
+cc9a1b03	04 Wspólne (statusy, rodzaje obrazów)	wspólne	wizualizacja · retusz AI		
+b013004f	04 Wspólne (statusy, rodzaje obrazów)	wspólne	fotografia		
+f70d41be	04 Wspólne (statusy, rodzaje obrazów)	wspólne	fotografia · retusz AI		
+1dabdb37	04 Wspólne (statusy, rodzaje obrazów)	wspólne	zdjęcie realizacji		
+e3512f3b	04 Wspólne (statusy, rodzaje obrazów)	wspólne	ryc.		
+f3adf066	05 Strona główna	widok start	Najnowszy projekt		
+1d8fefe5	05 Strona główna	widok start	Wdzięczni Bogu, kochając życie		
+a3ea6209	05 Strona główna	widok start	Projektujemy architekturę,<br>w której się po prostu <span class="nw">„dobrze żyje”</span>		Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach.
+40cb9a63	05 Strona główna	widok start	Dbając o relacje między ludźmi w przestrzeni, projektujemy domy, wnętrza, hotele, budynki mieszkalne i usługowe, scenografie i produkt. Dotykamy krajobrazu, bryły i detalu, optyki i haptyki doświadczenia.		
+0c2d2ebd	05 Strona główna	widok start	Wybrany projekt		
+0911b3fd	05 Strona główna	widok start | widok media	Zobacz projekt		
+159c9dbf	05 Strona główna	widok start	Najnowsze		
+6cea9094	05 Strona główna	widok start	Wszystkie prace		
+b27027d2	05 Strona główna	widok start	Dziedziny		
+78a49bd9	05 Strona główna	widok start	Co projektujemy		
+4c2f547f	05 Strona główna	widok start	Indeks wszystkich prac ({n})		Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program).
+a1015ef5	05 Strona główna	widok start	{n}: wszystkie prace ({c})		Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program).
+3ff6015f	05 Strona główna	widok start | widok prace | widok indeks | widok o-nas | widok proces | widok woodgood | widok zespol | widok media | widok filmy | widok kontakt | strona projektu | widok prace/architektura | widok indeks/architektura | widok prace/wnetrza | widok indeks/wnetrza | widok prace/design | widok indeks/design | widok prace/grafika | widok indeks/grafika | widok prace/sztuka | widok indeks/sztuka | widok prace/x/domy | widok prace/x/mieszkaniowe | widok prace/x/przemysl | widok prace/x/mieszkalne | widok prace/x/hotelowe | widok prace/x/biura | widok prace/x/meble | widok prace/x/oswietlenie | widok prace/x/produkt | widok prace/x/branding | widok prace/x/identyfikacja | widok prace/x/plakat | widok prace/x/druk | widok prace/x/malarstwo | widok prace/x/fotografia | widok prace/x/scenografia	Skopiowano		
+0f151b0b	05 Strona główna	widok start | widok prace | widok indeks | widok o-nas | widok proces | widok woodgood | widok zespol | widok media | widok filmy | widok kontakt | strona projektu | widok prace/architektura | widok indeks/architektura | widok prace/wnetrza | widok indeks/wnetrza | widok prace/design | widok indeks/design | widok prace/grafika | widok indeks/grafika | widok prace/sztuka | widok indeks/sztuka | widok prace/x/domy | widok prace/x/mieszkaniowe | widok prace/x/przemysl | widok prace/x/mieszkalne | widok prace/x/hotelowe | widok prace/x/biura | widok prace/x/meble | widok prace/x/oswietlenie | widok prace/x/produkt | widok prace/x/branding | widok prace/x/identyfikacja | widok prace/x/plakat | widok prace/x/druk | widok prace/x/malarstwo | widok prace/x/fotografia | widok prace/x/scenografia	Zaznaczono		
+44dcb75f	06 Prace i Indeks	widok prace | widok indeks | widok prace/architektura | widok indeks/architektura | widok prace/wnetrza | widok indeks/wnetrza | widok prace/design | widok indeks/design | widok prace/grafika | widok indeks/grafika | widok prace/sztuka | widok indeks/sztuka | widok prace/x/domy | widok prace/x/mieszkaniowe | widok prace/x/przemysl | widok prace/x/mieszkalne | widok prace/x/hotelowe | widok prace/x/biura | widok prace/x/meble | widok prace/x/oswietlenie | widok prace/x/produkt | widok prace/x/branding | widok prace/x/identyfikacja | widok prace/x/plakat | widok prace/x/druk | widok prace/x/malarstwo | widok prace/x/fotografia | widok prace/x/scenografia	Filtr prac		
+2a6a215f	06 Prace i Indeks	widok prace | widok indeks | widok prace/architektura | widok indeks/architektura | widok prace/wnetrza | widok indeks/wnetrza | widok prace/design | widok indeks/design | widok prace/grafika | widok indeks/grafika | widok prace/sztuka | widok indeks/sztuka | widok prace/x/domy | widok prace/x/mieszkaniowe | widok prace/x/przemysl | widok prace/x/mieszkalne | widok prace/x/hotelowe | widok prace/x/biura | widok prace/x/meble | widok prace/x/oswietlenie | widok prace/x/produkt | widok prace/x/branding | widok prace/x/identyfikacja | widok prace/x/plakat | widok prace/x/druk | widok prace/x/malarstwo | widok prace/x/fotografia | widok prace/x/scenografia	Wszystkie		
+0b019437	06 Prace i Indeks	widok indeks › liczba mnoga: jeden|wiele | widok indeks/architektura › liczba mnoga: jeden|wiele | widok indeks/wnetrza › liczba mnoga: jeden|wiele | widok indeks/design › liczba mnoga: jeden|wiele | widok indeks/grafika › liczba mnoga: jeden|wiele | widok indeks/sztuka › liczba mnoga: jeden|wiele	pozycja|pozycje|pozycji		liczba mnoga: forma dla 1 i forma dla pozostałych, rozdzielone znakiem |  (np. item|items)
+c01d2012	06 Prace i Indeks	widok indeks | widok indeks/architektura | widok indeks/wnetrza | widok indeks/design | widok indeks/grafika | widok indeks/sztuka	Wszystkie prace w jednym miejscu – {n} {u}.		Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program).
+661902a2	06 Prace i Indeks	widok prace/grafika | widok prace/sztuka	Wkrótce.		
+32211145	07 Pracownia	widok o-nas	Architektura to przede wszystkim relacje – między ludźmi oraz między człowiekiem a przestrzenią.		
+ce339766	07 Pracownia	widok o-nas	Grzegorz i Hanna Kłopoccy z zespołu Metafory		
+22904e4e	07 Pracownia	widok o-nas	Od spotkania zaczyna się każdy projekt		
+bbbf0c52	07 Pracownia	widok o-nas	Od 1997 roku projektuję domy, wnętrza i miejsca, w których ludzie się spotykają. Z czasem zrozumiałem, że najważniejsze w architekturze dzieje się między ludźmi – między tymi, którzy z niej korzystają. Proporcja, kolor i bryła są ważne. Ważne są ergonomia, funkcjonalność i wygoda. Ale design i funkcja mają przede wszystkim służyć temu, żeby ludziom łatwiej się ze sobą żyło i żeby mogli budować relacje.		
+859958b2	07 Pracownia	widok o-nas	Pracownia jest kwintesencją naszych wcześniejszych doświadczeń. Zebraliśmy w niej to, czego przez lata nauczyła każdego z nas praca z ludźmi: ich opowieści o życiu, potrzebach i priorytetach.		
+6f051b26	07 Pracownia	widok o-nas	Założyliśmy ją w 2026 roku po to, by projektować przestrzeń, w której łatwiej być razem i łatwiej znaleźć miejsce wyciszenia. Gdzie można być samemu i gdzie można być w relacji.		
+729bd9c7	07 Pracownia	widok o-nas	Trzy relacje		
+eaba1aa3	07 Pracownia	widok o-nas	Naszą definicją architektury jest relacja w przestrzeni. Widzimy ją w trzech kategoriach ważności.		
+9324ef0c	07 Pracownia	widok o-nas	Pierwsza to relacja przedmiotu z przedmiotem: proporcja, kolor, bryła, kształt. To „design”. Działa najmocniej na oko, więc łatwo uznać go za najważniejszy – często to on decyduje o naszych wyborach. Ta relacja jest najmniej ważna, choć ważna. Ma służyć następnej.		
+0034b9b6	07 Pracownia	widok o-nas	Druga to relacja człowieka z przedmiotem. Krzesło z siedziskiem na wysokości 1,40 m, choć piękne, nie będzie służyć. Korytarz o wysokości 1,40 m będzie nie do przejścia. Tę kategorię nazywamy „ergonomią i funkcjonalnością”. Ona również służy kolejnej.		
+4becf15c	07 Pracownia	widok o-nas	Trzecia to relacja między ludźmi. To ona rozstrzyga, czy architektura jest dobra. To „życie w przestrzeni”. Edward T. Hall opisał w „The Hidden Dimension” (1966) strefy odległości: intymną (do ok. 45 cm), osobistą (do ok. 1,20 m) i społeczną (do ok. 3,5 m). W każdej z nich, w małej skali i w dużej, przestrzeń może dawać ludziom okazję do spotkania, do budowania relacji, do przeżywania życia.		
+fb290996	07 Pracownia	widok o-nas	Różne skale		
+d614965e	07 Pracownia	widok o-nas	Moja droga projektowa prowadziła przez różne skale: grafikę, tapetę, lampę, mebel, dom, osiedle, miasto. To doświadczenia podobne, a jednak inne. Grafika, tapeta czy przedmiot użytkowy działają designem, ale też fakturą – a to, czego dotykamy z bliska, wpływa na to, jak zapamiętujemy całą przestrzeń, w której to się wydarzyło.		
+e493113b	07 Pracownia	widok o-nas	Projektowanie w różnej skali pozwala lepiej zrozumieć zależności między nimi. W każdej jest człowiek – w relacji z przedmiotem albo z przestrzenią. I w każdej chodzi o to samo: żeby żyło mu się lepiej. Żeby doświadczenie intymne w małej skali, osobiste i społeczne w większej, aż po doświadczenie miejskie, a czasem nawet makrospołeczne, było doświadczeniem dobrym.		
+8f6fb419	07 Pracownia	widok o-nas	Dlatego Design i Grafika stoją na tej stronie obok Architektury. To jedna droga, tylko w różnej skali.		
+b8cc0243	07 Pracownia	widok o-nas	pierwsze projekty naszych architektów		
+e89ef7f3	07 Pracownia	widok o-nas	zostaje założona spółka Metafora Architekci Sp. z o.o.		
+a8e89d3a	07 Pracownia	widok o-nas	ponad 160		
+6e11a73d	07 Pracownia	widok o-nas	domów jednorodzinnych w dorobku naszych architektów		
+7101d1a2	07 Pracownia	widok o-nas	Nasza marka produktowa: domy modułowe z drewna klejonego krzyżowo (CLT).		
+1c8308a9	07 Pracownia	widok o-nas	Hanna Kłopocka, artystka i scenografka z zespołu Metafory, w fotelu		
+fd6dda25	07 Pracownia	widok o-nas	Dobry design dobrze się użytkuje		
+e776dcb9	08 Proces	widok proces	Wypracowaliśmy nasz standard współpracy. Możemy Cię wesprzeć od rozmowy o marzeniach po otwarcie drzwi w pierwszy dzień zamieszkania. Każda faza procesu kończy się konkretnym opracowaniem i Twoją akceptacją, a fazę 1 traktujemy jako fundament każdej współpracy.		
+ca370ddd	08 Proces	widok proces	Faza {n}		Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program).
+5499a964	08 Proces	widok proces › nazwa fazy	Marzenia, wizje		
+cf48687e	08 Proces	widok proces › opis fazy	Projektowanie wstępne		
+eec5b4f5	08 Proces	widok proces › czas trwania	4–8 tygodni		
+921e7087	08 Proces	widok proces › opis	To faza gromadzenia informacji, analiz i wniosków, które stają się fundamentem kolejnych faz. Poznajemy Twoje potrzeby, styl życia, cele i założenia.		
+5516fc45	08 Proces	widok proces › opis	Zapraszamy Cię na sesję twórczą: poznajemy się, inspirujemy się nawzajem, rozmawiamy o marzeniach, rozwiewamy obawy i urealniamy obraz. Analizujemy warunki terenowe – klimat, wiatry, nasłonecznienie, grunt, zieleń, sąsiedztwo, kontekst historyczny, prawo miejscowe i budowlane – a potem nakładamy na nie filtry zależne od Ciebie: styl życia, upodobania, budżet, terminy i cele. Tak powstaje pierwsza przymiarka domu na działce i wstępny program.		
+35c6976e	08 Proces	widok proces	Wyniki		
+d019aed7	08 Proces	widok proces › wyniki	Analizy warunków i wytycznych wyjściowych		
+3a21cf1e	08 Proces	widok proces › wyniki	Szkice proponowanych rozwiązań		
+9b07be11	08 Proces	widok proces › wyniki	Wytyczne do sposobu zabudowy		
+7ced5bac	08 Proces	widok proces › wyniki	Wstępny program inwestycji		
+98fbd57d	08 Proces	widok proces › wyniki	Wstępny budżet i harmonogram		
+d746b4fa	08 Proces	widok proces	Potrzebujemy od Ciebie		
+f645ef44	08 Proces	widok proces › potrzebujemy od Ciebie	Karty projektu i kwestionariusza do sesji twórczej (wzory wysyłamy), wypisu i wyrysu z rejestru gruntów, miejscowego planu albo decyzji o warunkach zabudowy, opinii geotechnicznej, mapy 1:500 – a przede wszystkim otwartości, szczerości i zaufania. Brakujące dokumenty możemy zlecić w Twoim imieniu.		
+64963ce8	08 Proces	widok proces › nazwa fazy	Koncept		
+f43b8848	08 Proces	widok proces › opis fazy	Projektowanie koncepcyjne		
+241fe9b5	08 Proces	widok proces › czas trwania	6–12 tygodni		
+9ac5d755	08 Proces	widok proces › opis	Układamy sposób i jakość życia w przestrzeni. Świadomie projektujemy relacje między domownikami, między ludźmi a przestrzenią i w samej przestrzeni. Powstaje bryła budynku i idea elewacji wpisana w krajobraz.		
+ea88efc8	08 Proces	widok proces › opis	Z wielu idei i szkiców wyłaniamy koncepcję spójną formalnie, programowo, budżetowo i funkcjonalnie – po akceptacji jest podstawą dalszej pracy. To dobry moment, żeby nadać inwestycji nazwę z charakterem, na przykład „Zakątek pod dębami”.		
+9e767719	08 Proces	widok proces › wyniki	Kilka spotkań twórczych		
+fd9b61ac	08 Proces	widok proces › wyniki	Koncepcja zagospodarowania terenu		
+5c539bd7	08 Proces	widok proces › wyniki	Rzuty kondygnacji i elewacje		
+beb458d7	08 Proces	widok proces › wyniki	Model 3D		
+dd4eac31	08 Proces	widok proces › wyniki	Wstępny kosztorys szacunkowy		
+b6ff5ab3	08 Proces	widok proces › wyniki	Skorygowany harmonogram		
+294a3e05	08 Proces	widok proces › wyniki	Wizualizacje – na życzenie		
+f4ff0bac	08 Proces	widok proces › potrzebujemy od Ciebie	Zaangażowania i czasu: decyzji o programie użytkowym, technologii i materiałach, akceptacji układu pomieszczeń i wstępnego budżetu oraz pełnomocnictwa do reprezentowania Cię w urzędach i u dostawców mediów.		
+deef7da6	08 Proces	widok proces › nazwa fazy	Rozwój		
+6a865505	08 Proces	widok proces › opis fazy	Projektowanie zasadnicze, model cyfrowy i uzgodnienia		
+61f1196b	08 Proces	widok proces › czas trwania	2–4 tygodnie + uzgodnienia		
+3a4f09dd	08 Proces	widok proces › opis	Na podstawie zatwierdzonej koncepcji tworzymy cyfrowy model budynku i dokładnie sytuujemy go na mapie do celów projektowych. Doprecyzowujemy relacje przestrzenne i szczegóły, ostatecznie uzgadniamy technologie.		
+f979450d	08 Proces	widok proces › opis	Do pracy zapraszamy inżynierów i specjalistów innych branż. To również czas na wystąpienie o warunki przyłączenia mediów i zjazd z drogi – jeśli chcesz, załatwimy to w Twoim imieniu. Rysunki wyglądają już jak budowlane, ale na ich podstawie nie można jeszcze budować.		
+a81f170d	08 Proces	widok proces › wyniki	Projekt zagospodarowania terenu z sieciami		
+d2f8cfdb	08 Proces	widok proces › wyniki	Elewacje z dyspozycją materiałową		
+cb858696	08 Proces	widok proces › wyniki	Model cyfrowy 3D		
+b61bc24f	08 Proces	widok proces › wyniki	Podkłady dla branż		
+6e7f2bbd	08 Proces	widok proces › wyniki	Kosztorys szacunkowy		
+bd03e8c2	08 Proces	widok proces › potrzebujemy od Ciebie	Ostatecznych decyzji o konstrukcji, elewacjach, dachu i technologiach. Do tego warunków przyłączenia mediów, wyłączenia gruntu z produkcji rolnej, uzgodnienia zjazdu, a na terenach chronionych – uzgodnienia konserwatorskiego.		
+730f22ed	08 Proces	widok proces › nazwa fazy	Pozwolenia		
+0efeb192	08 Proces	widok proces › opis fazy	Projektowanie budowlane – rysunki „dla urzędu”		
+42480cfc	08 Proces	widok proces › czas trwania	3–5 tygodni + ok. 90 dni procedury		
+d8ad25df	08 Proces	widok proces › opis	Na podstawie wcześniejszych opracowań i wspólnych decyzji przygotowujemy projekt budowlany potrzebny do uzyskania pozwolenia na budowę. Jego zakres służy weryfikacji w urzędzie, a po wydaniu decyzji staje się wiążący dla dalszych opracowań.		
+c3706a7e	08 Proces	widok proces › opis	Jeśli zechcesz, reprezentujemy Cię w postępowaniu. Urząd ma na decyzję 65 dni, do tego dochodzą doręczenia i uprawomocnienie – realnie pozwolenia można się spodziewać po około 90 dniach od złożenia dokumentów.		
+0d711f79	08 Proces	widok proces › wyniki	Projekt budowlany		
+c5dceb35	08 Proces	widok proces › wyniki	Projekt zagospodarowania terenu		
+8c0f3ac6	08 Proces	widok proces › wyniki	Złożenie wniosku w Twoim imieniu		
+559d897d	08 Proces	widok proces › wyniki	Koordynacja administracyjna		
+d343e340	08 Proces	widok proces › potrzebujemy od Ciebie	Niewiele – większość decyzji już zapadła. Kontakty z urzędem, które bywają czasochłonne, możemy poprowadzić za Ciebie.		
+03c286d6	08 Proces	widok proces › nazwa fazy	Technologia		
+bb7d7ad1	08 Proces	widok proces › opis fazy	Projektowanie techniczne – rysunki „dla budowlańców”		
+0200de76	08 Proces	widok proces › czas trwania	8–10 tygodni		
+5d3ba700	08 Proces	widok proces › opis	Równolegle z procedurą w urzędzie przygotowujemy projekt techniczny: koordynujemy branże i uzupełniamy projekt budowlany o dane technologiczne, konstrukcyjne i instalacyjne. Na jego podstawie można formalnie rozpocząć budowę i rozmawiać z wykonawcami.		
+bfd13361	08 Proces	widok proces › opis	To odpowiedni moment na wybór kierownika budowy. Pomagamy w rozmowach z wykonawcami, w negocjacjach i układaniu harmonogramu. Projekt techniczny nie jest jeszcze dokumentacją wykonawczą.		
+1c209404	08 Proces	widok proces › wyniki	Koordynacja międzybranżowa		
+b4271a9c	08 Proces	widok proces › wyniki	Wielobranżowy projekt techniczny		
+6271a914	08 Proces	widok proces › wyniki	Oświadczenie o wykonaniu projektu technicznego		
+390bbc8c	08 Proces	widok proces › potrzebujemy od Ciebie	Udziału w rozmowach z wykonawcami. Warto już teraz pomyśleć o projekcie wnętrz (faza 7) – przyłącza i instalacje ustawione na tym etapie to mniej zmian i kosztów na budowie.		
+7b0c0d2f	08 Proces	widok proces › nazwa fazy	Produkcja		
+ceecc133	08 Proces	widok proces › opis fazy	Projektowanie wykonawcze, realizacja i nadzór		
+9174b4e0	08 Proces	widok proces › czas trwania	4–10 tygodni + 10–20 wizyt		
+ca404941	08 Proces	widok proces › opis	Wykonujemy rysunki szczegółowe: od detali architektonicznych przez konstrukcję po instalacje. Zakres ustalamy z kierownikiem budowy – im więcej wyjaśnimy w projekcie, tym mniej zostaje do interpretacji wykonawcy i tym mniej okazji do zmian w umówionych pracach.		
+8653719b	08 Proces	widok proces › opis	Przy budowie prywatnej rysunki powstają sukcesywnie, z wyprzedzeniem prac. W tym czasie jesteśmy Twoim doradcą w kontaktach z wykonawcami i pomagamy podejmować decyzje techniczne.		
+052e058b	08 Proces	widok proces › wyniki	Rysunki wykonawcze konstrukcji, architektury i instalacji		
+893a41df	08 Proces	widok proces › wyniki	Spotkania koordynacyjne z kierownikiem budowy		
+caeb4efe	08 Proces	widok proces › wyniki	Nadzór autorski na budowie		
+fbf92c1b	08 Proces	widok proces › wyniki	Kosztorys inwestorski		
+639f2777	08 Proces	widok proces › potrzebujemy od Ciebie	Akceptacji niektórych rozwiązań szczegółowych. Najlepiej, gdy ta faza zazębia się z projektem wnętrz – unikamy wtedy zmian w trakcie prac wykończeniowych.		
+a44f0bd7	08 Proces	widok proces › nazwa fazy	Haptyka		
+97625c84	08 Proces	widok proces › opis fazy	Projektowanie wnętrz, krajobrazu i zieleni		
+cfd30a83	08 Proces	widok proces › czas trwania	10–20 tygodni		
+f4873ec9	08 Proces	widok proces › opis	Projektujemy wnętrza: wspólnie dobieramy materiały, kolory, struktury i faktury, wygodne meble stałe i ruchome, oświetlenie i wyposażenie. Zestawiamy i zamawiamy materiały, a potem nadzorujemy ich montaż.		
+58d8e741	08 Proces	widok proces › opis	Projektujemy też otoczenie budynku – plany widokowe, sceny, perspektywy, może sad albo zielnik. Inwestycja to cała posesja, więc dom, wnętrze i ogród układamy spójnie, z pomocą specjalistów od zieleni i prac ogrodowych.		
+4e64008c	08 Proces	widok proces › wyniki	Koncepcja wnętrz		
+b6a30d51	08 Proces	widok proces › wyniki	Rysunki realizacyjne wnętrz		
+cd4d6312	08 Proces	widok proces › wyniki	Projekt krajobrazu i zieleni		
+8c89cc14	08 Proces	widok proces › wyniki	Nadzór autorski		
+18eca916	08 Proces	widok proces › potrzebujemy od Ciebie	Dużego zaangażowania: wyboru wykończeń i wczucia się w to, jak będziesz żyć w przestrzeni – w domu i wokół niego. My podpowiadamy scenariusze, decyzje są Twoje.		
+448dadf1	08 Proces	widok proces › nazwa fazy	Praktyka		
+4ced4a2a	08 Proces	widok proces › opis fazy	Wprowadzenie się, wyposażenie, organizacja		
+304f8e02	08 Proces	widok proces › czas trwania	3–6 tygodni		
+adac9b8a	08 Proces	widok proces › opis	Wspólnie planujemy miejsce każdego elementu wyposażenia – od tkanin po naczynia i drobiazgi codziennego użytku. Dobrze ułożona przestrzeń od początku to łatwy porządek na lata.		
+6963ef67	08 Proces	widok proces › opis	Pomagamy dobrać nowe wyposażenie kolorystycznie, stylowo i ilościowo, a na koniec złożyć zawiadomienie o zakończeniu budowy. Potem po prostu przyjeżdżasz i zaczynasz mieszkać, pracować, tworzyć. Gratulacje!		
+1c33cf05	08 Proces	widok proces › wyniki	Dyspozycja i adresacja wyposażenia		
+781590cb	08 Proces	widok proces › wyniki	Indywidualny charakter wnętrza przez dobór detali		
+87ea7806	08 Proces	widok proces › wyniki	Katalog wyposażenia		
+7ce32b1f	08 Proces	widok proces › wyniki	Zawiadomienie o zakończeniu budowy		
+0760bde0	08 Proces	widok proces › potrzebujemy od Ciebie	Bardzo dużego zaangażowania – to Ty będziesz używać każdego zakamarka. Każdą decyzję podejmujemy razem, świadomie i celowo.		
+35a99bd6	09 WoodGood	widok woodgood	Nasza marka produktowa i kierunek rozwoju do 2030: domy modułowe z drewna klejonego krzyżowo (CLT). Prefabrykacja, szybka budowa i zdrowy mikroklimat.		
+1cac8cc8	10 Zespół	zespół	Dolnośląska Okręgowa Izba Architektów RP		
+b8910afd	10 Zespół	zespół	Gminna Komisja Urbanistyczno-Architektoniczna		
+b24e5269	10 Zespół	zespół	upr. bez ograniczeń 156/01/DUW		
+71049908	10 Zespół	zespół	członek {a}, nr DS‑0315		Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program).
+fcb1b57c	10 Zespół	zespół	członek {a} w Miękini		Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program).
+254a0c08	10 Zespół	zespół	upr. bez ograniczeń 157/01/DUW		
+d0b0c35f	10 Zespół	zespół	członkini {a}, nr DS‑0334		Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program).
+7daf95d5	10 Zespół	zespół	Mapa: Wrocław, biuro główne		
+72cc45d7	10 Zespół	zespół › =nazwa własna	WROCŁAW	=	bez zmian (nazwisko / adres / nazwa własna)
+c0af56ac	10 Zespół	zespół	biuro główne		
+afd2c009	10 Zespół	zespół | widok kontakt	Wrocław – biuro główne		
+fd69ca71	10 Zespół	widok zespol	Dzięki fantastycznym ludziom nasze projekty stają się architekturą.		
+143795af	10 Zespół	widok zespol › imię i tytuł	arch. Grzegorz Kłopocki		
+7cb3d284	10 Zespół	widok zespol › rola	założyciel, prezes zarządu, architekt prowadzący		
+4d1bf01d	10 Zespół	widok zespol › imię i tytuł	arch. Klementyna Kopczyńska‑Kłopocka		
+590c4dbd	10 Zespół	widok zespol › rola	architekt prowadzący		
+8f0fd36d	10 Zespół	widok zespol › imię i tytuł	arch. Patryk Flis		
+f832fd5f	10 Zespół	widok zespol › rola | szablon strony › JSON-LD jobTitle	architekt		
+24b6c603	10 Zespół	widok zespol › imię i tytuł	Marianna Łata		
+481dfb4a	10 Zespół	widok zespol › rola	arch. praktykantka		
+c3269fa3	10 Zespół	widok zespol › rola	artystka, scenografka		
+3ed99385	10 Zespół	widok zespol	Specjaliści, z którymi współpracujemy		
+f46e1aa0	10 Zespół	widok zespol › imię i tytuł	inż. Grzegorz Najbar		
+571a49a0	10 Zespół	widok zespol › rola	konstrukcje		
+1b42ec8d	10 Zespół	widok zespol › imię i tytuł	inż. Tomasz Puzanowski		
+b1599347	10 Zespół	widok zespol › rola	instalacje sanitarne		
+6c3504bd	10 Zespół	widok zespol › imię i tytuł	inż. Marcin Nejman		
+f0ed7ef5	10 Zespół	widok zespol › rola	instalacje elektryczne i teletechniczne		
+a832ce78	10 Zespół	widok zespol › imię i tytuł	inż. Mirosław Majda		
+83240b1b	10 Zespół	widok zespol › rola	kierownik budów, nadzory		
+c434327e	10 Zespół	widok zespol › imię i tytuł	Krzysztof Steczkiewicz		
+06eb07f6	10 Zespół	widok zespol › rola	oświetlenie architektury		
+ade33931	10 Zespół	widok zespol › imię i tytuł	Nikolaj Delineszew †		
+2cbea8fa	10 Zespół	widok zespol › rola	nauczyciel, mentor, konstruktor artysta – in memoriam		
+e2e2a0db	11 Media i Filmy	widok media	Murator – nominacja do nagrody głównej Remont Roku 2018		
+10ca1f70	11 Media i Filmy	widok media	Nominacja do nagrody głównej w konkursie Remont Roku 2018 miesięcznika „Murator” dla koncepcji mieszkania w poznańskiej kamienicy.		
+a834f0d6	11 Media i Filmy	widok media	Nominacja		
+db61e3fa	11 Media i Filmy	widok media	III nagroda · konkurs VASCO Integracja 2008		
+d5933ffc	11 Media i Filmy	widok media	Mieszkanie-apartament o powierzchni 90 m² we Wrocławiu (projekt 2008, realizacja 2009). Nagrodę w III edycji konkursu autorzy projektu odebrali na gali w Warszawie 16 maja 2009.		
+0bb2e84e	11 Media i Filmy	widok media	Nagroda		
+f4f477c8	11 Media i Filmy	widok media	Zobacz zdjęcia ({n})		Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program).
+a2dafe59	11 Media i Filmy	widok media	I nagroda · konkurs na przebudowę kamienicy na Starówce we Wrocławiu		
+cc692485	11 Media i Filmy	widok media	Projekt przebudowy kamienicy na budynek usługowy, wykonany we współpracy z Autorskim Studiem Architektury Strzebala Cichoń.		
+d53f89fc	11 Media i Filmy	widok media	Wyróżnienia · katalog „DOMY – Złote projekty 2004” (Murator)		
+893c2071	11 Media i Filmy	widok media	Trzy projekty domów jednorodzinnych autorstwa architektów zespołu w katalogu Wydawnictwa Murator nr 1/2004: dom z poddaszem 137 m², dom z poddaszem 151 m² i dom parterowy 161 m².		
+9d73a277	11 Media i Filmy	widok media › autorzy	Klementyna Kopczyńska‑Kłopocka, Grzegorz Kłopocki, Ewa Bryniak	=	bez zmian (nazwisko / adres / nazwa własna)
+a7028a52	11 Media i Filmy	widok media	Zobacz strony katalogu (3)		
+ccc0a49b	11 Media i Filmy	widok media	Wyróżnienia		
+10011799	11 Media i Filmy	widok media	Katalog, s. 59–61		
+95a38517	11 Media i Filmy	widok media	III nagroda · konkurs „Dom ceramiczny z poddaszem użytkowym” · Dom C-O-T-T-O		
+f52b5c39	11 Media i Filmy	widok media	Dom jednorodzinny z poddaszem użytkowym, 190 m², Oborniki Śląskie. Nagroda w ogólnopolskim konkursie z patronatem „Architektury-Murator” i „Architektury & Biznesu”.		
+00b9d8ce	11 Media i Filmy	widok media	Wizualizacje		
+3325a5c2	11 Media i Filmy	widok media	Zobacz wizualizacje ({n})		Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program).
+9236c1f3	11 Media i Filmy	widok media	Wyróżnienie · konkurs „GIPS – sztuka wyobraźni”		
+a5f3539b	11 Media i Filmy	widok media	Wyróżnienie w konkursie na najlepszą realizację roku 2002: aula główna uczelni SWSPiZ w Łodzi, wnętrze o powierzchni ok. 4000 m².		
+0a5b49c7	11 Media i Filmy	widok media	Wyróżnienie		
+1a6ee955	11 Media i Filmy	widok media	Wnętrze uczelni		
+ed7708ef	11 Media i Filmy	widok media	III nagroda · ogólnopolski konkurs na najładniejszą budowę roku 2001		
+d76ad459	11 Media i Filmy	widok media	Nagroda za wnętrza Wratislavia Center we Wrocławiu.		
+75671954	11 Media i Filmy	widok media › autorzy	Autorzy: Klementyna Kopczyńska‑Kłopocka, Jerzy Chmura<br>IMPRESSIO Sp. z o.o.		Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach.
+b9dcf3a4	11 Media i Filmy	widok media	Nominacja · nagroda na najładniejszy obiekt użyteczności publicznej Wrocławia		
+d1571797	11 Media i Filmy	widok media	Nominacja dla Hotelu Maria Magdalena we Wrocławiu, zaprojektowanego we współpracy z Autorskim Studiem Architektury Strzebala Cichoń.		
+0c82d98d	11 Media i Filmy	widok media	Wyróżnienie · konkurs na najlepsze wnętrze w pasażu Real w Zgorzelcu		
+b9df33ca	11 Media i Filmy	widok media	Wyróżnienie dla butiku MODEX II (ok. 40 m²) jako najlepszego butiku w pasażu Real. Realizacja z 2000 roku.		
+1632098f	11 Media i Filmy	widok media	Wnętrze handlowe		
+19a3d4f5	11 Media i Filmy	widok media	Videocast RTCK „Osiedla RTCK – Życie w architekturze”		
+56c5eb79	11 Media i Filmy	widok media	Rozmowa z Grzegorzem Kłopockim o osiedlu Sączne Wzgórze w Nowym Sączu, o relacjach między sąsiadami i przestrzeni, która je wzmacnia.		
+f64f2946	11 Media i Filmy	widok media	Videocast		
+818ee4fb	11 Media i Filmy	widok media	Wizualizacja osiedla Sączne Wzgórze – film		
+1407dd41	11 Media i Filmy	widok media	Film z wizualizacją osiedla Sączne Wzgórze w Nowym Sączu.		
+c2bf6b2c	11 Media i Filmy	widok media	Obejrzyj na Vimeo ↗		
+b9aec111	11 Media i Filmy	widok media	Film		
+5d9b29d3	11 Media i Filmy	widok media	bizneshotel nr 3(9)/2015 – artykuł HOTELSRECOVERY concept		
+f7746b3a	11 Media i Filmy	widok media	Zobacz zdjęcia artykułu (4)		
+e650a32a	11 Media i Filmy	widok media	Publikacja		
+ae89ca6e	11 Media i Filmy	widok media	Trends & Design, s. 10–12		
+8c67490d	11 Media i Filmy	widok media	Nagrody, wyróżnienia, publikacje i filmy o projektach architektów zespołu.		
+c834133e	11 Media i Filmy	widok media	Nagrody i wyróżnienia		
+d7d2f8e0	11 Media i Filmy	widok media	Publikacje i filmy		
+ac295b64	11 Media i Filmy	widok filmy	Metafora Architekci		
+046a975e	11 Media i Filmy	widok filmy	film o pracowni		
+7e68b23b	11 Media i Filmy	widok filmy	Wizualizacja osiedla – film (Vimeo) ↗		
+6ab1d500	11 Media i Filmy	widok filmy	Rozmowa o osiedlu – videocast RTCK (YouTube) ↗		
+cc792936	12 Kontakt i formularz	formularz	Wysyłamy…		
+0c781735	12 Kontakt i formularz	formularz	Strona www – zapytanie		
+a1fcd248	12 Kontakt i formularz	formularz	Otworzyliśmy program pocztowy z gotową wiadomością – wystarczy ją wysłać.		
+4c4bce41	12 Kontakt i formularz	formularz	Dziękujemy! Wiadomość wysłana, odezwiemy się wkrótce.		
+e0afe68a	12 Kontakt i formularz	formularz	Uzupełnij imię, poprawny e-mail i treść wiadomości.		
+a11f8fcb	12 Kontakt i formularz	formularz	Nie udało się wysłać wiadomości. Zadzwoń: {t} albo napisz: {m}.		Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program).
+6af098ad	12 Kontakt i formularz	formularz | widok kontakt	Imię i nazwisko		
+0d01e2e8	12 Kontakt i formularz	formularz | widok kontakt	E-mail		
+40314f88	12 Kontakt i formularz	formularz | widok kontakt	Telefon		
+5a309dc8	12 Kontakt i formularz	widok kontakt	Opowiedz nam o swoim miejscu. Zapraszamy na półgodzinną bezpłatną konsultację.		
+9d76c3d0	12 Kontakt i formularz	widok kontakt	Kopiuj		
+b74e0f23	12 Kontakt i formularz	widok kontakt	Mapa		
+1527a8f7	12 Kontakt i formularz	widok kontakt	spotkania po wcześniejszym umówieniu		
+dacc1e9d	12 Kontakt i formularz	widok kontakt	Cała mapa		
+b8040aaa	12 Kontakt i formularz	widok kontakt	Mapa: © autorzy OpenStreetMap		
+5558386f	12 Kontakt i formularz	widok kontakt	Telefon (opcjonalnie)		
+c3161f9e	12 Kontakt i formularz	widok kontakt	Wiadomość		
+3e0d3897	12 Kontakt i formularz	widok kontakt	Opowiedz krótko o swoim miejscu i planach		
+84722ba5	12 Kontakt i formularz	widok kontakt | szablon strony › szablon strony | polityka prywatności › h1	Polityka prywatności		
+0788e561	12 Kontakt i formularz	widok kontakt	Administratorem Twoich danych jest Metafora Architekci Sp. z o.o., ul. Legnicka 55/10, 54-203 Wrocław. Dane z formularza przetwarzamy, aby odpowiedzieć na wiadomość i ewentualnie przygotować ofertę (art. 6 ust. 1 lit. b i f RODO). Więcej, w tym o Twoich prawach: {a}.		Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program). Symbole {…} zostaw bez zmian (podstawiane przez program).
+843bbb17	12 Kontakt i formularz	widok kontakt	Wyślij wiadomość		
+09d8fae9	12 Kontakt i formularz	widok kontakt	Wnętrze domu z CLT w Czernej		
+9877d27b	13 Tytuły i opisy (title, description)	meta | prerender › meta	Metafora Architekci – pracownia architektoniczna, Wrocław		
+6d97460d	13 Tytuły i opisy (title, description)	meta	Metafora Architekci – pracownia architektoniczna we Wrocławiu. Projektujemy domy jednorodzinne, wnętrza, zabudowę mieszkaniową, budynki usługowe i produkt; specjalizujemy się w budynkach z drewna CLT.		
+6ffd17bf	13 Tytuły i opisy (title, description)	meta	z dorobku architektów zespołu Metafora Architekci, Wrocław.		
+e620a942	13 Tytuły i opisy (title, description)	meta	Powiększ zdjęcie		
+5fe4d393	13 Tytuły i opisy (title, description)	meta | prerender › 404	Strona główna		
+5ab80266	13 Tytuły i opisy (title, description)	meta | widok filmy | prerender › noscript	Filmy		
+a034135a	13 Tytuły i opisy (title, description)	meta | strona projektu	Autorzy		
+edcaf9aa	13 Tytuły i opisy (title, description)	meta | strona projektu	Typ		
+e2b46913	14 Strona projektu (etykiety)	strona projektu	Miejsce		
+2a8f0d44	14 Strona projektu (etykiety)	strona projektu	Klient		
+f7181bd0	14 Strona projektu (etykiety)	strona projektu	Zakres		
+6a68ad66	14 Strona projektu (etykiety)	strona projektu	Rok		
+03df57fc	14 Strona projektu (etykiety)	strona projektu	Zdjęcia		
+407046ca	14 Strona projektu (etykiety)	strona projektu	Ilustracje		
+e68cf7d7	14 Strona projektu (etykiety)	strona projektu	Dziedzina		
+2a77b033	14 Strona projektu (etykiety)	strona projektu	Powierzchnia użytkowa		
+bf7c727d	14 Strona projektu (etykiety)	strona projektu	Powierzchnie orientacyjne.		
+462d50c4	14 Strona projektu (etykiety)	strona projektu	Nawigacja projektów		
+4ec78b97	14 Strona projektu (etykiety)	strona projektu	Wróć		
+4d043908	14 Strona projektu (etykiety)	strona projektu	Następny projekt		
+d7a684a8	14 Strona projektu (etykiety)	strona projektu	Projekt marki WoodGood		
+385205c8	15 Projekty (treść z danych)	projekt dom-sleza › tytuł	Dom pod Ślężą		
+5badfd96	15 Projekty (treść z danych)	projekt dom-sleza › rodzaj obiektu | projekt dom-nowy-sacz › rodzaj obiektu | projekt dom-parterowy-nowy-sacz › rodzaj obiektu | projekt dom-chwalowice › rodzaj obiektu | projekt dom-wroclaw-biskupin › rodzaj obiektu | projekt dom-wilczyce › rodzaj obiektu | projekt dom-w-trzcinsku › rodzaj obiektu | projekt dom-h010-mrozow › rodzaj obiektu | projekt dom-k7 › rodzaj obiektu | projekt dom-k8 › rodzaj obiektu | projekt dom-kudowa-zdroj › rodzaj obiektu | projekt dom-bialy-kosciol › rodzaj obiektu	Dom jednorodzinny		
+415a8d2b	15 Projekty (treść z danych)	projekt dom-sleza › miejsce	gmina Kobierzyce		
+957ba527	15 Projekty (treść z danych)	projekt dom-sleza › nagłówek rzutu | projekt dom-nowy-sacz › nagłówek rzutu | projekt dom-cotto-oborniki › nagłówek rzutu | projekt dom-pireneje › nagłówek rzutu | projekt mieszk-osiedle-wroclaw-lesnica › nagłówek rzutu | widok proces › wyniki	Rzuty kondygnacji		
+21747a94	15 Projekty (treść z danych)	projekt dom-sleza › wzorzec liczbowy (ok. przed liczbą) | projekt dom-nowy-sacz › wzorzec liczbowy (ok. przed liczbą) | projekt dom-parterowy-nowy-sacz › wzorzec liczbowy (ok. przed liczbą) | projekt dom-woodgood-trzcinsko › wzorzec liczbowy (ok. przed liczbą) | projekt dom-woodgood-h2026 › wzorzec liczbowy (ok. przed liczbą) | projekt dom-k2-wierzbice › wzorzec liczbowy (ok. przed liczbą) | projekt dom-woodgood-h2122 › wzorzec liczbowy (ok. przed liczbą) | projekt dom-wroclaw-biskupin › wzorzec liczbowy (ok. przed liczbą) | projekt dom-h010-mrozow › wzorzec liczbowy (ok. przed liczbą) | projekt dom-czerna › wzorzec liczbowy (ok. przed liczbą) | wspólne › wzorzec liczbowy (ok. przed liczbą)	ok.		
+328f8376	15 Projekty (treść z danych)	projekt dom-sleza › rzut: pozycja | projekt dom-nowy-sacz › rzut: pozycja | projekt dom-parterowy-nowy-sacz › rzut: pozycja | projekt dom-woodgood-trzcinsko › rzut: pozycja | projekt dom-k2-wierzbice › rzut: pozycja | projekt dom-wroclaw-biskupin › rzut: pozycja | projekt dom-pireneje › rzut: pozycja	Parter		
+2a5ad8de	15 Projekty (treść z danych)	projekt dom-sleza › rzut: pozycja | projekt dom-nowy-sacz › rzut: pozycja | projekt dom-wroclaw-biskupin › rzut: pozycja	Piętro		
+ca6097ee	15 Projekty (treść z danych)	projekt dom-nowy-sacz › tytuł	Dom w Nowym Sączu		
+cb080507	15 Projekty (treść z danych)	projekt dom-nowy-sacz › miejsce | projekt dom-parterowy-nowy-sacz › miejsce	Nowy Sącz, osiedle Sączne Wzgórze		
+cc32feaf	15 Projekty (treść z danych)	projekt dom-nowy-sacz › opis	Koncepcja domu jednorodzinnego na osiedlu Sączne Wzgórze w Nowym Sączu: dwie białe bryły z dwuspadowymi dachami w grafitowej blasze, połączone niższym łącznikiem. Od ogrodu przeszklone szczyty i drewniana pergola z zasłonami otwierają salon na taras, od ulicy dom zamyka się prostą elewacją z drewnianymi akcentami.		
+4113706e	15 Projekty (treść z danych)	projekt dom-nowy-sacz › rzut: powierzchnia	ok. 39 m² + antresola ok. 5 m²		
+f18f0b4a	15 Projekty (treść z danych)	projekt dom-nowy-sacz › rzut: pozycja | projekt dom-parterowy-nowy-sacz › rzut: pozycja | projekt dom-woodgood-h2026 › rzut: pozycja	Garaż		
+4e528fb2	15 Projekty (treść z danych)	projekt dom-parterowy-nowy-sacz › tytuł	Dom parterowy w Nowym Sączu		
+382ca2e4	15 Projekty (treść z danych)	projekt dom-parterowy-nowy-sacz › nagłówek rzutu | projekt dom-woodgood-d1 › nagłówek rzutu | projekt dom-woodgood-h2026 › nagłówek rzutu | projekt dom-woodgood-h2122 › nagłówek rzutu | projekt dom-w-trzcinsku › nagłówek rzutu | projekt dom-czerna › nagłówek rzutu | projekt dom-pat-ostrow › nagłówek rzutu	Rzut parteru		
+7fe715f4	15 Projekty (treść z danych)	projekt dom-parterowy-nowy-sacz › opis	Koncepcja parterowego domu na osiedlu Sączne Wzgórze w Nowym Sączu, obok Domu w Nowym Sączu. Niska, płaska bryła w bieli łączy się z grafitowym skrzydłem pod dwuspadowym dachem; wejście prowadzi przez zielone patio za ekranem z drewnianych lameli, a salon wychodzi pod drewnianą pergolą na taras i ogród.		
+131b992c	15 Projekty (treść z danych)	projekt dom-woodgood-d1 › tytuł	WoodGood GOOD HOUSE I 0412 – dom modułowy		
+8bad5035	15 Projekty (treść z danych)	projekt dom-woodgood-d1 › rodzaj obiektu	Dom modułowy rekreacyjny		
+857a8276	15 Projekty (treść z danych)	projekt dom-woodgood-d1 › opis	Pierwszy modułowy dom WoodGood – prosta bryła z dwuspadowym dachem i cofniętym szczytem w drewnianej ramie, konstrukcja CLT, 38,5 m² powierzchni użytkowej (ok. 48 m² zabudowy). Moduł bazowy systemu WoodGood Family: dołączane łącznikami moduły tworzą domy różnej wielkości i o różnym układzie.		
+22a7e637	15 Projekty (treść z danych)	projekt dom-woodgood-i0307 › tytuł	WoodGood I-0307 – mały dom		
+61da43f7	15 Projekty (treść z danych)	projekt dom-woodgood-i0307 › rodzaj obiektu	Mały dom z CLT		
+d875fc93	15 Projekty (treść z danych)	projekt dom-woodgood-i0307 › nagłówek rzutu | strona projektu	Rzut		
+5756b6d5	15 Projekty (treść z danych)	projekt dom-woodgood-i0307 › opis	Mały dom z CLT o powierzchni 18,5 m², w obrysie ok. 3,5 × 7 m. Przeszklony szczyt otwiera wnętrze na taras, a pod dwuspadowym stropem z odsłoniętego CLT mieści się przestrzeń dzienna z kominkiem, łazienka i sypialnia oraz antresola. Czarna elewacja, jasne drewno świerkowe we wnętrzu, a obok stolika ściana wykończona grafitowym kamieniem.		
+f9fcd678	15 Projekty (treść z danych)	projekt dom-woodgood-trzcinsko › tytuł	WoodGood Trzcińsko – zespół domów		
+0525434e	15 Projekty (treść z danych)	projekt dom-woodgood-trzcinsko › rodzaj obiektu	Zespół domów z CLT		
+e68a68a2	15 Projekty (treść z danych)	projekt dom-woodgood-trzcinsko › miejsce | projekt dom-w-trzcinsku › miejsce	Rudawy Janowickie		
+2d46e848	15 Projekty (treść z danych)	projekt dom-woodgood-trzcinsko › nagłówek rzutu	Rzut parteru i poddasza z antresolą – dom referencyjny		
+f827db77	15 Projekty (treść z danych)	projekt dom-woodgood-trzcinsko › opis	Jedenaście domów z CLT na skraju lasu w Rudawach Janowickich. Jeden dom referencyjny – parter z salonem i antresola pod dwuspadowym dachem – powtarzany na kolejnych działkach i osadzany w terenie na własnej rzędnej. Szara, ręcznie formowana cegła, pionowe ciemne deski i dach z blachy na rąbek; we wnętrzach odsłonięte płyty CLT ścian, stropów i dachu.		
+e23103bd	15 Projekty (treść z danych)	projekt dom-woodgood-trzcinsko › rzut: pozycja	Antresola (poddasze)		
+9ef6d11f	15 Projekty (treść z danych)	projekt dom-woodgood-h2026 › tytuł	WoodGood H 2026 – dom parterowy		
+70253faf	15 Projekty (treść z danych)	projekt dom-woodgood-h2026 › rodzaj obiektu	Dom parterowy z CLT		
+73b63c32	15 Projekty (treść z danych)	projekt dom-woodgood-h2026 › opis	Parterowy dom z CLT z garażem, typ H o wymiarach 20,24 × 26,13 m. Duża strefa dzienna z kuchnią otwiera się na taras pod pergolą; trzy sypialnie, gabinet i skrzydło gospodarcze z garażem na dwa auta. Ciemna cegła, jasny tynk i drewniane lamele, a we wnętrzach odsłonięte CLT ścian i stropów.		
+640a7ba2	15 Projekty (treść z danych)	projekt dom-woodgood-h2026 › rzut: pozycja | projekt dom-woodgood-h2122 › rzut: pozycja | menu i filtry	Dom		
+0f930ab7	15 Projekty (treść z danych)	projekt dom-k2-wierzbice › tytuł	WoodGood H 0913 – dom w Wierzbicach		
+94b85d6d	15 Projekty (treść z danych)	projekt dom-k2-wierzbice › rodzaj obiektu	Dom z CLT z poddaszem		
+d318eec0	15 Projekty (treść z danych)	projekt dom-k2-wierzbice › miejsce | projekt dom-woodgood-h2122 › miejsce	Wierzbice		
+40b379bb	15 Projekty (treść z danych)	projekt dom-k2-wierzbice › nagłówek rzutu	Rzuty parteru, poddasza i budynku gospodarczego		
+6595a033	15 Projekty (treść z danych)	projekt dom-k2-wierzbice › opis	Dom z CLT o wymiarach 9,26 × 13,21 m: dwa dwuspadowe szczyty z białej cegły połączone niższym łącznikiem, drewniane pasy między oknami i blacha na rąbek. Na parterze strefa dzienna z kuchnią i wyjściem na taras oraz sypialnia z łazienką i gabinet, na poddaszu dwa małe pokoje. Obok drewniany budynek gospodarczy z garażem.		
+be411f73	15 Projekty (treść z danych)	projekt dom-k2-wierzbice › rzut: pozycja | projekt dom-pireneje › rzut: pozycja	Poddasze		
+8170077e	15 Projekty (treść z danych)	projekt dom-k2-wierzbice › rzut: pozycja | projekt dom-woodgood-h2122 › rzut: pozycja	Budynek gospodarczy		
+5e0c1f62	15 Projekty (treść z danych)	projekt dom-woodgood-h2122 › tytuł	WoodGood H 2122 – dom zagrodowy		
+00f04fff	15 Projekty (treść z danych)	projekt dom-woodgood-h2122 › rodzaj obiektu	Dom zagrodowy z CLT		
+6cf401c7	15 Projekty (treść z danych)	projekt dom-woodgood-h2122 › powierzchnia użytkowa	ok. 200 m² + antresole		
+e6b9f09e	15 Projekty (treść z danych)	projekt dom-woodgood-h2122 › opis	Dom z CLT na planie litery H, 21,15 × 22,18 m: skrzydło dzienne z kuchnią i salonem, skrzydło pokoi dzieci z antresolami i skrzydło rodziców z gabinetem, między nimi osłonięte tarasy. Cały dom w pionowej klepce z wyblakłego drewna opalanego, dach z ciemnej blachy na rąbek. Obok budynek gospodarczy z garażem.		
+ac866d29	15 Projekty (treść z danych)	projekt dom-chwalowice › tytuł	Dom w Chwałowicach		
+463a164a	15 Projekty (treść z danych)	projekt dom-wroclaw-biskupin › tytuł	Dom na Biskupinie		
+41a5ffa9	15 Projekty (treść z danych)	projekt dom-wroclaw-biskupin › miejsce	Wrocław, Biskupin		
+c84a8695	15 Projekty (treść z danych)	projekt dom-wroclaw-biskupin › rzut: pozycja	II piętro		
+65566a46	15 Projekty (treść z danych)	projekt dom-wilczyce › tytuł	Dom w Wilczycach		
+ac53bba1	15 Projekty (treść z danych)	projekt dom-wilczyce › miejsce	Wilczyce		
+51f0d7bd	15 Projekty (treść z danych)	projekt dom-w-trzcinsku › tytuł	Dom w Trzcińsku		
+cddb507d	15 Projekty (treść z danych)	projekt dom-h010-mrozow › tytuł	Dom w Mrozowie		
+d04b0648	15 Projekty (treść z danych)	projekt dom-h010-mrozow › miejsce	gmina Miękinia		
+92dd4f87	15 Projekty (treść z danych)	projekt dom-k7 › tytuł	Dom K7		
+622b8d2a	15 Projekty (treść z danych)	projekt dom-k7 › nagłówek galerii | wspólne	Realizacja		
+1e5ce158	15 Projekty (treść z danych)	projekt dom-k7 › nagłówek galerii	Wizualizacje 2008		
+8e2f65eb	15 Projekty (treść z danych)	projekt dom-k8 › tytuł	Dom K8		
+38b51589	15 Projekty (treść z danych)	projekt dom-kudowa-zdroj › tytuł	Dom w Kudowie-Zdroju		
+ccf9fc66	15 Projekty (treść z danych)	projekt dom-kudowa-zdroj › miejsce	Kudowa-Zdrój		
+62da88e9	15 Projekty (treść z danych)	projekt dom-bialy-kosciol › tytuł	Dom w Białym Kościele		
+9dd074f5	15 Projekty (treść z danych)	projekt dom-czerna › tytuł	Dom z CLT w Czernej		
+ab956547	15 Projekty (treść z danych)	projekt dom-ostrow › tytuł	Dom w Ostrowie		
+4db932b3	15 Projekty (treść z danych)	projekt dom-cotto-oborniki › tytuł	Dom C-O-T-T-O		
+dc63aab3	15 Projekty (treść z danych)	projekt dom-cotto-oborniki › miejsce	Oborniki Śląskie		
+50d1d7c3	15 Projekty (treść z danych)	projekt dom-cotto-oborniki › autorzy | projekt dom-pat-ostrow › autorzy	Klementyna Kopczyńska‑Kłopocka	=	bez zmian (nazwisko / adres / nazwa własna)
+babf72a9	15 Projekty (treść z danych)	projekt dom-cotto-oborniki › autorzy | projekt dom-pat-ostrow › autorzy | projekt hotel-brzeg › zdjęcia (autor)	Grzegorz Kłopocki	=	bez zmian (nazwisko / adres / nazwa własna)
+2b410081	15 Projekty (treść z danych)	projekt dom-cotto-oborniki › autorzy | projekt dom-pat-ostrow › autorzy	Ewa Bryniak	=	bez zmian (nazwisko / adres / nazwa własna)
+d7e1dd7a	15 Projekty (treść z danych)	projekt dom-cotto-oborniki › opis	Dom jednorodzinny z poddaszem użytkowym o powierzchni ok. 190 m². III nagroda w konkursie „Dom ceramiczny z poddaszem użytkowym” 2003/2004.		
+521360be	15 Projekty (treść z danych)	projekt dom-pat-ostrow › tytuł	Dom P-A-T		
+4a555dfd	15 Projekty (treść z danych)	projekt dom-pat-ostrow › miejsce | projekt wnetrze-piano-caffe-ostrow › miejsce | projekt design-branding-language-tourism › miejsce	Ostrów Wielkopolski		
+6d5b366b	15 Projekty (treść z danych)	projekt dom-pat-ostrow › opis	Parterowy dom jednorodzinny z atrium, o powierzchni użytkowej 161,2 m² bez garażu (wg katalogu „DOMY – Złote projekty 2004”, Murator). Projekt wyróżniony w konkursie „Dom ceramiczny z poddaszem użytkowym”.		
+31d909f9	15 Projekty (treść z danych)	projekt dom-wilk-wilkszyn › tytuł	Dom W-I-L-K		
+3f3c1f5e	15 Projekty (treść z danych)	projekt dom-wilk-wilkszyn › miejsce | widok kontakt › =nazwa własna	Wilkszyn		
+d4df3d8e	15 Projekty (treść z danych)	projekt dom-wilk-wilkszyn › opis	Dom jednorodzinny dwukondygnacyjny o powierzchni użytkowej ok. 120 m². Pierwsza zrealizowana praca pracowni, 1998.		
+7b9bcb24	15 Projekty (treść z danych)	projekt dom-pireneje › tytuł	WoodGood Pireneje – domy weekendowo-całoroczne		
+df978b66	15 Projekty (treść z danych)	projekt dom-pireneje › rodzaj obiektu	Domy weekendowo-całoroczne z CLT		
+95e020d6	15 Projekty (treść z danych)	projekt dom-pireneje › miejsce	Saillagouse, Francja		
+cff1ee33	15 Projekty (treść z danych)	projekt dom-pireneje › rok (dopisek)	2026 – katalog WoodGood		
+08f5e1c8	15 Projekty (treść z danych)	projekt dom-pireneje › autorzy | projekt wnetrze-mieszkanie-rondo › autorzy | projekt design-fotel-woodstuff › autorzy | projekt kom-fort-warszawa › autorzy | projekt design-lawka-woodstuff › autorzy | projekt design-publikacja-bizneshotel-2015 › autorzy | strona projektu › autorzy	architekt Grzegorz Kłopocki		
+25ec5b81	15 Projekty (treść z danych)	projekt dom-pireneje › autorzy | projekt wnetrze-mieszkanie-rondo › autorzy | projekt kom-biurowiec-wroclaw › autorzy | projekt kom-fort-warszawa › autorzy | projekt design-publikacja-bizneshotel-2015 › autorzy | strona projektu › autorzy	architekt Klementyna Kopczyńska‑Kłopocka		
+ea6c02ba	15 Projekty (treść z danych)	projekt dom-pireneje › autorzy	architekt Monika Przychodzińska		
+3f4d7d3c	15 Projekty (treść z danych)	projekt dom-pireneje › opis	Dwa domy weekendowo-całoroczne połączone wiatą, na łagodnym stoku w Cerdanyi we francuskich Pirenejach, z widokiem na dolinę i ośnieżone szczyty. Proste bryły pod stromym dwuspadowym dachem z ciemnego łupka. Efekt jasnego betonu architektonicznego na elewacji zestawiony z łupanym kamieniem, drewniane okna i tarasy z desek. Na parterze strefa dzienna z kuchnią, otwarta nad stołem aż pod połać dachu; na poddaszu dwa pokoje i łazienka. Projekt z 2011 roku, w 2026 roku opracowany przez autorów na nowo dla katalogu WoodGood. We wnętrzach dobrze widać płyty CLT ścian i dachu.		
+52678a16	15 Projekty (treść z danych)	projekt mieszk-osiedle-wroclaw-lesnica › tytuł	Osiedle UNILIVING Leśnica		
+b414f95b	15 Projekty (treść z danych)	projekt mieszk-osiedle-wroclaw-lesnica › rodzaj obiektu | projekt mieszk-osiedle-saczne-wzgorze › rodzaj obiektu | projekt mieszk-apartamenty-szczytna › rodzaj obiektu | projekt mieszk-ostroda-szeregowce › rodzaj obiektu | projekt mieszk-ostroda-zespol › rodzaj obiektu | projekt mieszk-ostroda-domy › rodzaj obiektu | menu i filtry	Zabudowa mieszkaniowa		
+94efa2ad	15 Projekty (treść z danych)	projekt mieszk-osiedle-wroclaw-lesnica › miejsce	Wrocław-Leśnica		
+87cc53e6	15 Projekty (treść z danych)	projekt mieszk-osiedle-wroclaw-lesnica › opis	Osiedle czterech domów jednorodzinnych w zabudowie bliźniaczej we Wrocławiu-Leśnicy, zaprojektowane dla inwestora UNIBLOK. Koncepcja powstała w 2021 roku, projekt budowlany w 2021, projekt techniczny w 2023, a realizacja trwała w latach 2023–2024. Proste, jasne bryły o płaskich dachach łączą biały tynk z grafitowymi i drewnianymi akcentami; domy rozdziela wspólny dziedziniec z brukowanym dojazdem. Zdjęcia z realizacji, wizualizacje zewnętrzne z 2021 roku i wizualizacje wnętrz z 2022 roku.		
+dc7ef710	15 Projekty (treść z danych)	projekt mieszk-osiedle-wroclaw-lesnica › nagłówek galerii | projekt mieszk-osiedle-saczne-wzgorze › nagłówek galerii	Osiedle		
+d7381542	15 Projekty (treść z danych)	projekt mieszk-osiedle-wroclaw-lesnica › nagłówek galerii | menu i filtry | widok media | prerender › noscript	Wnętrza		
+9e4e15d0	15 Projekty (treść z danych)	projekt mieszk-osiedle-saczne-wzgorze › tytuł | widok filmy	Osiedle RTCK – Sączne Wzgórze		
+d1f90fe4	15 Projekty (treść z danych)	projekt mieszk-osiedle-saczne-wzgorze › miejsce | widok filmy	Nowy Sącz		
+8952b477	15 Projekty (treść z danych)	projekt mieszk-osiedle-saczne-wzgorze › opis	Koncepcja osiedla domów w zabudowie bliźniaczej na wzgórzu w Nowym Sączu. Wychodzi z przekonania, że architektura to przede wszystkim relacje: nie tylko między bryłami i materiałami, nie tylko między człowiekiem a przestrzenią, ale między ludźmi, którzy w tej przestrzeni żyją.		
+f57a3d39	15 Projekty (treść z danych)	projekt mieszk-osiedle-saczne-wzgorze › opis	Dlatego między domami nie ma klasycznej ulicy z krawężnikami, która dzieli sąsiadów. Wspólna przestrzeń jest zaprojektowana dla tempa pieszego, około 5 km/h, a samochód wjeżdża tu na prawach pieszego. Drogi mieszkańców się krzyżują: przy spacerze z psem, w drodze do domu, przy ławce, przy której można się zatrzymać i porozmawiać. W środku osiedla jest zielona strefa wspólna ze schodkowym placem przy ognisku, placem zabaw i siłownią plenerową.		
+bb391a13	15 Projekty (treść z danych)	projekt mieszk-osiedle-saczne-wzgorze › opis	Domy mają taką wielkość, jakiej potrzeba – nie są ani za duże, ani za małe – żeby rodzina była blisko siebie, a czas, pieniądze i energia nie szły na utrzymanie nadmiaru. Trzy typy bliźniaków (mały, średni i duży) mają jasne elewacje, dwuspadowe dachy, drewniane akcenty i własne ogrody. Na tym osiedlu powstały też koncepcje Domu w Nowym Sączu i Domu parterowego.		
+bb29e9d7	15 Projekty (treść z danych)	projekt mieszk-osiedle-saczne-wzgorze › nagłówek galerii	Bliźniak duży		
+3b6a4216	15 Projekty (treść z danych)	projekt mieszk-osiedle-saczne-wzgorze › nagłówek galerii	Bliźniak mały		
+3b9619fc	15 Projekty (treść z danych)	projekt mieszk-osiedle-saczne-wzgorze › nagłówek galerii	Bliźniak średni		
+0eb8fe69	15 Projekty (treść z danych)	projekt mieszk-osiedle-saczne-wzgorze › nagłówek galerii	Strefa wspólna · ognisko, plac zabaw, siłownia plenerowa		
+95dace8f	15 Projekty (treść z danych)	projekt mieszk-osiedle-saczne-wzgorze › link	Rozmowa o osiedlu – videocast RTCK z Grzegorzem Kłopockim (YouTube)		
+5217fd9a	15 Projekty (treść z danych)	projekt mieszk-osiedle-saczne-wzgorze › link	Film z wizualizacją osiedla (Vimeo)		
+1fe88025	15 Projekty (treść z danych)	projekt mieszk-apartamenty-szczytna › tytuł	Apartamenty w Szczytnej		
+82c8e3f6	15 Projekty (treść z danych)	projekt mieszk-apartamenty-szczytna › miejsce	Szczytna		
+27c957c7	15 Projekty (treść z danych)	projekt mieszk-ostroda-szeregowce › tytuł	Domy szeregowe w Ostródzie		
+37b045b8	15 Projekty (treść z danych)	projekt mieszk-ostroda-szeregowce › miejsce | projekt mieszk-ostroda-zespol › miejsce | projekt mieszk-ostroda-domy › miejsce	Ostróda		
+a7c10e94	15 Projekty (treść z danych)	projekt mieszk-ostroda-zespol › tytuł	Zespół domów w Ostródzie		
+c97dece4	15 Projekty (treść z danych)	projekt mieszk-ostroda-domy › tytuł	Domy w Ostródzie		
+93cd2aa2	15 Projekty (treść z danych)	projekt hotel-brzeg › tytuł	Hotel w Brzegu		
+9c4ba7d0	15 Projekty (treść z danych)	projekt hotel-brzeg › rodzaj obiektu | projekt hotel-scandic › rodzaj obiektu | projekt kom-akademia-konska › rodzaj obiektu | projekt hotel-holiday-inn-express › rodzaj obiektu | projekt hotel-radisson-warszawa › rodzaj obiektu	Hotel		
+1f440436	15 Projekty (treść z danych)	projekt hotel-brzeg › miejsce	Brzeg		
+227a24ea	15 Projekty (treść z danych)	projekt hotel-brzeg › nagłówek galerii	Realizacja · zdjęcia 2015		
+406d84f2	15 Projekty (treść z danych)	projekt hotel-brzeg › nagłówek galerii	Projekt · wizualizacja recepcji		
+39a2587c	15 Projekty (treść z danych)	projekt hotel-scandic › tytuł	Hotel Scandic		
+9e503472	15 Projekty (treść z danych)	projekt hotel-scandic › zakres | projekt hotel-holiday-inn-express › zakres | projekt hotel-radisson-warszawa › zakres	projekt wnętrz		
+db22efca	15 Projekty (treść z danych)	projekt hotel-scandic › opis	Projekt wnętrz hotelu sieci Scandic. Autorzy odpowiadali za projekt wnętrz; marka i standardy należą do operatora sieci.		
+a12cf70f	15 Projekty (treść z danych)	projekt kom-akademia-konska › tytuł	Akademia Końska		
+a96f7945	15 Projekty (treść z danych)	projekt kom-akademia-konska › miejsce | projekt design-branding-akademia › miejsce	Kuraszków		
+fa1dafc1	15 Projekty (treść z danych)	projekt hotel-holiday-inn-express › tytuł	Hotel Holiday Inn Express		
+aa0a2fa5	15 Projekty (treść z danych)	projekt hotel-holiday-inn-express › miejsce | projekt wnetrze-angel-river › miejsce | projekt wnetrze-mieszkanie-rondo › miejsce | projekt wnetrze-dom-magnoliowa › miejsce | projekt wnetrze-mieszkanie-wroclaw-2008 › miejsce | projekt wnetrze-studio-wroclaw-2007 › miejsce | projekt wnetrze-hol-nowa-manufaktura › miejsce | projekt kom-biurowiec-wroclaw › miejsce | projekt design-branding-neodomi › miejsce | projekt design-branding-woodgood › miejsce | projekt design-gazeta-cermagia › miejsce	Wrocław		
+5e618f23	15 Projekty (treść z danych)	projekt hotel-holiday-inn-express › opis	Projekt wnętrz hotelu sieci Holiday Inn Express we Wrocławiu. Autorzy odpowiadali za projekt wnętrz; marka i standardy należą do operatora sieci.		
+3aa0f1ee	15 Projekty (treść z danych)	projekt hotel-radisson-warszawa › tytuł	Hotel Radisson		
+cba9c23b	15 Projekty (treść z danych)	projekt hotel-radisson-warszawa › miejsce | projekt wnetrze-mieszkanie-warszawa-2017 › miejsce | projekt wnetrze-dom-warszawa › miejsce | projekt kom-fort-warszawa › miejsce	Warszawa		
+94b9ae22	15 Projekty (treść z danych)	projekt hotel-radisson-warszawa › opis	Projekt wnętrz hotelu sieci Radisson w Warszawie. Autorzy odpowiadali za projekt wnętrz; marka i standardy należą do operatora sieci.		
+90fd732b	15 Projekty (treść z danych)	projekt wnetrze-poznan-jezyce › tytuł	Mieszkanie na Jeżycach		
+5c115cf7	15 Projekty (treść z danych)	projekt wnetrze-poznan-jezyce › rodzaj obiektu | projekt wnetrze-angel-river › rodzaj obiektu | projekt wnetrze-mieszkanie-rondo › rodzaj obiektu | projekt wnetrze-mieszkanie-poznan-2022 › rodzaj obiektu | projekt wnetrze-loft-radomsko-2022 › rodzaj obiektu | projekt wnetrze-mieszkanie-warszawa-2017 › rodzaj obiektu | projekt wnetrze-dom-magnoliowa › rodzaj obiektu | projekt wnetrze-dom-warszawa › rodzaj obiektu | projekt wnetrze-wroclaw-borek › rodzaj obiektu | projekt wnetrze-wroclaw-nadodrze › rodzaj obiektu | projekt wnetrze-mieszkanie-wroclaw-2008 › rodzaj obiektu | projekt wnetrze-studio-wroclaw-2007 › rodzaj obiektu	Wnętrze		
+7dbf7b47	15 Projekty (treść z danych)	projekt wnetrze-poznan-jezyce › miejsce	Poznań, Jeżyce		
+d0824ae4	15 Projekty (treść z danych)	projekt wnetrze-poznan-jezyce › zdjęcia (autor)	autorzy projektu		
+ccaf1595	15 Projekty (treść z danych)	projekt wnetrze-poznan-jezyce › opis	Mieszkanie 37 m² na parterze oficyny kamienicy w Poznaniu, podzielone na dwa niezależne lokale bez przestawiania istniejących ścian. Koncepcja otrzymała nominację do nagrody głównej w konkursie Remont Roku 2018 miesięcznika „Murator”, a rok później została zrealizowana. Zachowano surową cegłę kamienicy, częściowo bieloną, ościeża okien wykończono stalową blachą, a nad korytarzem zawieszono antresolę. Drewno ociepla wnętrze, a światło smużące wydobywa fakturę ścian.		
+8177184b	15 Projekty (treść z danych)	projekt wnetrze-poznan-jezyce › nagłówek galerii	Realizacja 2019 · lokal B		
+82394025	15 Projekty (treść z danych)	projekt wnetrze-poznan-jezyce › nagłówek galerii	Realizacja 2019 · lokal A		
+2d8426d7	15 Projekty (treść z danych)	projekt wnetrze-poznan-jezyce › nagłówek galerii	Realizacja 2019 · część wspólna i detale		
+1300edf9	15 Projekty (treść z danych)	projekt wnetrze-poznan-jezyce › nagłówek galerii	Koncepcja konkursowa · 2018 · nominacja do nagrody głównej w konkursie Remont Roku 2018		
+4673235b	15 Projekty (treść z danych)	projekt wnetrze-angel-river › tytuł	Apartament Angel River		
+447a8c37	15 Projekty (treść z danych)	projekt wnetrze-angel-river › zdjęcia (autor)	materiały inwestora, publikowane za zgodą		
+882dbcee	15 Projekty (treść z danych)	projekt wnetrze-angel-river › opis	Apartament wysoko nad Wrocławiem, w budynku Angel River, z widokiem na panoramę miasta. Przez całe mieszkanie prowadzi jasny dąb ułożony w jodełkę francuską, ściany dzielą klasyczne ramy sztukaterii, a płyty o wyrazistym, marmurowym użyleniu budują wyspę kuchenną i łazienki. W strefie dziennej centralne miejsce zajmuje przeszklona winiarnia w czarnych stalowych ramach. Sypialnie otulają tapicerowane wezgłowia na całą ścianę, a mosiężne detale spinają wnętrze w spokojną, elegancką całość.		
+42c1bb36	15 Projekty (treść z danych)	projekt wnetrze-angel-river › nagłówek galerii	Strefa dzienna · salon, kuchnia, winiarnia		
+1bb48448	15 Projekty (treść z danych)	projekt wnetrze-angel-river › nagłówek galerii	Strefa nocna · sypialnie i łazienki		
+dc56d1c5	15 Projekty (treść z danych)	projekt wnetrze-angel-river › nagłówek galerii	Z realizacji · salon, kuchnia, jadalnia, winiarnia		
+365fba2c	15 Projekty (treść z danych)	projekt wnetrze-angel-river › nagłówek galerii	Z realizacji · sypialnie, łazienka, pralnia		
+3ae3f937	15 Projekty (treść z danych)	projekt wnetrze-angel-river › nagłówek galerii	Z realizacji · pokoje dziecięce		
+a9674cac	15 Projekty (treść z danych)	projekt wnetrze-angel-river › nagłówek galerii	Z realizacji · taras		
+499cd051	15 Projekty (treść z danych)	projekt wnetrze-mieszkanie-rondo › tytuł	Mieszkanie Rondo		
+9fa6c457	15 Projekty (treść z danych)	projekt wnetrze-mieszkanie-rondo › opis	Mieszkanie w kamienicy, w którym klasyczna oprawa – ramowe sztukaterie na ścianach i dębowa jodełka na podłodze – spotyka się z wyrazistym kolorem: grafitowo-granatowymi ścianami holu i gabinetu, granatowymi regałami i morelowymi drzwiami. Sercem mieszkania jest kuchnia ze spiekiem o mocnym żyłkowaniu i długim stołem otoczonym giętymi krzesłami Thonet.		
+6fad556b	15 Projekty (treść z danych)	projekt wnetrze-mieszkanie-poznan-2022 › tytuł	Mieszkanie w Poznaniu		
+0c267d1e	15 Projekty (treść z danych)	projekt wnetrze-mieszkanie-poznan-2022 › miejsce	Poznań, Centrum		
+309f49aa	15 Projekty (treść z danych)	projekt wnetrze-mieszkanie-poznan-2022 › opis	Projekt wnętrz mieszkania w Poznaniu. Strefę dzienną z kuchnią i jadalnią porządkuje czarny kamień ze złotymi żyłami zestawiony z jasnym marmurem, tynkiem w odcieniu betonu i dębową jodełką. Metal w satynowym niklu, pluszowe tkaniny i oszczędne dekoracje nadają wnętrzu powściągliwy, elegancki charakter. W mieszkaniu są też gabinet, dwa pokoje dziecięce ze ścianką wspinaczkową i antresolą, łazienki w marmurze oraz sypialnia z tapicerowaną ścianą.		
+10c80d1d	15 Projekty (treść z danych)	projekt wnetrze-loft-radomsko-2022 › tytuł	Mieszkanie loftowe w Radomsku		
+8fea4ff0	15 Projekty (treść z danych)	projekt wnetrze-loft-radomsko-2022 › miejsce	Radomsko		
+2f785e4e	15 Projekty (treść z danych)	projekt wnetrze-loft-radomsko-2022 › opis	Narożne mieszkanie w loftach dawnej fabryki mebli. Surowy beton stropów i podciągów oraz stara cegła zostały odsłonięte, a ciepło wnoszą dębowa jodełka, jasne drewno mebli i miękkie tkaniny. Otwarta strefa dzienna z kuchnią i jadalnią, gabinet, dwie sypialnie oraz łazienki w betonie z drewnianą jodełką na ścianach; czarny metal porządkuje całość.		
+75b0a48d	15 Projekty (treść z danych)	projekt wnetrze-mieszkanie-warszawa-2017 › tytuł	Mieszkanie w Warszawie		
+b4e3d6c0	15 Projekty (treść z danych)	projekt wnetrze-mieszkanie-warszawa-2017 › opis	Rodzinne mieszkanie z otwartą strefą dzienną. Biała cegła i ciemny kamień porządkują salon z kuchnią i jadalnią, dąb na podłodze i w zabudowach ociepla wnętrze, a butelkowa zieleń ścian prowadzi przez hol i sypialnię. Linie światła w suficie, czarny metal konsol i lamp oraz łazienki w marmurze i grafitowym kamieniu.		
+a3d756ef	15 Projekty (treść z danych)	projekt wnetrze-dom-magnoliowa › tytuł	Dom Magnoliowa		
+cc30abb9	15 Projekty (treść z danych)	projekt wnetrze-dom-magnoliowa › opis	Wnętrze domu z otwartą strefą dzienną, w której salon, jadalnia i kuchnia tworzą jedną przestrzeń na jasnej dębowej jodełce. Kuchnię buduje grafitowa ściana z czarnym okapem i blat z ciemnego drewna, a strefy porządkują przeszklona szafa, ciemna komoda, ażurowe lampy i kominek przy schodach.		
+95dd07f2	15 Projekty (treść z danych)	projekt wnetrze-dom-warszawa › tytuł	Wnętrza domu w Warszawie		
+d0e19c8e	15 Projekty (treść z danych)	projekt wnetrze-dom-warszawa › opis	Wnętrza domu w zabudowie bliźniaczej w Warszawie. Kuchnię z wyspą i barem porządkują jasne fronty, ciemny blat i drewniane półki, a jodełka z jasnego dębu łączy ją ze strefą wejścia i schodami. Cztery łazienki mają ciepłe, naturalne wykończenie: piaskowy kamień, drewniane fronty i lamele, w jednej z nich zielone płytki ceramiczne.		
+453988fe	15 Projekty (treść z danych)	projekt wnetrze-dom-warszawa › nagłówek galerii | projekt wnetrze-mieszkanie-wroclaw-2008 › nagłówek galerii	Kuchnia		
+b1d37231	15 Projekty (treść z danych)	projekt wnetrze-dom-warszawa › nagłówek galerii	Łazienka 1		
+38e3ef6b	15 Projekty (treść z danych)	projekt wnetrze-dom-warszawa › nagłówek galerii	Łazienka 2		
+9002c1ad	15 Projekty (treść z danych)	projekt wnetrze-dom-warszawa › nagłówek galerii	Łazienka 3		
+68ebf269	15 Projekty (treść z danych)	projekt wnetrze-dom-warszawa › nagłówek galerii	Łazienka 4		
+6bfa9a51	15 Projekty (treść z danych)	projekt wnetrze-wroclaw-borek › tytuł	Wnętrze na Borku		
+c1ebcc4f	15 Projekty (treść z danych)	projekt wnetrze-wroclaw-borek › miejsce	Wrocław, Borek		
+9f42bd42	15 Projekty (treść z danych)	projekt wnetrze-wroclaw-nadodrze › tytuł	Mieszkanie na Nadodrzu		
+56af6fce	15 Projekty (treść z danych)	projekt wnetrze-wroclaw-nadodrze › miejsce	Wrocław, Nadodrze		
+1bd7c2b7	15 Projekty (treść z danych)	projekt wnetrze-wroclaw-nadodrze › opis	Mieszkanie we Wrocławiu z otwartą strefą dzienną: salon, jadalnia i kuchnia tworzą jedną przestrzeń, którą porządkują dwa mocne elementy – słup obłożony drewnianymi kostkami z przekrojów pni i ściana z szarej mozaiki. Biała kuchnia z betonowym fartuchem i czarną ścianą-tablicą, dębowa podłoga, skórzana sofa w kolorze karmelu i lampy na wysięgnikach. Strefę snu oddziela niska ścianka z telewizorem, łazienka utrzymana jest w szarych płytach o fakturze betonu.		
+a5719abd	15 Projekty (treść z danych)	projekt wnetrze-mieszkanie-wroclaw-2008 › tytuł	Mieszkanie we Wrocławiu (VASCO 2008)		
+253b19a2	15 Projekty (treść z danych)	projekt wnetrze-mieszkanie-wroclaw-2008 › opis	Mieszkanie o powierzchni użytkowej 90 m² we Wrocławiu, nagrodzone III nagrodą w konkursie VASCO „Integracja 2008” (producent grzejników). Wnętrze opiera się na ciemnych, grafitowych ścianach i posadzce oraz jasnych, miękkich bryłach siedzisk. Kuchnię od salonu oddziela ruchoma ściana ze szkła i blachy ryflowanej, a pionowe grzejniki stały się elementem kompozycji. Projekt powstał w 2008 roku, realizacja – w 2009.		
+24215794	15 Projekty (treść z danych)	projekt wnetrze-mieszkanie-wroclaw-2008 › nagłówek galerii	Salon		
+320bb1d1	15 Projekty (treść z danych)	projekt wnetrze-mieszkanie-wroclaw-2008 › nagłówek galerii	Łazienka, sypialnia i detale		
+5a6e313c	15 Projekty (treść z danych)	projekt wnetrze-studio-wroclaw-2007 › tytuł	Studio mieszkalne we Wrocławiu		
+d0ebc09a	15 Projekty (treść z danych)	projekt wnetrze-studio-wroclaw-2007 › opis	Mieszkanie-studio o powierzchni użytkowej 45 m² we Wrocławiu, zaprojektowane w 2006 roku i zrealizowane rok później. Jedna przestrzeń łączy strefę dzienną, sypialnię i łazienkę, a o jej charakterze decydują czerwona kamienna ściana, szkło matowe, stal i ciemne okładziny. Strefy rozdzielają przesuwne i szklane przegrody oraz żaluzje, które regulują światło.		
+bf04e788	15 Projekty (treść z danych)	projekt wnetrze-piano-caffe-ostrow › tytuł	Kawiarnia Piano Caffe w Ostrowie Wlkp.		
+7b9e44c8	15 Projekty (treść z danych)	projekt wnetrze-piano-caffe-ostrow › opis	Wnętrze klubowej kawiarni z pubem o powierzchni użytkowej 250 m² w Ostrowie Wielkopolskim. Charakter sali nadaje rzeźbiarska ściana z wygiętych, nachodzących na siebie paneli, oświetlona od dołu ciepłym światłem i barwnymi projekcjami. Ciemna posadzka i drewniane ławy podkreślają nastrój wnętrza, a rośliny i czerwone akcenty światła ocieplają strefę stolików.		
+77928cc8	15 Projekty (treść z danych)	projekt wnetrze-hol-nowa-manufaktura › tytuł	Hol budynku Nowa Manufaktura		
+9576ddcb	15 Projekty (treść z danych)	projekt design-fotel-woodstuff › tytuł	Fotel ogrodowy WOODSTUFF		
+59b03536	15 Projekty (treść z danych)	projekt design-fotel-woodstuff › rodzaj obiektu | projekt design-dystrybutor-4tu › rodzaj obiektu | projekt design-lampa-unic › rodzaj obiektu | projekt design-kabina-tport › rodzaj obiektu | projekt design-slupek-infomat › rodzaj obiektu | projekt design-branding-akademia › rodzaj obiektu | projekt design-logo-simba › rodzaj obiektu | projekt design-branding-hospicjum › rodzaj obiektu | projekt design-branding-neodomi › rodzaj obiektu | projekt design-branding-language-tourism › rodzaj obiektu | projekt design-branding-new-choice-nutrition › rodzaj obiektu | projekt design-branding-woodgood › rodzaj obiektu | prerender › noscript	Design		
+86ea9f3a	15 Projekty (treść z danych)	projekt design-fotel-woodstuff › klient | prerender › noscript	WoodGood		
+d100901a	15 Projekty (treść z danych)	projekt design-fotel-woodstuff › opis	Fotel z serii mebli ogrodowych WOODSTUFF. Projekt: Grzegorz Kłopocki, 2003. Nowa wersja dla marki WoodGood, 2026. Prosta, pochylona bryła w całości z termowanego jesionu – tylko boki są opalane metodą shou sugi ban, matowe i czarne. W bok wpuszczona wkładka ze szczotkowanego aluminium grubości 4 mm z frezowanym logo – jej czoło widać na froncie po obu stronach fotela.		
+72f1f743	15 Projekty (treść z danych)	projekt design-dystrybutor-4tu › tytuł	Dystrybutor paliw 4-TU		
+b6680ee5	15 Projekty (treść z danych)	projekt design-dystrybutor-4tu › klient | projekt design-slupek-infomat › klient	ZAP Petro		
+d7683d6a	15 Projekty (treść z danych)	projekt design-lampa-unic › tytuł	Lampa UNIC		
+149e1daf	15 Projekty (treść z danych)	projekt design-kabina-tport › tytuł	Kabina prysznicowa T-port		
+c5cc9a74	15 Projekty (treść z danych)	projekt design-kabina-tport › opis	Kabina prysznicowa w formie walcowej kolumny z giętego szkła, zamkniętej górnym i dolnym pierścieniem ze szczotkowanej stali. Poziome żebra na szkle są jednocześnie dyszami: wypuszczają wodę i parę, a w suficie kabiny świeci światło. W środku pionowa kolumna natryskowa z deszczownicą i składane siedzisko. Projekt z 2003 roku.		
+4839445f	15 Projekty (treść z danych)	projekt kom-biurowiec-wroclaw › tytuł | projekt kom-biurowiec-wroclaw › rodzaj obiektu	Budynek konferencyjno-biurowy		
+3a093de1	15 Projekty (treść z danych)	projekt kom-biurowiec-wroclaw › autorzy	we współpracy z Impresio		
+e845ee84	15 Projekty (treść z danych)	projekt kom-biurowiec-wroclaw › opis	Koncepcja budynku konferencyjno-biurowego na narożniku dwóch ulic we Wrocławiu. Trzy kondygnacje z ciemnych płyt w nieregularnym rytmie pionowych pasm i okien, przesunięte względem siebie płytkimi uskokami, a nad nimi lekka szklana nadstawka z pomarańczowymi lamelami. Przeszklony parter na smukłych słupach otwiera się na pasy zieleni wzdłuż ulicy.		
+2ad0f9d2	15 Projekty (treść z danych)	projekt kom-olawa › tytuł	Budynek biurowy w Oławie		
+95370ad4	15 Projekty (treść z danych)	projekt kom-olawa › rodzaj obiektu	Budynek biurowy		
+72afe685	15 Projekty (treść z danych)	projekt kom-olawa › miejsce	Oława		
+2e9bcb7f	15 Projekty (treść z danych)	projekt kom-olawa › opis	Wielokondygnacyjny budynek biurowy w Oławie. Biała ramowa siatka elewacji z głęboko osadzonymi oknami i grafitowymi panelami, ułożonymi w swobodnym, nieregularnym rytmie. Pionowy pas klatki schodowej obłożony szarą blachą, wieczorem podświetlany od dołu ciepłym światłem.		
+1aec7208	15 Projekty (treść z danych)	projekt oskp-brzezinka-sredzka › tytuł	Stacja kontroli pojazdów w Brzezince Średzkiej		
+cadcbf28	15 Projekty (treść z danych)	projekt oskp-brzezinka-sredzka › rodzaj obiektu	Stacja kontroli pojazdów		
+b7262ecd	15 Projekty (treść z danych)	projekt oskp-brzezinka-sredzka › miejsce	Brzezinka Średzka		
+8479912e	15 Projekty (treść z danych)	projekt oskp-brzezinka-sredzka › opis	Okręgowa stacja kontroli pojazdów przy drodze w Brzezince Średzkiej. Hala diagnostyczna w grafitowej blasze ryflowanej ma pod daszkami wycięty czerwony pas z bramami – na czerwieni stoją duże szablonowe litery OSKP i numer stacji. Obok, połączony niskim łącznikiem, piętrowy budynek biurowy obłożony ciemną deską w pionie, z szerokimi przeszkleniami.		
+c1626751	15 Projekty (treść z danych)	projekt kom-hala-blonie › tytuł	Hala serwisowa w Błoniach		
+29fda989	15 Projekty (treść z danych)	projekt kom-hala-blonie › rodzaj obiektu	Hala serwisowa z częścią biurową		
+f92b4533	15 Projekty (treść z danych)	projekt kom-hala-blonie › miejsce	Błonia, gmina Miękinia		
+9e18edd5	15 Projekty (treść z danych)	projekt kom-hala-blonie › opis	Hala serwisowo-magazynowa maszyn rolniczych z częścią biurową, na skraju pól w gminie Miękinia. Prosta bryła w grafitowej blasze z pionowym podziałem, szeroki okap nad bramami serwisu i duża supergrafika z szewronów w barwach inwestora, widoczna z daleka od strony drogi. Część biurowa otwiera się na wjazd przeszkleniami, a parking przykrywają wiaty z panelami fotowoltaicznymi. Budynek został wybudowany.		
+e57965f7	15 Projekty (treść z danych)	projekt kom-fort-warszawa › tytuł	Fort		
+4db0337d	15 Projekty (treść z danych)	projekt kom-fort-warszawa › rodzaj obiektu	Obiekt komercyjny		
+5986ae40	15 Projekty (treść z danych)	projekt kom-fort-warszawa › nagłówek rzutu	Rzut parteru – układ funkcjonalny (aranżacja eventowa)		
+2beab409	15 Projekty (treść z danych)	projekt kom-fort-warszawa › autorzy	we współpracy z Grzegorzem Pabjanem (71 Interior Design)		
+1fe1f812	15 Projekty (treść z danych)	projekt kom-fort-warszawa › opis	Fort Traugutta, XIX-wieczne dzieło Twierdzy Warszawskiej, w studium autorów staje się aktywnym muzeum, czyli miejscem wystaw, konferencji, spotkań i gastronomii. Funkcję komercyjną traktują jako narzędzie ochrony zabytku. Chronione elementy stają się ekspozycją: mur Carnota, kanały minerskie, historyczne posadzki i ceglane sklepienia cel. Dziedziniec wieży artyleryjskiej przykrywa lekki szklany dach, tworząc przeszkloną salę wydarzeń, a w kazamatach stają czarne, odwracalne moduły z ekspozycją i zapleczem. Cele pozostają uniwersalne i można je łączyć, otwierać i dowolnie aranżować. Nowe wejście kładką nad fosą i odtworzone nasypy z tarasami widokowymi otwierają fort na otaczający park.		
+6aa4cbea	15 Projekty (treść z danych)	projekt kom-fort-warszawa › nagłówek galerii	Makieta		
+57102294	15 Projekty (treść z danych)	projekt design-slupek-infomat › tytuł	Słupek informacyjny Infomat		
+c9c586d4	15 Projekty (treść z danych)	projekt design-branding-akademia › tytuł	Branding Akademii Kuraszków		
+69aed478	15 Projekty (treść z danych)	projekt design-logo-simba › tytuł	Logo Simba		
+4388f39e	15 Projekty (treść z danych)	projekt design-branding-hospicjum › tytuł	Branding Hospicjum św. Świerada		
+af50ef80	15 Projekty (treść z danych)	projekt design-branding-hospicjum › miejsce	Świdnica		
+a7105dec	15 Projekty (treść z danych)	projekt design-branding-neodomi › tytuł	Branding NEODOMI		
+f2803a59	15 Projekty (treść z danych)	projekt design-branding-language-tourism › tytuł	Branding Language Tourism		
+ff375a5f	15 Projekty (treść z danych)	projekt design-branding-new-choice-nutrition › tytuł	Branding New Choice Nutrition		
+8809c5c4	15 Projekty (treść z danych)	projekt design-branding-new-choice-nutrition › miejsce	Manlius, USA		
+9d94a06c	15 Projekty (treść z danych)	projekt design-branding-woodgood › tytuł	Branding WoodGood		
+a356c060	15 Projekty (treść z danych)	projekt design-branding-woodgood › autorzy | widok zespol › imię i tytuł	Hanna Kłopocka	=	bez zmian (nazwisko / adres / nazwa własna)
+2c7db4c1	15 Projekty (treść z danych)	projekt design-branding-siente › tytuł	Branding Siente		
+9701e1bc	15 Projekty (treść z danych)	projekt design-lawka-woodstuff › tytuł	Ławka WOODSTUFF		
+e7044d8f	15 Projekty (treść z danych)	projekt design-lawka-woodstuff › opis	Ławka z serii mebli drewnianych WOODSTUFF na taras i do ogrodu, projekt z 2003 roku. Dwie pochylone, skośnie ścięte podpory niosą masywne drewniane siedzisko; z każdej strony bryła wygląda inaczej. Projekt powstał jako koncepcja, pokazana na wizualizacjach. Z tej samej serii pochodzi fotel WOODSTUFF.		
+e8fc4976	15 Projekty (treść z danych)	projekt design-hoker-czair › tytuł	Hoker CZAIR		
+d178d889	15 Projekty (treść z danych)	projekt design-hoker-czair › opis	Hoker do pubu z 2002 roku. Siedzisko w formie drewnianego bloku unosi się na smukłej, falującej ramie z gęsto ułożonych cienkich poprzeczek, które tworzą lekką, ażurową bryłę. Projekt pozostał na etapie koncepcji, pokazanej na wizualizacjach.		
+2543ae83	15 Projekty (treść z danych)	projekt design-gazeta-cermagia › tytuł	Gazetka CERMAGIA dla firmy Cermag		
+08d918cc	15 Projekty (treść z danych)	projekt design-gazeta-cermagia › klient	Cermag Wrocław		
+1687d3a0	15 Projekty (treść z danych)	projekt design-gazeta-cermagia › opis	Kwartalnik reklamowy „cermagIA – idee, aktualności” dla klientów wrocławskiej firmy Cermag, sprzedawcy płytek, armatury i wyposażenia łazienek; pokazany numer 11/2004. Układ graficzny obejmuje okładkę z logotypem pisma, rozkładówki z kolekcjami płytek, mozaik i umywalek oraz ulotki z listą salonów sprzedaży. Kolorystyka opiera się na grafitowej czerni, pomarańczu i bieli. Prezentowane są projekty stron, nie zdjęcia druku.		
+aebc30d8	15 Projekty (treść z danych)	projekt design-branding-marketing-lab › tytuł	Branding Marketing Lab		
+67ccf0b1	15 Projekty (treść z danych)	projekt design-branding-marketing-lab › klient	Marketing Lab		
+a25e76d8	15 Projekty (treść z danych)	projekt design-branding-marketing-lab › opis	Znak i materiały reklamowe laboratorium badań marketingowych Marketing Lab. W logotypie płomień świecy wieńczy literę „i” w słowie „marketing”; znak ma postać zwartego napisu „marketinglab”. Plansze pokazują okładkę materiału informacyjnego z mostem podwieszonym na tle nieba, papier firmowy i wizytówki.		
+91c142d0	15 Projekty (treść z danych)	projekt design-publikacja-bizneshotel-2015 › tytuł	Publikacja bizneshotel – HOTELSRECOVERY concept		
+33c1efd4	15 Projekty (treść z danych)	projekt design-publikacja-bizneshotel-2015 › autorzy	architekt Alicja Homik		
+911baa41	15 Projekty (treść z danych)	projekt design-publikacja-bizneshotel-2015 › opis	Nasz artykuł ukazał się w dziale Trends & Design pisma „bizneshotel – pismo menedżerów hoteli”, nr 3(9)/2015 (maj–czerwiec), na stronach 10–12. Opisujemy w nim koncept HOTELSRECOVERY, grę słów z czterech części: HOTELS, R (ARE), ECO i VERY. Hotel jest w niej miejscem relacji i życia, a nie tylko designu, a detal ma wejść w relację z użytkownikiem. Projektując, uwzględniamy proksemikę: dystans publiczny, społeczny, osobisty i intymny. Koncept rozwijamy do dziś w kolejnych opracowaniach HOTELSRECOVERY i SPACESRECOVERY.		
+bdb79e25	16 Polityka prywatności	polityka prywatności › title	Polityka prywatności – Metafora Architekci		
+6da36eb6	16 Polityka prywatności	polityka prywatności › p	Obowiązuje od 6 grudnia 2026 r.		
+4421c65e	16 Polityka prywatności	polityka prywatności › h2	1. Administrator		
+5c62e28b	16 Polityka prywatności	polityka prywatności › p	Administratorem danych osobowych jest METAFORA ARCHITEKCI spółka z ograniczoną odpowiedzialnością z siedzibą we Wrocławiu, ul. Legnicka 55/10, 54-203 Wrocław, wpisana do rejestru przedsiębiorców Krajowego Rejestru Sądowego prowadzonego przez Sąd Rejonowy dla Wrocławia-Fabrycznej we Wrocławiu, VI Wydział Gospodarczy KRS, pod numerem 0001273221, NIP 894 329 66 91, REGON 545958965, kapitał zakładowy 5 000,00 zł („Administrator”, „my”).		
+4f69b749	16 Polityka prywatności	polityka prywatności › p	W sprawach danych osobowych można się z nami kontaktować e-mailem: <a href="mailto:biuro@metaforaarchitekci.pl">biuro@metaforaarchitekci.pl</a>, telefonicznie: <a href="tel:+48606355220">+48 606 355 220</a> lub listownie na adres siedziby.		Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach.
+2141f105	16 Polityka prywatności	polityka prywatności › h2	2. Jakie dane, w jakim celu i na jakiej podstawie		
+ddbda775	16 Polityka prywatności	polityka prywatności › li	<b>Formularz kontaktowy, e-mail i telefon</b> – imię (i nazwisko), adres e-mail, telefon (opcjonalnie), treść wiadomości i informacje, które podasz (np. lokalizacja działki). Przetwarzamy je, aby odpowiedzieć na zapytanie i ewentualnie przygotować ofertę – na podstawie art. 6 ust. 1 lit. b RODO (działania przed zawarciem umowy, podejmowane na Twoje żądanie), a w pozostałym zakresie art. 6 ust. 1 lit. f RODO (nasz prawnie uzasadniony interes: prowadzenie korespondencji).		Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach.
+ffd70757	16 Polityka prywatności	polityka prywatności › li	<b>Ustalenie, dochodzenie lub obrona roszczeń</b> – art. 6 ust. 1 lit. f RODO.		Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach.
+0de9deb0	16 Polityka prywatności	polityka prywatności › li	<b>Logi serwera</b> – adres IP, data i godzina, adres odwiedzanej podstrony, typ przeglądarki. Służą bezpieczeństwu i prawidłowemu działaniu strony (art. 6 ust. 1 lit. f RODO) i są przechowywane do 90 dni, a następnie usuwane.		Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach.
+4d9df309	16 Polityka prywatności	polityka prywatności › li	<b>Ochrona formularza przed spamem</b> – przy wysłaniu formularza serwer zapisuje skrót (hash) adresu IP i godzinę wysłania, aby ograniczyć liczbę wiadomości z jednego adresu. Wpisy starsze niż godzina są pomijane i nadpisywane (art. 6 ust. 1 lit. f RODO).		Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach.
+ffd1bf0a	16 Polityka prywatności	polityka prywatności › p	Podanie danych jest dobrowolne, ale bez adresu e-mail nie możemy odpowiedzieć na wiadomość z formularza.		
+5e57d617	16 Polityka prywatności	polityka prywatności › h2	3. Odbiorcy danych		
+2c1c01db	16 Polityka prywatności	polityka prywatności › p	Dane mogą otrzymać podmioty, które przetwarzają je na nasze zlecenie:		
+67a0878b	16 Polityka prywatności	polityka prywatności › li	dostawca hostingu strony i poczty e-mail w domenie metaforaarchitekci.pl – SEOHOST sp. z o.o. (Poznań);		
+4b2cd218	16 Polityka prywatności	polityka prywatności › li	dostawcy usług IT, z których korzystamy przy prowadzeniu korespondencji i dokumentacji: przechowywanie plików w chmurze, poczta, kalendarz i narzędzia biurowe, w tym narzędzia oparte na sztucznej inteligencji – wyłącznie w zakresie potrzebnym do obsługi Twojej sprawy i na podstawie umów powierzenia lub warunków przetwarzania danych tych dostawców;		
+9874187b	16 Polityka prywatności	polityka prywatności › li	biuro rachunkowe i kancelaria prawna – gdy dojdzie do zawarcia umowy;		
+58e6af42	16 Polityka prywatności	polityka prywatności › p	a także podmioty uprawnione do tego na podstawie przepisów prawa.		
+b55e248c	16 Polityka prywatności	polityka prywatności › p	Część dostawców może przetwarzać dane poza Europejskim Obszarem Gospodarczym. Odbywa się to wyłącznie na podstawie decyzji Komisji Europejskiej stwierdzającej odpowiedni stopień ochrony (np. EU-US Data Privacy Framework) albo standardowych klauzul umownych zatwierdzonych przez Komisję.		
+5d0c1a14	16 Polityka prywatności	polityka prywatności › h2	4. Jak długo przechowujemy dane		
+f2cb802f	16 Polityka prywatności	polityka prywatności › li	Zapytania, które nie zakończyły się umową – 12 miesięcy od ostatniego kontaktu.		
+a85c990b	16 Polityka prywatności	polityka prywatności › li	Jeśli zawrzemy umowę – przez czas jej wykonywania, a następnie do upływu terminów przedawnienia roszczeń i obowiązków podatkowo-rachunkowych.		
+b481cf85	16 Polityka prywatności	polityka prywatności › li	Logi serwera – do 90 dni; dłużej tylko wtedy, gdy są potrzebne do wyjaśnienia incydentu bezpieczeństwa.		
+9dfdebc3	16 Polityka prywatności	polityka prywatności › h2	5. Twoje prawa		
+605235c7	16 Polityka prywatności	polityka prywatności › p	Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia, a gdy przetwarzamy je na podstawie prawnie uzasadnionego interesu – prawo sprzeciwu. Przysługuje Ci także skarga do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa, <a href="https://uodo.gov.pl" rel="noopener">uodo.gov.pl</a>).		Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach. Znaczniki HTML zostaw na odpowiednich miejscach.
+5b682716	16 Polityka prywatności	polityka prywatności › h2	6. Pliki cookies i zasoby zewnętrzne		
+c48a7aee	16 Polityka prywatności	polityka prywatności › p	Strona nie używa plików cookies ani narzędzi analitycznych. W pamięci przeglądarki (localStorage) zapisuje jedynie, które zdjęcie główne pokazała ostatnio, żeby przy kolejnej wizycie pokazać inne – to nie są dane osobowe i nie trafiają do nas. Czcionki, skrypty i mapy strony (rysowane z danych OpenStreetMap) są wczytywane z naszego serwera. Odnośniki „Google Maps” przy adresach biur prowadzą do serwisu Google – po ich kliknięciu obowiązują zasady prywatności Google.		
+e3af79bc	16 Polityka prywatności	polityka prywatności › h2	7. Zautomatyzowane decyzje		
+2d7cbfb8	16 Polityka prywatności	polityka prywatności › p	Nie podejmujemy decyzji w sposób zautomatyzowany i nie profilujemy.		
+f66f1bb2	16 Polityka prywatności	polityka prywatności › h2	8. Zmiany		
+6ddb52ba	16 Polityka prywatności	polityka prywatności › p	O zmianach tej polityki informujemy na tej stronie.		
+3ab306a1	16 Polityka prywatności	polityka prywatności › footer	© 2026 METAFORA ARCHITEKCI sp. z o.o. · ul. Legnicka 55/10, 54-203 Wrocław · Sąd Rejonowy dla Wrocławia-Fabrycznej we Wrocławiu, VI Wydział Gospodarczy KRS · KRS 0001273221 · NIP 894 329 66 91 · REGON 545958965 · kapitał zakładowy 5 000,00 zł		
+0e1c8388	16 Polityka prywatności	polityka prywatności › link	Wróć na stronę		
+b707b644	17 Strona 404, noscript, sitemap, llms.txt	prerender › 404	Nie znaleziono strony		
+d61c247e	17 Strona 404, noscript, sitemap, llms.txt	prerender › 404	Tego adresu nie ma na stronie albo został zmieniony. Wróć na stronę główną lub przejdź do jednej z podstron:		
+ed1e3abd	17 Strona 404, noscript, sitemap, llms.txt	prerender › 404	Nie znaleziono strony. Wróć na stronę główną Metafora Architekci lub przejdź do prac, pracowni albo kontaktu.		
+3e5d1771	17 Strona 404, noscript, sitemap, llms.txt	prerender › noscript	Projektujemy domy jednorodzinne, wnętrza, zabudowę mieszkaniową, budynki usługowe i produkty; specjalizujemy się w budynkach z drewna CLT. Strona wymaga włączonego JavaScriptu – poniżej bezpośrednie adresy podstron.		

@@ -556,3 +556,15 @@ figure[data-i]:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
   :root{--hdr:82px}
   .hdr .logo,.mnav-top .logo{width:87px}
 }
+
+/* ───── przełącznik języka PL | EN (wstawiany przez tools/prerender.mjs, gdy wersja EN jest aktywna) ───── */
+.hdr-r{display:flex;align-items:center;justify-content:flex-end}
+.lang{display:flex;align-items:center;font-size:11px;letter-spacing:var(--caps);text-transform:uppercase}
+.lang a{display:block;padding:10px 6px;color:inherit;transition:color .7s ease}
+.lang a+a{position:relative;margin-left:6px;padding-left:12px}
+.lang a+a::before{content:"";position:absolute;left:0;top:50%;height:11px;margin-top:-5px;border-left:1px solid currentColor;opacity:.4}
+.lang a[aria-current="true"]{font-weight:600}
+.lang a:not([aria-current="true"]):hover{color:var(--ink-2)}
+@media (max-width:900px){.lang{margin-right:10px}.lang a{padding:12px 6px}}
+body.hero-on:not(.solid) .hdr .lang a{color:#fff;text-shadow:0 0 10px rgba(0,0,0,.45),0 0 2px rgba(0,0,0,.3)}
+body.hero-on:not(.solid) .hdr .lang a:not([aria-current="true"]):hover{color:rgba(255,255,255,.75)}
