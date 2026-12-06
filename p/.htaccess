@@ -1,6 +1,0 @@
-# Zdjęcia projektów: adresy z ?v=<numer> (zmiana pliku = podbicie v w assets/projekty.js) -> cache 1 rok.
-<IfModule mod_headers.c>
-  <FilesMatch "\.(jpe?g|png|webp|avif)$">
-    Header set Cache-Control "public, max-age=31536000, immutable"
-  </FilesMatch>
-</IfModule>

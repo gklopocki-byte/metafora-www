@@ -11,6 +11,14 @@
   RewriteCond %{HTTPS} !=on
   RewriteCond %{HTTP:X-Forwarded-Proto} !https
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  # K-082 (6.12.2026): adresy starej strony (meta4a, *.html) -> najbliższe odpowiedniki, 301; nieznane zostają 404 ze stroną z menu
+  RewriteRule ^meta4a\.pl/(.*)$ /$1 [R=301,L]
+  RewriteRule ^(home|start|glowna)\.html?$ / [R=301,L]
+  RewriteRule ^(ludzie|zespol|team|people)\.html?$ /zespol/ [R=301,L]
+  RewriteRule ^(kontakt|contact)\.html?$ /kontakt/ [R=301,L]
+  RewriteRule ^(o-nas|onas|about|biuro|pracownia|meta4a|filozofia)\.html?$ /pracownia/ [R=301,L]
+  RewriteRule ^(projekty|realizacje|portfolio|prace|projects|works)\.html?$ /#prace [R=301,L,NE]
+  RewriteRule ^(media|publikacje|nagrody|prasa)\.html?$ /media/ [R=301,L]
   # Pliki wewnętrzne – 403 na wszystkich hostach
   RewriteRule ^(tools|_tymczasowa|_stare|\.git|\.github|\.claude)(/|$) - [F,L]
   RewriteRule \.(md|mjs|py|yml|yaml|bak|orig|old|sql|sh|log)$ - [F,L]
