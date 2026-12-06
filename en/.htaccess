@@ -1,0 +1,2 @@
+# 404 dla wersji angielskiej (generowane przez tools/prerender.mjs)
+ErrorDocument 404 /en/404.html

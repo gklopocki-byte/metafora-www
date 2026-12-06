@@ -93,3 +93,6 @@ Uwaga o autorstwie: prace sprzed 2026 r. są dorobkiem architektów zespołu (au
 - [Hoker CZAIR](https://metaforaarchitekci.pl/projekt/design-hoker-czair/): Design, 2002
 - [Gazetka CERMAGIA dla firmy Cermag](https://metaforaarchitekci.pl/projekt/design-gazeta-cermagia/): Design, Wrocław, 2004
 - [Branding Marketing Lab](https://metaforaarchitekci.pl/projekt/design-branding-marketing-lab/): Design, 2002–2009
+
+## English
+- [English version of this website](https://metaforaarchitekci.pl/en/): the same pages under /en/ (for example https://metaforaarchitekci.pl/en/projekt/<id>/), translated by the studio

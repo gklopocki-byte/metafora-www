@@ -1,1 +1,1 @@
-{ "aktywne": false, "opis": "false = polska strona bez przełącznika PL|EN i bez hreflang, wersja EN nie jest budowana (bezpieczne do main). true = buduje /en/ (wymaga kompletnego słownika) i dodaje przełącznik. Opis: tools/EN.md" }
+{ "aktywne": true, "opis": "false = polska strona bez przełącznika PL|EN i bez hreflang, wersja EN nie jest budowana (bezpieczne do main). true = buduje /en/ (wymaga kompletnego słownika) i dodaje przełącznik. Opis: tools/EN.md" }
