@@ -13,6 +13,7 @@
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
   # K-082 (6.12.2026): adresy starej strony (meta4a, *.html) -> najbliższe odpowiedniki, 301; nieznane zostają 404 ze stroną z menu
   RewriteRule ^meta4a\.pl/(.*)$ /$1 [R=301,L]
+  RewriteRule ^(en/)?projekt/wnetrze-dom-magnoliowa/?$ /$1projekt/wnetrze-dom-wroclaw/ [R=301,L]
   RewriteRule ^(home|start|glowna)\.html?$ / [R=301,L]
   RewriteRule ^(ludzie|zespol|team|people)\.html?$ /zespol/ [R=301,L]
   RewriteRule ^(kontakt|contact)\.html?$ /kontakt/ [R=301,L]
