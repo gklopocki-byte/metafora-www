@@ -66,7 +66,7 @@ Uwaga o autorstwie: prace sprzed 2026 r. są dorobkiem architektów zespołu (au
 - [Mieszkanie w Poznaniu](https://metaforaarchitekci.pl/projekt/wnetrze-mieszkanie-poznan-2022/): Wnętrze, Poznań, Centrum, 2022
 - [Mieszkanie loftowe w Radomsku](https://metaforaarchitekci.pl/projekt/wnetrze-loft-radomsko-2022/): Wnętrze, Radomsko, 2022
 - [Mieszkanie w Warszawie](https://metaforaarchitekci.pl/projekt/wnetrze-mieszkanie-warszawa-2017/): Wnętrze, Warszawa, 2017
-- [Dom Magnoliowa](https://metaforaarchitekci.pl/projekt/wnetrze-dom-magnoliowa/): Wnętrze, Wrocław, 2026
+- [Wnętrza domu we Wrocławiu](https://metaforaarchitekci.pl/projekt/wnetrze-dom-wroclaw/): Wnętrze, Wrocław, 2026
 - [Wnętrza domu w Warszawie](https://metaforaarchitekci.pl/projekt/wnetrze-dom-warszawa/): Wnętrze, Warszawa, 2026
 - [Wnętrze na Borku](https://metaforaarchitekci.pl/projekt/wnetrze-wroclaw-borek/): Wnętrze, Wrocław, Borek
 - [Mieszkanie na Nadodrzu](https://metaforaarchitekci.pl/projekt/wnetrze-wroclaw-nadodrze/): Wnętrze, Wrocław, Nadodrze, 2015
