@@ -1,645 +1,645 @@
 {
- "wejscie": "ca3cb7f93e5740b19f29802127e9ca78b996d584",
+ "wejscie": "22c731883709fd157c89106e91ed35e7b88f3664",
  "strony": {
   "https://metaforaarchitekci.pl/pracownia/": {
-   "hash": "8ebdd5504bea1587046b3ed07515ca0539eaad15",
-   "lastmod": "2026-12-06"
+   "hash": "159be2432fe025ecf74a252161bfea3c67455240",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/proces/": {
-   "hash": "2bd15619840c19319837d351b47670eec558c62e",
-   "lastmod": "2026-12-06"
+   "hash": "e1d180ac537cb9255e2c10e9b8caeec4e8afb13b",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/woodgood/": {
-   "hash": "77e1bf91bf0fd60cf959468749d65d1ee6e28f16",
-   "lastmod": "2026-12-06"
+   "hash": "847e3b2a9819c8b46a7fbe36a03a33635d9bbc88",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/zespol/": {
-   "hash": "0a055fead26ce3b720ecb1ac20dea1d7acd6ec1d",
-   "lastmod": "2026-12-06"
+   "hash": "29f366b54f6ad830ea086d1dc00345d26467524a",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/media/": {
-   "hash": "0e31eb1756e41e0ccf2ba2f4f37c831347d720ec",
-   "lastmod": "2026-12-06"
+   "hash": "90b717775e0379e1ef92bf687a6c010e23d5a445",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/filmy/": {
-   "hash": "160e81a8de565a4911ef5181cc2499af177a9b86",
-   "lastmod": "2026-12-06"
+   "hash": "e387a9b2630ff79a56972c8dac4972d4e658f037",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/kontakt/": {
-   "hash": "39144b8ab90211ebcc30eae30f295d27f18918de",
-   "lastmod": "2026-12-06"
+   "hash": "d9d1fee27b8ea576f0074410d1621d05491cdaad",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-sleza/": {
-   "hash": "e0ff7082d9ab242738e13b8800c2993d318718a5",
-   "lastmod": "2026-12-06"
+   "hash": "d71a93a5602a5f79d8eee110241b5669760bef2e",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-nowy-sacz/": {
-   "hash": "3bceb5e9abfecf2a1419188209d3db26e694feda",
-   "lastmod": "2026-12-06"
+   "hash": "88cb58807bbcba1ebaad203eed25c3e20bff3dd7",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-parterowy-nowy-sacz/": {
-   "hash": "d94e4ec0a111bc0c5a47b01e5a500d3e98a3eb7a",
-   "lastmod": "2026-12-06"
+   "hash": "564bcbeb90fce043c670c92010a813d9a56f0392",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-woodgood-d1/": {
-   "hash": "fa722492b63a6f50e84e2f6f9d0fc96cb1f0eb3a",
-   "lastmod": "2026-12-06"
+   "hash": "bb6e583a297dd90f0a2f804d7cf4fb36572d20a7",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-woodgood-trzcinsko/": {
-   "hash": "9912009886ac7e1c2db11df4cf930f9d9a9ddb69",
-   "lastmod": "2026-12-06"
+   "hash": "ecadd957604f4fc3d4203b5abc298642d47a0563",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-woodgood-h2026/": {
-   "hash": "60246f1bc169ae22c6846c0dc109129a78b11afe",
-   "lastmod": "2026-12-06"
+   "hash": "1ed8e33d41ae3b955c603202c133e36997771377",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-k2-wierzbice/": {
-   "hash": "eebae594f1d391cebd2d6c099491309bd22d35b1",
-   "lastmod": "2026-12-06"
+   "hash": "750ba4d35f8c5b3583a98267c075b89ad8480c50",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-woodgood-h2122/": {
-   "hash": "613712d8362f65a9503f8a508e13a483b384b8c1",
-   "lastmod": "2026-12-06"
+   "hash": "07f047479d29e6934a9120ff2a8f73f5b3e2c44e",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-chwalowice/": {
-   "hash": "3cb7435448bf4e9236104e4992cda77451bc1d40",
-   "lastmod": "2026-12-06"
+   "hash": "6360a6aafdf97383c7846e0a557b4dc8d4e7757d",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-wroclaw-biskupin/": {
-   "hash": "9a20ad8ffe2c7f48d3d67b8a54e451fdb7af7b28",
-   "lastmod": "2026-12-06"
+   "hash": "e7aaae4b658af24f3e3b3511704836e768001d05",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-wilczyce/": {
-   "hash": "b15e4dc7d44be8b55d2dbadbfedfd57c262dfd7a",
-   "lastmod": "2026-12-06"
+   "hash": "0b6aa12be1931e22d8e923d3416437914cd0ab7e",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-w-trzcinsku/": {
-   "hash": "f86853eb810494e502362ce3778b6cdf6edd2f6b",
-   "lastmod": "2026-12-06"
+   "hash": "66b5add98810063f7b9bf6c52547de8846675ddb",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-h010-mrozow/": {
-   "hash": "341741454d5364ac8568d97c7fce4c33a9baadcc",
-   "lastmod": "2026-12-06"
+   "hash": "4c294510b7abd09b3017ce32f524c0efe5912d57",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-k7/": {
-   "hash": "27f1a84a05f6a572dd8ff6bc4f7fe13b63f5b1a8",
-   "lastmod": "2026-12-06"
+   "hash": "27eccc45c5f2988f48997b7aabb84b05cf53fb42",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-k8/": {
-   "hash": "f98e89dc47db1772816aa0960402b7a0713e398b",
-   "lastmod": "2026-12-06"
+   "hash": "56adca110be020331cff6e04c3ee9f153a290e53",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-kudowa-zdroj/": {
-   "hash": "9b0d0f8537d7482f0d343018f18adecd45703ed1",
-   "lastmod": "2026-12-06"
+   "hash": "12f46d766ceff8a774a34cb35a9dc87115037640",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-bialy-kosciol/": {
-   "hash": "ee22e3e73a37da079ec9f8ba95e7e321f959934a",
-   "lastmod": "2026-12-06"
+   "hash": "faa2e6ed9a11690a4c03ad7946b58bfddd6a4799",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-czerna/": {
-   "hash": "aa9160b538a51ce184f6ec70e68c1055dfdddec1",
-   "lastmod": "2026-12-06"
+   "hash": "4251d8a95213fa67ada10f19a7fa54ec924179cd",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-ostrow/": {
-   "hash": "14ff4262859a244c0f2e2296af2aa77763e34884",
-   "lastmod": "2026-12-06"
+   "hash": "4041aa6c869f9c3ac24ecb81f7f6d7660be3ca3e",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-pireneje/": {
-   "hash": "efb627d4aaa11350a20adde4627f552e691b163c",
-   "lastmod": "2026-12-06"
+   "hash": "f327bb4ff3710e9d5e21f442675f6ecbb676ac14",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/mieszk-osiedle-saczne-wzgorze/": {
-   "hash": "41a3ebb4c08763cffdccc0245af20733744a2dd5",
-   "lastmod": "2026-12-06"
+   "hash": "34823e98956c1c053ecbe35997b2355d5d44a66a",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/mieszk-apartamenty-szczytna/": {
-   "hash": "fe7032fb378e44e3beaa69df47a600c800a9fea0",
-   "lastmod": "2026-12-06"
+   "hash": "19095561eb35f96bda97f43fe8c01ccc428f6f6e",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/mieszk-ostroda-szeregowce/": {
-   "hash": "1fe54105fe14b689a7c870c1d56404074b789192",
-   "lastmod": "2026-12-06"
+   "hash": "56f3fe77626786ef61b6decca14e76abbae1973a",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/mieszk-ostroda-zespol/": {
-   "hash": "66c379f5b3326ddd00d310fad79be43ac51d912a",
-   "lastmod": "2026-12-06"
+   "hash": "a203dbd4580a6eb12196fb233be91f53714cf79c",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/mieszk-ostroda-domy/": {
-   "hash": "a088e7cc1dffa863ff03d811656ba57ccde8b37d",
-   "lastmod": "2026-12-06"
+   "hash": "4dfde8e8a657d3d84e9f49d27037c161238aa3b4",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/hotel-brzeg/": {
-   "hash": "b13769cebcff55435999cad2cf4248a76b82e47c",
-   "lastmod": "2026-12-06"
+   "hash": "7009ac517846e5c0b70fe0641a8b65fbc24a6b56",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/hotel-scandic/": {
-   "hash": "ac78cd39312e5de597fc1d91b23091379622be59",
-   "lastmod": "2026-12-06"
+   "hash": "8a97b21d2d660de3d62d90e7e6902a43f3c16cb0",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/kom-akademia-konska/": {
-   "hash": "765ef8af5f9ca00f9ae2d69bf7ab23f9a71d6fe5",
-   "lastmod": "2026-12-06"
+   "hash": "374624f3068d76ebe6a012b2828c9ec615d3cd97",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/hotel-holiday-inn-express/": {
-   "hash": "aae97cf24dd639d326a6a62366f403fb55c0509c",
-   "lastmod": "2026-12-06"
+   "hash": "a2b8ac20342c94a36359a0cca7fd3bde21040831",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/hotel-radisson-warszawa/": {
-   "hash": "d4c776e039371c84361aa191c84b3e9a216beffb",
-   "lastmod": "2026-12-06"
+   "hash": "630a24dd74c63c378447ee461668a2c993046f7d",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/wnetrze-poznan-jezyce/": {
-   "hash": "2f30d0fcda4abcd90879da5cc04172de0b589ee1",
-   "lastmod": "2026-12-06"
+   "hash": "0399bd95d86a537db7b035af5e2b86b5a1c2c66f",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/wnetrze-angel-river/": {
-   "hash": "e8d7df6cae4dd3f385f2cff897fd70eea6dbc4c9",
-   "lastmod": "2026-12-06"
+   "hash": "82c9eef6e73f08f1268f831bf2dac6781052d8bd",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/wnetrze-mieszkanie-rondo/": {
-   "hash": "f3250a258e6eba61ee84ace9e93b82086afee2f5",
-   "lastmod": "2026-12-06"
+   "hash": "4e03a97ccac51d8b1547f1a701f23781f5e2cc28",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/wnetrze-dom-magnoliowa/": {
-   "hash": "769efa3cefb955edb6ce4b72d97d97b41ca82940",
-   "lastmod": "2026-12-06"
+   "hash": "6e375c30092d34fa77123569aad184970e7458cc",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/wnetrze-dom-warszawa/": {
-   "hash": "2e8dc9181495ca02235fefe90cf39e6ec690fb14",
-   "lastmod": "2026-12-06"
+   "hash": "d663d3fdcdd808050a9e356fe296f0e24e3be1be",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/wnetrze-wroclaw-borek/": {
-   "hash": "6da129ba785a9eb9fb659564d829de35c29ce78c",
-   "lastmod": "2026-12-06"
+   "hash": "4f3e0c51d99fea81c13aab689f9fa5362209b04e",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/wnetrze-wroclaw-nadodrze/": {
-   "hash": "76b95610cd139da80a4b49d8621ff87b33beaf62",
-   "lastmod": "2026-12-06"
+   "hash": "d0fd5d6df1989c31d0e3f9d2f5fd6388a2607e10",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/wnetrze-hol-nowa-manufaktura/": {
-   "hash": "6a1af63698a9eeb5f521e462816a4f7924b1499d",
-   "lastmod": "2026-12-06"
+   "hash": "a5b605fff64bd53542d171473f2f080e715c0a65",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-fotel-woodstuff/": {
-   "hash": "3843b83c62bd57582d21991ad1fec789617aa176",
-   "lastmod": "2026-12-06"
+   "hash": "a9a98b552d48d3e0978dc4397831fc564b4b5fed",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-dystrybutor-4tu/": {
-   "hash": "9692fcbc151f9792210535746006ff3ea0cd427a",
-   "lastmod": "2026-12-06"
+   "hash": "f02b1a1c027c099c587d3cc150bd4607e63a6776",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-lampa-unic/": {
-   "hash": "90bbfab22d134ddc85e7c230a619ddc3c97e5cf8",
-   "lastmod": "2026-12-06"
+   "hash": "d71b4ef677110aca4eccde615dd62fc0065c02f9",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-kabina-tport/": {
-   "hash": "cb2734f7b74e404f8015ad80d7bfb53dbdd33f2d",
-   "lastmod": "2026-12-06"
+   "hash": "3d711bd85c00f807bd156807780c1a3a1ddac1ac",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/kom-biurowiec-wroclaw/": {
-   "hash": "21cde828c89998d6fbed27ff6ab9217e2fa83c22",
-   "lastmod": "2026-12-06"
+   "hash": "b75bf49b537540ae89ba7aef5a53cfc45a7b8092",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/kom-olawa/": {
-   "hash": "9f830ce071f43853368e318be533896e17072173",
-   "lastmod": "2026-12-06"
+   "hash": "1840121444355fdf79e11a5826376c66b32c9f7c",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/oskp-brzezinka-sredzka/": {
-   "hash": "46ea726efd46a5dcbb2ee57d083afd584a944c8f",
-   "lastmod": "2026-12-06"
+   "hash": "fe37516bfb452fec230cf2ee9b269dc366173ae2",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/kom-hala-blonie/": {
-   "hash": "9415f16a81a22cb8f3787e2f2a1044bbbbd74ab1",
-   "lastmod": "2026-12-06"
+   "hash": "7ddfc822e0a4ef7120c0418d73b5d3d24d21d3dd",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/kom-fort-warszawa/": {
-   "hash": "a283b20bc5e6a9c15efd788842d27df3a962eb05",
-   "lastmod": "2026-12-06"
+   "hash": "062343ffe1e9a004a953d3f472a9795ba439e93c",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-slupek-infomat/": {
-   "hash": "12aa20993a1b6b97114af898cfd2441d64a0fec0",
-   "lastmod": "2026-12-06"
+   "hash": "856b59ac5ba116ab9841e7fb864ef19a4ade7b49",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-branding-akademia/": {
-   "hash": "13d7e8fb6238fc9c2b11e2477d65165511da5310",
-   "lastmod": "2026-12-06"
+   "hash": "d9245ef42ed71ba7ee80cbd973d8944c394f0764",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-logo-simba/": {
-   "hash": "2297a4a7dec5d664f8c6cdd91c8ee59110d519d3",
-   "lastmod": "2026-12-06"
+   "hash": "e88ad899fac1595c7267351cc4f8c5e4dd6ec4b3",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-branding-hospicjum/": {
-   "hash": "1489f0dd367eac74c22ea39b21694b15870a7c68",
-   "lastmod": "2026-12-06"
+   "hash": "076586b92eafce55c73e4da74e9d3a348731f225",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-branding-neodomi/": {
-   "hash": "8f48d0a007da3363d0519bfea555e6c20d643d9a",
-   "lastmod": "2026-12-06"
+   "hash": "0984335ed23fab1db3db01db162001207bef2493",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-branding-language-tourism/": {
-   "hash": "1e2c8276860a2aee90e650e79b2e47f552a8fdcf",
-   "lastmod": "2026-12-06"
+   "hash": "9723d520a98c7cce834f42a13caa05f1e35c2056",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-branding-new-choice-nutrition/": {
-   "hash": "4cde54d866747c328754e088ae081e5d2c24e7b7",
-   "lastmod": "2026-12-06"
+   "hash": "ff615ed3f55429a773eace06c990c39d3384db76",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-branding-woodgood/": {
-   "hash": "1de16568e6204b129d9a4a3436e915de95d119b4",
-   "lastmod": "2026-12-06"
+   "hash": "d46bed476d5d8d2c3cfbc52c170096420894bbfa",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/": {
-   "hash": "8702f6deb3ce2b199d81dbfc8512859b1993a6ce",
-   "lastmod": "2026-12-06"
+   "hash": "d3cbdb0de963083258ffd4bf569daff23ce2b5b3",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/polityka-prywatnosci.html": {
-   "hash": "5ef3ba281e1ea039089224da703efe57122e5234",
-   "lastmod": "2026-12-06"
+   "hash": "897c38770785bf814e92808764d8a48854d05090",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/mieszk-osiedle-wroclaw-lesnica/": {
-   "hash": "df2cee908fb9a89e38a40a75e471fd72dd4ae365",
-   "lastmod": "2026-12-06"
+   "hash": "8b542b9639d9467b82936111d47583a024a3df22",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-branding-siente/": {
-   "hash": "8012188cbf32aa29a8d8d71131c85df07de21546",
-   "lastmod": "2026-12-06"
+   "hash": "e789e74ec4575486ed8703779fdfc1fe813fe9d3",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-publikacja-bizneshotel-2015/": {
    "hash": "63fd0dd06f617e468033710c43877d55ef7432d9",
    "lastmod": "2026-11-30"
   },
   "https://metaforaarchitekci.pl/projekt/wnetrze-mieszkanie-wroclaw-2008/": {
-   "hash": "9a06481b9c70980f4b510780aed29a79abae7bb7",
-   "lastmod": "2026-12-06"
+   "hash": "163b6e7b0f597c200301fc9ecf8d6c3220bb671e",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/wnetrze-studio-wroclaw-2007/": {
-   "hash": "70a7e3a8e890f1db49f15db640bf012ae6fc15d5",
-   "lastmod": "2026-12-06"
+   "hash": "a97fd2f8ec74522fe58e63f8a1aca940c89a98f5",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/wnetrze-piano-caffe-ostrow/": {
-   "hash": "d344877c5cb11e6c9047988743e6a2069f2739b3",
-   "lastmod": "2026-12-06"
+   "hash": "3b95c7d2d03081b766c70b86756eb26fefd92f75",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-lawka-woodstuff/": {
-   "hash": "f578d4ac93bb97a7bc0f62c3d241fc65d0a7dcac",
-   "lastmod": "2026-12-06"
+   "hash": "86039a49a106ca4944171d6c61e06f3e85c9748e",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-hoker-czair/": {
-   "hash": "d40b09fc0a5a9d67c64e20b463b0566f216539ec",
-   "lastmod": "2026-12-06"
+   "hash": "72a0da3fbb2182b7eedc397488165be06dbdbd94",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-gazeta-cermagia/": {
-   "hash": "619512ac817d2b679b692adf1a587b1a5b817c09",
-   "lastmod": "2026-12-06"
+   "hash": "dd7840f0f923160cf0c7720bcdcdb5570052050c",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/design-branding-marketing-lab/": {
-   "hash": "9338fad75960a32538787b790bc8faec61735602",
-   "lastmod": "2026-12-06"
+   "hash": "806e52a3ea2e939ffa2a83ce356c701305dcc88c",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-cotto-oborniki/": {
-   "hash": "2ed96b77abfdd45334bafd052cd54f71efca5543",
-   "lastmod": "2026-12-06"
+   "hash": "b1e28665f97aff10faf420f53953211feaab8dd8",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-pat-ostrow/": {
-   "hash": "0f84ee21e6757ab526d714a85b6cf7573b7e3884",
-   "lastmod": "2026-12-06"
+   "hash": "fffff7dcaafebd65a30982f68c5f5740d10afb19",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-wilk-wilkszyn/": {
-   "hash": "15d449b61b9e46cb6f84b98e8cc0805f91f037d9",
-   "lastmod": "2026-12-06"
+   "hash": "06ed2e760e7ea7058ff405b0f6384ade0de61513",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/wnetrze-mieszkanie-poznan-2022/": {
-   "hash": "868dcb5c315d9a785eb62e4b2dc2ad5c172b85db",
-   "lastmod": "2026-12-06"
+   "hash": "515d31aca918383b4fdfd0bd164c93431fd6150c",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/dom-woodgood-i0307/": {
-   "hash": "76d3a828395a6da8e7e7d729efeb36d4088966ce",
-   "lastmod": "2026-12-06"
+   "hash": "7c68458b01e314261e269d1d47b23828bb103b66",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/wnetrze-loft-radomsko-2022/": {
-   "hash": "7835d1de8937e03a80733c02f6be7dcabec6a412",
-   "lastmod": "2026-12-06"
+   "hash": "89ac71bc094e732a907e726bd1a248135aa47eae",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/projekt/wnetrze-mieszkanie-warszawa-2017/": {
-   "hash": "b0a214e98ed27a7506d8a3170d84a47143d4b931",
-   "lastmod": "2026-12-06"
+   "hash": "7a8cf2b4e85b2af2fed6aff655c7a59d3daaf436",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/pracownia/": {
-   "hash": "124d42d09f6a7d072e86920d7efdfa4914d0bc70",
-   "lastmod": "2026-12-06"
+   "hash": "3748eae48a6fc76d8894d883a540215c9531627c",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/proces/": {
-   "hash": "f32e3c644fcca6a5768a909949db3932ac32f5eb",
-   "lastmod": "2026-12-06"
+   "hash": "b93d7912e31917d71634492857d59b05cc8da2eb",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/woodgood/": {
-   "hash": "8f6caed8002cf61b2f77388f7f1ec48a310c8468",
-   "lastmod": "2026-12-06"
+   "hash": "8fe8edce76918fccc5c5e1602fb102dcfc3dc164",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/zespol/": {
-   "hash": "97fdbeab8991c7bfb79744fd7caf4c1d634e81ad",
-   "lastmod": "2026-12-06"
+   "hash": "95765712a0b45675dfa02a10da49531e84a3a409",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/media/": {
-   "hash": "528d6d7697bddde29c378df8a2dd559f9dab47ff",
-   "lastmod": "2026-12-06"
+   "hash": "2fc86a56ff01a8e173437c5b89836eea829b80e4",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/filmy/": {
-   "hash": "5a3e96af32807a749e02a3f4aff18a9848e7d2b2",
-   "lastmod": "2026-12-06"
+   "hash": "4ee891df2b53df84d623e75f8cc37b93b4050d7d",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/kontakt/": {
-   "hash": "c9c3bb56d4df761b94307fa2f627aa967c2440ab",
-   "lastmod": "2026-12-06"
+   "hash": "ef79f97a1aaa37a4047df61130bd52dda918980d",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-sleza/": {
-   "hash": "85620c8f545a00e86ba077cd939d16419976d107",
-   "lastmod": "2026-12-06"
+   "hash": "e9899a8002be43d8588eef40be2bb7ee2bf26f2b",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-nowy-sacz/": {
-   "hash": "fd18295fa4fb7a2849e02157ea2d24bf2c11a2c3",
-   "lastmod": "2026-12-06"
+   "hash": "d1511e7aafff1368085e9abf340e5b7c36be76fc",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-parterowy-nowy-sacz/": {
-   "hash": "62c9baee1cc1c6e51bbc12df909c48a54ceb25d1",
-   "lastmod": "2026-12-06"
+   "hash": "b18f316a495da042d2a96d2399c9707c5fc4fddc",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-woodgood-d1/": {
-   "hash": "0bbedf583daa84141f2273afd7f33cf0d689916b",
-   "lastmod": "2026-12-06"
+   "hash": "99b59f7084a99a67920b0c58e24f2c3ef29e4561",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-woodgood-i0307/": {
-   "hash": "2a6c48fe6d83d419a9abf629090c6a39e767b728",
-   "lastmod": "2026-12-06"
+   "hash": "cb4167ac3a5093bd26ca333c36ae1bc279ad2f49",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-woodgood-trzcinsko/": {
-   "hash": "3662596cac0cefd61dfdb0f678e94088fb660bf7",
-   "lastmod": "2026-12-06"
+   "hash": "baf6b8e30d4ca41472f373261fda5840f12daf58",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-woodgood-h2026/": {
-   "hash": "ad7c728dbda20b3de2adde545d121e89b9ab6861",
-   "lastmod": "2026-12-06"
+   "hash": "273cc524828020db40d90eaff74dbc94c4a3e2ed",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-k2-wierzbice/": {
-   "hash": "28f5751ddc9094512f70037cbfd509a00763684b",
-   "lastmod": "2026-12-06"
+   "hash": "8be24dc091ca1cac2cd721f60fcf0ec3628d5b53",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-woodgood-h2122/": {
-   "hash": "0b6bb03623bc225ce1e74d03049dd1559c83e09d",
-   "lastmod": "2026-12-06"
+   "hash": "ca289ecfb234f994d7d94dc291625bc041775710",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-chwalowice/": {
-   "hash": "9a9321d4fbee2ebdb3a3a07ea4dc8a59aefde599",
-   "lastmod": "2026-12-06"
+   "hash": "0873ebbde2f4d94659804812333817c2e3be97b4",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-wroclaw-biskupin/": {
-   "hash": "ffbfe2a40489e5d312ab50d40fc665f235ea3aac",
-   "lastmod": "2026-12-06"
+   "hash": "de5294133d076e5fc412c5282f2fe170839c1cc4",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-wilczyce/": {
-   "hash": "30a21d3b83bd9011cda0c9923a79981303292ead",
-   "lastmod": "2026-12-06"
+   "hash": "c3430059dfb80d961439deea08751e66a6ef2b09",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-w-trzcinsku/": {
-   "hash": "34e7b12b9598409a8ec14751ceac0b8fed720e94",
-   "lastmod": "2026-12-06"
+   "hash": "6df6cd4c65b339970c6550c275bcbaba88a04161",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-h010-mrozow/": {
-   "hash": "774c9f027456f93354d27490acfa7d5f3f5993cc",
-   "lastmod": "2026-12-06"
+   "hash": "f03bb1a500c5cf8e170c884b820fb3961e7d0a44",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-k7/": {
-   "hash": "bdc174d700d3b74b05bdc3c6e706671cc1343e7c",
-   "lastmod": "2026-12-06"
+   "hash": "45eaf97dfecc4ac0d300a9904b6f4f0ce851c02f",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-k8/": {
-   "hash": "979c31865c3de4a6e3ee2e77edcd2302a6ed66ee",
-   "lastmod": "2026-12-06"
+   "hash": "cc22a54ea67afea7d96ab6700467a6916b6643d2",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-kudowa-zdroj/": {
-   "hash": "1470fd9d53d8f49f670ae7824bb1cf355ab5c51c",
-   "lastmod": "2026-12-06"
+   "hash": "04794dfd35ea88350ad9cc017f8a0a0d8ac20f42",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-bialy-kosciol/": {
-   "hash": "7138b1db7194b5467a93941e35bc206ccbe39802",
-   "lastmod": "2026-12-06"
+   "hash": "bcc8750dd734c1b2986992b56e66368e23914f43",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-czerna/": {
-   "hash": "00b068e4120baeb7434151533477652d357f6893",
-   "lastmod": "2026-12-06"
+   "hash": "2d6f0ecd5e6ab690fca77e4df6b8ba1692039882",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-ostrow/": {
-   "hash": "929110e59f67f7b1d9fa6218a423873f3cdbec8b",
-   "lastmod": "2026-12-06"
+   "hash": "db0aa1d90475c66c929b12d867de03b5fb0d1c3b",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-cotto-oborniki/": {
-   "hash": "934a46da323e4a0bc3302b6b251ee67a37385605",
-   "lastmod": "2026-12-06"
+   "hash": "eab3bb68df999b88e76a1f5232f771ea52bebb57",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-pat-ostrow/": {
-   "hash": "7bbe63017fa3c698c0c4d626b6fccf15683f7cc2",
-   "lastmod": "2026-12-06"
+   "hash": "bf21734e1ab443231e51d9c7e49d20692051eb4a",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-wilk-wilkszyn/": {
-   "hash": "5693225ad9340ad031b6fb873eec332f05ffb4ad",
-   "lastmod": "2026-12-06"
+   "hash": "0c0ec698e380876ffee59ca87204ba6c1b3002bd",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/dom-pireneje/": {
-   "hash": "87cad0f052dbae7f3131b477a8e875354ada0abf",
-   "lastmod": "2026-12-06"
+   "hash": "80534591048cae30a70921927e3510aff67792be",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/mieszk-osiedle-wroclaw-lesnica/": {
-   "hash": "c414b7a329f360bfcf5e3d63ac05cc22cdbcdb5c",
-   "lastmod": "2026-12-06"
+   "hash": "8509c95a07d3496280fa0faccfb5093b3b947b71",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/mieszk-osiedle-saczne-wzgorze/": {
-   "hash": "bacefc7711e9f4f0a9b7d1b712269fc39d940ddd",
-   "lastmod": "2026-12-06"
+   "hash": "ee133f22333715dc29620cd43279f1e1dcaa15e2",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/mieszk-apartamenty-szczytna/": {
-   "hash": "8d4a9b9bda3ddf22c827ca2cfaa2d8acad8e3c02",
-   "lastmod": "2026-12-06"
+   "hash": "d8473e0b775c93a5e663a029a6d85d06023cc01a",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/mieszk-ostroda-szeregowce/": {
-   "hash": "0ddff5dcd7717770e1e0436f074ad5737a8ab8b7",
-   "lastmod": "2026-12-06"
+   "hash": "d7cc31efea355887ebc35c5229c92e827f2673a3",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/mieszk-ostroda-zespol/": {
-   "hash": "715d89e2c8fd1dcd51df954dd90bff6c8d1ae78a",
-   "lastmod": "2026-12-06"
+   "hash": "94b1a88595c02670611fea4556c10c83878aba6d",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/mieszk-ostroda-domy/": {
-   "hash": "1a37870cd1a5baeadcbab6371c4d7f8c204120ea",
-   "lastmod": "2026-12-06"
+   "hash": "f5963a7ead7e99879ea936ed3d7a5aec45d31c5b",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/hotel-brzeg/": {
-   "hash": "427823bead0618d7b7bc2940576903b20c3479ea",
-   "lastmod": "2026-12-06"
+   "hash": "e48d35c333903cad7fb926fb10e285b6134a37b8",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/hotel-scandic/": {
-   "hash": "003a863deed625ed61e443dc0f4c2f84309b666a",
-   "lastmod": "2026-12-06"
+   "hash": "d4e4ce331cd922fefdb484bb55132f378ac8b014",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/kom-akademia-konska/": {
-   "hash": "db6557c5fd9fb5bb0451fcd20ff8db058e4e97dd",
-   "lastmod": "2026-12-06"
+   "hash": "716a759f0c7702f0721ef714dbaba7264a9af2cf",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/hotel-holiday-inn-express/": {
-   "hash": "07b25819af85a8b86128da655f149d5fa24d2f66",
-   "lastmod": "2026-12-06"
+   "hash": "985ae20fba54f111311fe577aac8ad1608f5d659",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/hotel-radisson-warszawa/": {
-   "hash": "bf95793b52d651716754b3eefe5f794b29d116c3",
-   "lastmod": "2026-12-06"
+   "hash": "460f34135ab0fa30d90c01d9ac1c3a8de129dfed",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/wnetrze-poznan-jezyce/": {
-   "hash": "8a2980dfd51137eca37c105c63c258fbe119d2d2",
-   "lastmod": "2026-12-06"
+   "hash": "fade7ab9b14e46ecdd50b3888ae62807008e991d",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/wnetrze-angel-river/": {
-   "hash": "e912ff7e4aedd9418fc46951d4cbe2460c3bc458",
-   "lastmod": "2026-12-06"
+   "hash": "6d3291029bb9d35467b12a5e20fd60b2487363af",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/wnetrze-mieszkanie-rondo/": {
-   "hash": "07017054ee1d5a4a2490e0f4674e840ebd185303",
-   "lastmod": "2026-12-06"
+   "hash": "17e89b3484a9cbcf098a2d6158908ec41c28c699",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/wnetrze-mieszkanie-poznan-2022/": {
-   "hash": "7755dc91a7ff14552bfcd07c70d12bacf3211096",
-   "lastmod": "2026-12-06"
+   "hash": "843e16bae154b7179f9771c060a18773ff088271",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/wnetrze-loft-radomsko-2022/": {
-   "hash": "e9fdc82be9b9ddc25f5cdaa9d89fd97c0b23331c",
-   "lastmod": "2026-12-06"
+   "hash": "3708ef3cf8f19e4d935585e2f5b16606fe4abb13",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/wnetrze-mieszkanie-warszawa-2017/": {
-   "hash": "41b6ffa73f2512d084732cb014b50faa3364bffd",
-   "lastmod": "2026-12-06"
+   "hash": "e889e7c9e1a6d39eac23dac3153659a5d29687f8",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/wnetrze-dom-magnoliowa/": {
-   "hash": "3d78adce42b9c4b6105c84b918b2da7b8fd6b6ae",
-   "lastmod": "2026-12-06"
+   "hash": "df0dfac0e345663cb59b1416f29028993b5eb5ee",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/wnetrze-dom-warszawa/": {
-   "hash": "c8f535339a785a79725d6cffe8d9de97669f4898",
-   "lastmod": "2026-12-06"
+   "hash": "6acf120fc96344be7e961bb8f30e4626087d9b5d",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/wnetrze-wroclaw-borek/": {
-   "hash": "681d8836d3e3ab017df1c375c85dd611f4aadf27",
-   "lastmod": "2026-12-06"
+   "hash": "c5b9e25f4f36bfb6a192e69b40334d2c2de75dce",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/wnetrze-wroclaw-nadodrze/": {
-   "hash": "1c26bba5fc6cdc05fbf52b41cbbd89241aecb8b1",
-   "lastmod": "2026-12-06"
+   "hash": "6abfc5e9a209afad20a6acb67ce875ffe8c3ac62",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/wnetrze-mieszkanie-wroclaw-2008/": {
-   "hash": "990670d17f1d3278b63951a49295d449de9bf82d",
-   "lastmod": "2026-12-06"
+   "hash": "ad90a02a9292e799ed795cdb50720b50c3c4180d",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/wnetrze-studio-wroclaw-2007/": {
-   "hash": "e739ee7d74b89e40e471b0b81f794449d1e1a1cb",
-   "lastmod": "2026-12-06"
+   "hash": "c67f12fa8eb84e25b8e480743b76d93ddc160154",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/wnetrze-piano-caffe-ostrow/": {
-   "hash": "1719dd610a2bc5f9245afa260b7866c569356e3d",
-   "lastmod": "2026-12-06"
+   "hash": "135f81c60f99f1c49f836abbf99c46d42e819618",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/wnetrze-hol-nowa-manufaktura/": {
-   "hash": "1fd6967421c559a7cc3db4bedc366b96cbd199b6",
-   "lastmod": "2026-12-06"
+   "hash": "67e8d5ec81d9e8add510ee0a07463e8e323ca76e",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-fotel-woodstuff/": {
-   "hash": "82da3d474584c755814fb944f173bead3aaa043a",
-   "lastmod": "2026-12-06"
+   "hash": "7492b36482a11282a0557cb97ee77eb7e38efcc2",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-dystrybutor-4tu/": {
-   "hash": "36fdc8bf0a23e327e49c8e95825cb28ac19ebe8f",
-   "lastmod": "2026-12-06"
+   "hash": "77fc308bf00b54506dd7d62d7b65614a96b0a273",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-lampa-unic/": {
-   "hash": "761696e5291e0a3cf589566686a2e05e49b9e1c3",
-   "lastmod": "2026-12-06"
+   "hash": "06bc401ed53d11e00d529255e76f43542c97ed9a",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-kabina-tport/": {
-   "hash": "3b4534acc94eda961ccd5b3ce4f93d431459fc71",
-   "lastmod": "2026-12-06"
+   "hash": "8aa440f05c5d3a25989127ee540d201be61b59a4",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/kom-biurowiec-wroclaw/": {
-   "hash": "01043956ed34207bfcff41b1d9cbb0bee8de3d08",
-   "lastmod": "2026-12-06"
+   "hash": "01d0b40589b2c4824ddd4383263ddee16c28f651",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/kom-olawa/": {
-   "hash": "42fbb0e146cd789f04b8214ae80b9783df0bad86",
-   "lastmod": "2026-12-06"
+   "hash": "eecfc2232823a579b1712382e0c4971dcc6c2d31",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/oskp-brzezinka-sredzka/": {
-   "hash": "8625c234cc0a36b2b34760a77b748ba4edc0e185",
-   "lastmod": "2026-12-06"
+   "hash": "7bf7e95a687037e37d2de197fb11a85047f7867c",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/kom-hala-blonie/": {
-   "hash": "2c5249b2fc402040722fcd82144c0c686c042937",
-   "lastmod": "2026-12-06"
+   "hash": "dcdfdb2c13413173b58f6b8b8446f10903e71972",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/kom-fort-warszawa/": {
-   "hash": "0ada5f2bcfc55a4dcece02e12e27e10ef38e1dab",
-   "lastmod": "2026-12-06"
+   "hash": "3f8304a4dd56f54fc3c47357f940f7ddb554711e",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-slupek-infomat/": {
-   "hash": "59f5ccc04b356d3b92cebe1c4543335f52f31e96",
-   "lastmod": "2026-12-06"
+   "hash": "3494ac3ed5c78c41ab6b1cc888260d331327b2b5",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-branding-akademia/": {
-   "hash": "f2d2a91700a84a81e2696c5135dc145de8351a61",
-   "lastmod": "2026-12-06"
+   "hash": "6b4fbe5b5227bed2f1621b610b27c0e7527f56af",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-logo-simba/": {
-   "hash": "d0aefa71f343cd6d684e6f2cbb73039e0001cd40",
-   "lastmod": "2026-12-06"
+   "hash": "238f9b97f4e7d866346e98280d79884a57c9c1d2",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-branding-hospicjum/": {
-   "hash": "2fb22a468631e75f37df9e2e213715db2541321c",
-   "lastmod": "2026-12-06"
+   "hash": "086276569e835a8fe8747ecf503167b74ab914b3",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-branding-neodomi/": {
-   "hash": "fdfa602feded2c1028082caef9170d1251d73545",
-   "lastmod": "2026-12-06"
+   "hash": "aed814ebfc7072e4af95233663c29d74dc218f82",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-branding-language-tourism/": {
-   "hash": "53ac055af67b3136da8e9c7f94f4d5e931d12eda",
-   "lastmod": "2026-12-06"
+   "hash": "cc6f99549973256b3dd8eeef760c5ef7be6d1454",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-branding-new-choice-nutrition/": {
-   "hash": "ced9ba2a265e297d15054d74c026ac2683a36ee5",
-   "lastmod": "2026-12-06"
+   "hash": "a0827c58873b76983573daeef44b3fd4e788ddd4",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-branding-woodgood/": {
-   "hash": "f5163384e451dc04f1b56f37e10b3144c99fde65",
-   "lastmod": "2026-12-06"
+   "hash": "7dbf735d83d0bbe4ef5989b6bea2acebccb67c66",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-branding-siente/": {
-   "hash": "22edf80bf4dddc2d222cbfda1f10fa549a20b0aa",
-   "lastmod": "2026-12-06"
+   "hash": "d0f7732760e08e339bf1852faaea9e4738a838fa",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-lawka-woodstuff/": {
-   "hash": "9e8a3a164b094b2397abf5e97ca4a9cf47c38749",
-   "lastmod": "2026-12-06"
+   "hash": "95c70a924ed199aba70ba15bb32787971a2663b8",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-hoker-czair/": {
-   "hash": "2835cfb3bf27df89174475ed7d5f6bf8973f12a2",
-   "lastmod": "2026-12-06"
+   "hash": "04c352db505419aec0ca3a5fb098a358bceb0e26",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-gazeta-cermagia/": {
-   "hash": "43f8262f6aeecf711b8a2846d1542b12e652e609",
-   "lastmod": "2026-12-06"
+   "hash": "272e20150568bbb815a9c07213abb990800d8190",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/projekt/design-branding-marketing-lab/": {
-   "hash": "db5957c136986dc19e4fb954c9a0b74da69433f6",
-   "lastmod": "2026-12-06"
+   "hash": "b8b38740ed20484cba9989ff0d45af1720dd05cd",
+   "lastmod": "2026-12-07"
   },
   "https://metaforaarchitekci.pl/en/": {
-   "hash": "4d148ea89b29cfa5d402d352e8a018bb09c2a599",
-   "lastmod": "2026-12-06"
+   "hash": "a1592e17133aa2f7b2fad82492195427c238559c",
+   "lastmod": "2026-12-07"
   }
  }
 }
